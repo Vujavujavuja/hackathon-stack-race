@@ -19,6 +19,7 @@ def main(argv: list[str] | None = None) -> int:
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(name)s %(levelname)s %(message)s",
                         handlers=[logging.StreamHandler(sys.stderr),
                                   logging.FileHandler(LOGS / "hackrace.log")])
+    logging.getLogger("httpx").setLevel(logging.WARNING)
     for stage in STAGES if args.stage == "all" else [args.stage]:
         logging.getLogger("hackrace").info("=== stage %s ===", stage)
         if stage == "fetch":
