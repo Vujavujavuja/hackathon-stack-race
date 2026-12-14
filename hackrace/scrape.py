@@ -80,12 +80,17 @@ def p1_coverage(listing: list[dict]) -> dict:
     return cov
 
 
-def scrape_hackathons(f: Fetcher, hacks: list[dict], galleries: bool) -> dict[int, list[str]]:
-    out = _load("galleries.json", {}) if galleries else {}
+def scrape_pages(f: Fetcher, hacks: list[dict]) -> None:
+    """Hackathon main pages: sponsors, hosts, exact start/end timestamps, format."""
     for i, h in enumerate(hacks, 1):
-        f.get(h["url"])                                   # hackathon page: sponsors, exact dates
-        if not galleries:
-            continue
+        f.get(h["url"])
+        if i % 200 == 0:
+            log.info("hackathon pages %d/%d", i, len(hacks))
+
+
+def scrape_galleries(f: Fetcher, hacks: list[dict]) -> dict[str, list[str]]:
+    out = _load("galleries.json", {})
+    for i, h in enumerate(hacks, 1):
         key = str(h["hackathon_id"])
         if key in out:
             continue
@@ -101,10 +106,9 @@ def scrape_hackathons(f: Fetcher, hacks: list[dict], galleries: bool) -> dict[in
         out[key] = urls
         if i % 25 == 0:
             _dump("galleries.json", out)
-            log.info("hackathons %d/%d, %d project urls so far", i, len(hacks),
+            log.info("galleries %d/%d, %d project urls so far", i, len(hacks),
                      sum(len(v) for v in out.values()))
-    if galleries:
-        _dump("galleries.json", out)
+    _dump("galleries.json", out)
     return out
 
 
@@ -136,20 +140,23 @@ def run() -> None:
     log.info("live listing: %d P1 hackathons, %d P2 hackathons", len(p1), len(p2))
     cov = p1_coverage(listing)
 
-    # P2: hackathon pages + every gallery page
-    gal = scrape_hackathons(f, p2, galleries=True)
+    # 1. every P2 gallery page (project URLs)
+    gal = scrape_galleries(f, p2)
 
-    # P1 gaps, only if HF coverage of the live listing is under the threshold
+    # 2. P1 gaps, only if HF coverage of the live listing is under the threshold
     if cov["coverage_with_projects"] < P1_COVERAGE_THRESHOLD:
-        missing = [h for h in p1 if h["hackathon_id"] in set(cov["missing_ids"])]
-        log.info("P1 coverage below %.0f%%: scraping %d missing P1 hackathons",
-                 100 * P1_COVERAGE_THRESHOLD, len(missing))
-        gal |= scrape_hackathons(f, missing, galleries=True)
+        missing_ids = set(cov["missing_ids"])
+        missing = [h for h in p1 if h["hackathon_id"] in missing_ids]
+        log.info("P1 coverage %.1f%% < %.0f%%: scraping %d P1 hackathons missing from HF",
+                 100 * cov["coverage_with_projects"], 100 * P1_COVERAGE_THRESHOLD, len(missing))
+        gal = scrape_galleries(f, missing)
 
-    # P2 project pages (shuffled), then P1 hackathon pages (sponsors for the bias cut),
-    # then P1 multi-hackathon projects (HF prize is per project, not per hackathon)
-    p2_urls = [u for v in gal.values() for u in v]
-    scrape_projects(f, p2_urls, "gallery")
-    scrape_hackathons(f, p1, galleries=False)
+    # 3. P1 multi-hackathon prize projects (HF's prize column is per project)
     scrape_projects(f, hf_multi_hackathon_project_urls("P1"), "p1multi")
+
+    # 4. hackathon pages for both windows (sponsors for the bias cut, exact dates)
+    scrape_pages(f, p2 + p1)
+
+    # 5. every gallery project page, shuffled: the long tail of the crawl
+    scrape_projects(f, [u for v in gal.values() for u in v], "gallery")
     log.info("scrape complete; %d network requests this run", f.n_network)
