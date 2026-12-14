@@ -18,8 +18,8 @@
 
 canonical:
   # ------------------------------------------------------------------ LLM / model APIs
-  OpenAI: {category: LLM/model API, logo: openai, aliases: [openai, openai-api, openaiapi, open-ai, gpt, gpt-3, gpt3, gpt-3.5, gpt-3.5-turbo, gpt3.5, gpt-4, gpt4, gpt-4o, gpt4o, gpt-4o-mini, gpt-4.1, gpt-4-turbo, gpt-4-vision, gpt-5, gpt5, gpt-5-mini, gpt-5.1, gpt-oss, chatgpt, chat-gpt, chatgpt-api, dall-e, dalle, dall-e-3, dalle-3, openai-gpt, openai-gpt-4, gpt-image-1, o1, o3, o3-mini, o4-mini, openai-realtime-api, sora, openai-whisper-api, chatgpt-4]}
-  Gemini: {category: LLM/model API, logo: googlegemini, aliases: [gemini, google-gemini, gemini-api, geminiapi, gemini-ai, gemini-pro, gemini-1.5, gemini-1.5-pro, gemini-1.5-flash, gemini-2.0, gemini-2.0-flash, gemini-2.5, gemini-2.5-pro, gemini-2.5-flash, gemini-3, gemini-3-pro, gemini-3-flash, gemini-flash, gemini-live-api, gemini-live, google-ai-studio, ai-studio, googleaistudio, google-gemini-api, gemini-nano, nano-banana, gemini-2.5-flash-image, gemini-3-pro-image, gemini-vision, bard, google-bard, palm, palm2, palm-api]}
+  OpenAI: {category: LLM/model API, logo: openai, aliases: [gpt-5.2, gpt-5.3, gpt-5.4, gpt-5.5, gpt-5.6, gpt-5.6-mini, gpt-5-nano, gpt-realtime, openai-realtime-api, openai-responses-api, openai, openai-api, openaiapi, open-ai, gpt, gpt-3, gpt3, gpt-3.5, gpt-3.5-turbo, gpt3.5, gpt-4, gpt4, gpt-4o, gpt4o, gpt-4o-mini, gpt-4.1, gpt-4-turbo, gpt-4-vision, gpt-5, gpt5, gpt-5-mini, gpt-5.1, gpt-oss, chatgpt, chat-gpt, chatgpt-api, dall-e, dalle, dall-e-3, dalle-3, openai-gpt, openai-gpt-4, gpt-image-1, o1, o3, o3-mini, o4-mini, openai-realtime-api, sora, openai-whisper-api, chatgpt-4]}
+  Gemini: {category: LLM/model API, logo: googlegemini, aliases: [google-genai-sdk, google-genai, genai-sdk, gemini, google-gemini, gemini-api, geminiapi, gemini-ai, gemini-pro, gemini-1.5, gemini-1.5-pro, gemini-1.5-flash, gemini-2.0, gemini-2.0-flash, gemini-2.5, gemini-2.5-pro, gemini-2.5-flash, gemini-3, gemini-3-pro, gemini-3-flash, gemini-flash, gemini-live-api, gemini-live, google-ai-studio, ai-studio, googleaistudio, google-gemini-api, gemini-nano, nano-banana, gemini-2.5-flash-image, gemini-3-pro-image, gemini-vision, bard, google-bard, palm, palm2, palm-api]}
   Claude: {category: LLM/model API, logo: claude, aliases: [claude, anthropic, claude-api, anthropic-api, anthropic-claude, claude-ai, claude-3, claude-3.5, claude-3.5-sonnet, claude-3-opus, claude-sonnet, claude-sonnet-4, claude-sonnet-4.5, claude-opus, claude-opus-4, claude-haiku, claude-4, claude-3.7-sonnet, sonnet]}
   Llama: {category: LLM/model API, logo: meta, aliases: [llama, llama2, llama-2, llama3, llama-3, llama-3.1, llama3.1, llama-3.2, llama3.2, llama-3.3, llama-4, llama4, meta-llama, metallama, llama-api, code-llama]}
   Ollama: {category: LLM/model API, logo: ollama, aliases: [ollama]}
@@ -65,7 +65,7 @@ canonical:
   LlamaIndex: {category: agent framework, aliases: [llamaindex, llama-index, llama_index, gpt-index]}
   CrewAI: {category: agent framework, logo: crewai, aliases: [crewai, crew-ai, crew.ai]}
   AutoGen: {category: agent framework, aliases: [autogen, microsoft-autogen, ag2]}
-  MCP: {category: agent framework, logo: modelcontextprotocol, aliases: [mcp, model-context-protocol, modelcontextprotocol, mcp-server, mcp-servers, mcp-protocol]}
+  MCP: {category: agent framework, logo: modelcontextprotocol, aliases: [webmcp, mcp, model-context-protocol, modelcontextprotocol, mcp-server, mcp-servers, mcp-protocol]}
   Google ADK: {category: agent framework, aliases: [adk, google-adk, agent-development-kit, google-agent-development-kit]}
   OpenAI Agents SDK: {category: agent framework, logo: openai, aliases: [openai-agents-sdk, openai-agents, agents-sdk, openai-agent-sdk]}
   Vercel AI SDK: {category: agent framework, logo: vercel, aliases: [vercel-ai-sdk, ai-sdk, aisdk]}
@@ -392,6 +392,35 @@ canonical:
   Cloudinary: {category: other, logo: cloudinary, aliases: [cloudinary]}
   SendGrid: {category: other, aliases: [sendgrid]}
   Mapbox GL: {category: other, logo: mapbox, aliases: [mapbox-gl, mapbox-gl-js]}
+
+  # ------------------------------------------------------------------ added after the first P2 sample
+  Firebase AI Logic: {category: LLM/model API, logo: firebase, aliases: [firebase-ai-logic, vertex-ai-in-firebase]}
+  Nebius AI: {category: LLM/model API, aliases: [nebius, nebius-token-factory, nebius-ai-studio, nebius-ai]}
+  llama.cpp: {category: LLM/model API, aliases: [llama.cpp, llamacpp]}
+  Tavily: {category: agent framework, aliases: [tavily, tavily-api]}
+  Strands Agents: {category: agent framework, aliases: [strands-agents-sdk, strands-agents, strands, aws-strands]}
+  Vitest: {category: other, logo: vitest, aliases: [vitest]}
+  Jest: {category: other, logo: jest, aliases: [jest]}
+  Pytest: {category: other, logo: pytest, aliases: [pytest]}
+  Playwright: {category: other, aliases: [playwright]}
+  ESLint: {category: other, logo: eslint, aliases: [eslint]}
+  PostCSS: {category: frontend, logo: postcss, aliases: [postcss]}
+  Zod: {category: other, logo: zod, aliases: [zod]}
+  Pydantic: {category: other, logo: pydantic, aliases: [pydantic]}
+  Uvicorn: {category: backend framework, aliases: [uvicorn]}
+  Gunicorn: {category: backend framework, logo: gunicorn, aliases: [gunicorn]}
+  Fastify: {category: backend framework, logo: fastify, aliases: [fastify]}
+  Zustand: {category: frontend, aliases: [zustand]}
+  Recharts: {category: frontend, aliases: [recharts]}
+  Remotion: {category: frontend, aliases: [remotion]}
+  Phaser: {category: frontend, aliases: [phaser, phaser.js, phaserjs, phaser3, phaser-3]}
+  MapLibre: {category: frontend, logo: maplibre, aliases: [maplibre, maplibre-gl, maplibre-gl-js]}
+  AG Grid: {category: frontend, aliases: [ag-grid, aggrid]}
+  Lucide: {category: design tool, logo: lucide, aliases: [lucide, lucide-react, lucide-icons]}
+  Sentry: {category: cloud/hosting, logo: sentry, aliases: [sentry]}
+  OpenTelemetry: {category: other, logo: opentelemetry, aliases: [opentelemetry, otel]}
+  PayPal: {category: other, logo: paypal, aliases: [paypal, paypal-api]}
+  Devvit (Reddit): {category: other, logo: reddit, aliases: [devvit, reddit-devvit]}
 
   # ------------------------------------------------------------------ generic non-AI tags (category other)
   API (tag): {category: other, aliases: [api, apis, api-integration, apis-integration]}
