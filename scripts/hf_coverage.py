@@ -60,13 +60,13 @@ def main(root: Path) -> None:
     con.executemany("INSERT INTO ends VALUES (?, ?)",
                     [(h["id"], parse_end(h["submission_period_dates"])) for h in hacks])
     pq = (root / "combined_hackathons.parquet").as_posix()
-    total, links, hk = con.sql(f"SELECT count(*), count(DISTINCT project_link), count(DISTINCT hackathon_id) FROM '{pq}'").fetchone()
-    print(f"hackathons.json: {len(hacks)} hackathons; latest end date {con.sql('SELECT max(end_date) FROM ends').fetchone()[0]}")
+    total, links, hk = con.execute(f"SELECT count(*), count(DISTINCT project_link), count(DISTINCT hackathon_id) FROM '{pq}'").fetchone()
+    print(f"hackathons.json: {len(hacks)} hackathons; latest end date {con.execute('SELECT max(end_date) FROM ends').fetchone()[0]}")
     print(f"combined_hackathons.parquet: {total} rows, {links} unique project links, {hk} hackathons")
     print(f"projects whose hackathon_id is missing from hackathons.json: "
-          f"{con.sql(f'SELECT count(*) FROM {chr(39)}{pq}{chr(39)} p ANTI JOIN ends e ON p.hackathon_id = e.hid').fetchone()[0]}")
+          f"{con.execute(f'SELECT count(*) FROM {chr(39)}{pq}{chr(39)} p ANTI JOIN ends e ON p.hackathon_id = e.hid').fetchone()[0]}")
     for label, (a, b) in WINDOWS.items():
-        listed, with_proj, projects, tagged, winners = con.sql(f"""
+        listed, with_proj, projects, tagged, winners = con.execute(f"""
             SELECT (SELECT count(*) FROM ends WHERE end_date BETWEEN '{a}' AND '{b}'),
                    count(DISTINCT p.hackathon_id), count(DISTINCT project_link),
                    count(DISTINCT project_link) FILTER (WHERE tags NOT IN ('[]', '')),
