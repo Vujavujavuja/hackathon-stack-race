@@ -151,7 +151,7 @@ def build_scraped_projects(f: Fetcher, hacks: dict[int, dict]) -> tuple[list[dic
     url_hacks: dict[str, list[int]] = collections.defaultdict(list)
     for hid, urls in gal.items():
         hid = int(hid)
-        if hid in hacks and hacks[hid]["window"] == "P2":
+        if hid in hacks:          # P2 galleries, plus P1 hackathons missing from HF
             for u in urls:
                 url_hacks[u].append(hid)
     stats = collections.Counter(gallery_urls=len(url_hacks))
