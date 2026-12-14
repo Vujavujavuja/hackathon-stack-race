@@ -1,0 +1,435 @@
+# Canonical technology names for Devpost "Built with" tags.
+#
+# Built semi-automatically: `python -m hackrace.aliases` clusters the top 1,000 normalised
+# tags with rapidfuzz (data/alias_clusters.csv); every cluster was then reviewed by hand and
+# only true variants of one technology were merged. Deliberately NOT merged, among others:
+# react-native vs react, bootstrap vs react, canvas vs canva, java vs javascript,
+# openapi vs openai, fastai vs fastapi, google-cloud vs firebase, ether vs ethereum,
+# claude-code vs claude, gemini-cli vs gemini, ollama vs llama, mongoose vs mongodb.
+#
+# Matching: a tag is normalised (lowercase, trimmed, whitespace/underscore -> '-', repeated
+# punctuation collapsed), then looked up exactly, then by a punctuation-insensitive key
+# (react-js == react.js == reactjs). Keys keep '+' and '#' so c++ and c# never match c.
+#
+# category: one of LLM/model API, agent framework, vector DB, frontend, backend framework,
+#           database, cloud/hosting, language, hardware, design tool, other
+# logo:     Simple Icons slug (https://cdn.simpleicons.org/<slug>); omitted -> initials
+# group:    optional extra grouping used in findings (AI coding tool, generic AI concept)
+
+canonical:
+  # ------------------------------------------------------------------ LLM / model APIs
+  OpenAI: {category: LLM/model API, logo: openai, aliases: [openai, openai-api, openaiapi, open-ai, gpt, gpt-3, gpt3, gpt-3.5, gpt-3.5-turbo, gpt3.5, gpt-4, gpt4, gpt-4o, gpt4o, gpt-4o-mini, gpt-4.1, gpt-4-turbo, gpt-4-vision, gpt-5, gpt5, gpt-5-mini, gpt-5.1, gpt-oss, chatgpt, chat-gpt, chatgpt-api, dall-e, dalle, dall-e-3, dalle-3, openai-gpt, openai-gpt-4, gpt-image-1, o1, o3, o3-mini, o4-mini, openai-realtime-api, sora, openai-whisper-api, chatgpt-4]}
+  Gemini: {category: LLM/model API, logo: googlegemini, aliases: [gemini, google-gemini, gemini-api, geminiapi, gemini-ai, gemini-pro, gemini-1.5, gemini-1.5-pro, gemini-1.5-flash, gemini-2.0, gemini-2.0-flash, gemini-2.5, gemini-2.5-pro, gemini-2.5-flash, gemini-3, gemini-3-pro, gemini-3-flash, gemini-flash, gemini-live-api, gemini-live, google-ai-studio, ai-studio, googleaistudio, google-gemini-api, gemini-nano, nano-banana, gemini-2.5-flash-image, gemini-3-pro-image, gemini-vision, bard, google-bard, palm, palm2, palm-api]}
+  Claude: {category: LLM/model API, logo: claude, aliases: [claude, anthropic, claude-api, anthropic-api, anthropic-claude, claude-ai, claude-3, claude-3.5, claude-3.5-sonnet, claude-3-opus, claude-sonnet, claude-sonnet-4, claude-sonnet-4.5, claude-opus, claude-opus-4, claude-haiku, claude-4, claude-3.7-sonnet, sonnet]}
+  Llama: {category: LLM/model API, logo: meta, aliases: [llama, llama2, llama-2, llama3, llama-3, llama-3.1, llama3.1, llama-3.2, llama3.2, llama-3.3, llama-4, llama4, meta-llama, metallama, llama-api, code-llama]}
+  Ollama: {category: LLM/model API, logo: ollama, aliases: [ollama]}
+  Groq: {category: LLM/model API, aliases: [groq, groq-api, groqcloud, groq-cloud]}
+  Mistral: {category: LLM/model API, logo: mistralai, aliases: [mistral, mistral-ai, mistralai, mistral-api, mixtral, codestral, mistral-7b]}
+  Cohere: {category: LLM/model API, aliases: [cohere, co:here, cohere-api]}
+  Hugging Face: {category: LLM/model API, logo: huggingface, aliases: [huggingface, hugging-face, huggingface-api, huggingface-transformers, hf, huggingface-hub, huggingface-spaces]}
+  Transformers (HF library): {category: LLM/model API, logo: huggingface, aliases: [transformers, transformer]}
+  Replicate: {category: LLM/model API, logo: replicate, aliases: [replicate, replicate-api]}
+  Perplexity: {category: LLM/model API, logo: perplexity, aliases: [perplexity, perplexity-api, perplexity-ai]}
+  DeepSeek: {category: LLM/model API, aliases: [deepseek, deepseek-r1, deepseek-v3, deepseek-api]}
+  Qwen: {category: LLM/model API, aliases: [qwen, qwen2.5, qwen3, qwen-2.5]}
+  Gemma: {category: LLM/model API, aliases: [gemma, gemma-2, gemma2, gemma-3, gemma3, gemma-3n, gemma3n]}
+  xAI Grok: {category: LLM/model API, aliases: [grok, xai, grok-api, x.ai]}
+  OpenRouter: {category: LLM/model API, aliases: [openrouter, open-router]}
+  Amazon Bedrock: {category: LLM/model API, aliases: [bedrock, amazon-bedrock, aws-bedrock, amazonbedrock]}
+  Vertex AI: {category: LLM/model API, logo: googlecloud, aliases: [vertex, vertexai, vertex-ai, google-vertex-ai, google-cloud-vertex-ai]}
+  Azure OpenAI: {category: LLM/model API, aliases: [azure-openai, azure-openai-service, azureopenai, azure-ai, azure-ai-foundry, azure-ai-services, azure-cognitive-services, cognitive-services]}
+  IBM watsonx: {category: LLM/model API, logo: ibm, aliases: [watsonx, watsonx.ai, ibm-watsonx, ibm-watson, watson, ibm-granite, granite]}
+  Cerebras: {category: LLM/model API, aliases: [cerebras, cerebras-api]}
+  SambaNova: {category: LLM/model API, aliases: [sambanova, sambanova-cloud]}
+  Together AI: {category: LLM/model API, aliases: [together-ai, togetherai, together.ai]}
+  Fireworks AI: {category: LLM/model API, aliases: [fireworks, fireworks-ai, fireworks.ai]}
+  NVIDIA NIM: {category: LLM/model API, logo: nvidia, aliases: [nvidia-nim, nemotron, nvidia-nemotron]}
+  ElevenLabs: {category: LLM/model API, logo: elevenlabs, aliases: [elevenlabs, eleven-labs, elevenlabs-api, 11labs]}
+  Whisper: {category: LLM/model API, aliases: [whisper, openai-whisper, whisper-api, faster-whisper]}
+  Deepgram: {category: LLM/model API, aliases: [deepgram, deepgram-api]}
+  AssemblyAI: {category: LLM/model API, aliases: [assemblyai, assembly-ai, assembly.ai, assemblyai-api]}
+  Hume AI: {category: LLM/model API, aliases: [hume, hume-ai, humeai, hume-evi]}
+  Stable Diffusion: {category: LLM/model API, aliases: [stable-diffusion, stablediffusion, stability-ai, stabilityai, sdxl]}
+  Veo: {category: LLM/model API, aliases: [veo, veo-3, veo3, veo-2, google-veo]}
+  Imagen: {category: LLM/model API, aliases: [imagen, imagen-3, imagen-4, google-imagen]}
+  Google Cloud Vision: {category: LLM/model API, logo: googlecloud, aliases: [google-cloud-vision, google-vision, google-vision-api, google-cloud-vision-api, cloud-vision]}
+  Google Speech APIs: {category: LLM/model API, logo: googlecloud, aliases: [google-web-speech-api, google-cloud-speech, google-speech-to-text, google-text-to-speech, google-cloud-text-to-speech]}
+  Dialogflow: {category: LLM/model API, logo: dialogflow, aliases: [dialogflow, dialog-flow]}
+  Roboflow: {category: LLM/model API, logo: roboflow, aliases: [roboflow]}
+  Alan AI: {category: LLM/model API, aliases: [alan, alanai, alan-ai]}
+  Symbl.ai: {category: LLM/model API, aliases: [symbl.ai, symbl, symblai]}
+
+  # ------------------------------------------------------------------ agent frameworks
+  LangChain: {category: agent framework, logo: langchain, aliases: [langchain, lang-chain, langchain.js, langchainjs, langchain-js]}
+  LangGraph: {category: agent framework, logo: langgraph, aliases: [langgraph, lang-graph]}
+  LlamaIndex: {category: agent framework, aliases: [llamaindex, llama-index, llama_index, gpt-index]}
+  CrewAI: {category: agent framework, logo: crewai, aliases: [crewai, crew-ai, crew.ai]}
+  AutoGen: {category: agent framework, aliases: [autogen, microsoft-autogen, ag2]}
+  MCP: {category: agent framework, logo: modelcontextprotocol, aliases: [mcp, model-context-protocol, modelcontextprotocol, mcp-server, mcp-servers, mcp-protocol]}
+  Google ADK: {category: agent framework, aliases: [adk, google-adk, agent-development-kit, google-agent-development-kit]}
+  OpenAI Agents SDK: {category: agent framework, logo: openai, aliases: [openai-agents-sdk, openai-agents, agents-sdk, openai-agent-sdk]}
+  Vercel AI SDK: {category: agent framework, logo: vercel, aliases: [vercel-ai-sdk, ai-sdk, aisdk]}
+  Fetch.ai: {category: agent framework, aliases: [fetch.ai, fetchai, uagents, agentverse, fetch-ai]}
+  n8n: {category: agent framework, logo: n8n, aliases: [n8n]}
+  Mastra: {category: agent framework, aliases: [mastra]}
+  Semantic Kernel: {category: agent framework, aliases: [semantic-kernel, semantickernel]}
+  Agno: {category: agent framework, aliases: [agno, phidata]}
+  Pydantic AI: {category: agent framework, logo: pydantic, aliases: [pydantic-ai, pydanticai]}
+  Browser Use: {category: agent framework, aliases: [browser-use, browseruse]}
+  DSPy: {category: agent framework, aliases: [dspy]}
+  Haystack: {category: agent framework, aliases: [haystack]}
+  Letta: {category: agent framework, aliases: [letta, memgpt]}
+  Composio: {category: agent framework, aliases: [composio]}
+
+  # ------------------------------------------------------------------ vector DBs
+  Pinecone: {category: vector DB, aliases: [pinecone, pinecone-db, pinecone-vector-database]}
+  Chroma: {category: vector DB, aliases: [chromadb, chroma, chroma-db]}
+  FAISS: {category: vector DB, logo: meta, aliases: [faiss, faiss-cpu]}
+  Weaviate: {category: vector DB, aliases: [weaviate]}
+  Qdrant: {category: vector DB, aliases: [qdrant]}
+  Milvus: {category: vector DB, logo: milvus, aliases: [milvus, zilliz]}
+  pgvector: {category: vector DB, logo: postgresql, aliases: [pgvector, pg-vector]}
+  LanceDB: {category: vector DB, aliases: [lancedb]}
+
+  # ------------------------------------------------------------------ frontend
+  React: {category: frontend, logo: react, aliases: [react, reactjs, react.js, react-js, react18, react-19, react19]}
+  React Native: {category: frontend, logo: react, aliases: [react-native, reactnative, react-native-expo]}
+  Next.js: {category: frontend, logo: nextdotjs, aliases: [next.js, nextjs, next-js, next, nextjs14, next.js-14, next.js-15, nextjs-15]}
+  Vue.js: {category: frontend, logo: vuedotjs, aliases: [vue, vue.js, vuejs, vue3, vue-3, vue.js-3]}
+  Nuxt: {category: frontend, logo: nuxt, aliases: [nuxt, nuxt.js, nuxtjs, nuxt3]}
+  Angular: {category: frontend, logo: angular, aliases: [angular, angular.js, angularjs]}
+  Svelte: {category: frontend, logo: svelte, aliases: [svelte]}
+  SvelteKit: {category: frontend, logo: svelte, aliases: [sveltekit, svelte-kit]}
+  HTML: {category: frontend, logo: html5, aliases: [html, html5, html-5, html/css, html-css, html&css, htmlcss, html-&-css]}
+  CSS: {category: frontend, logo: css, aliases: [css, css3, css-3]}
+  Sass: {category: frontend, logo: sass, aliases: [sass, scss]}
+  Tailwind CSS: {category: frontend, logo: tailwindcss, aliases: [tailwind, tailwindcss, tailwind-css, tailwind.css, tailwindcss4, tailwind-css-v4]}
+  Bootstrap: {category: frontend, logo: bootstrap, aliases: [bootstrap, bootstrap5, bootstrap-5, bootstrap4, bootstrap-4]}
+  shadcn/ui: {category: frontend, logo: shadcnui, aliases: [shadcn, shadcn/ui, shadcn-ui, shadcnui]}
+  Material UI: {category: frontend, logo: mui, aliases: [material-ui, materialui, mui, material-ui-(mui), mui-material]}
+  Chakra UI: {category: frontend, logo: chakraui, aliases: [chakra-ui, chakraui, chakra]}
+  DaisyUI: {category: frontend, logo: daisyui, aliases: [daisyui, daisy-ui]}
+  jQuery: {category: frontend, logo: jquery, aliases: [jquery]}
+  Redux: {category: frontend, logo: redux, aliases: [redux, redux-toolkit]}
+  Vite: {category: frontend, logo: vite, aliases: [vite, vitejs, vite.js]}
+  Three.js: {category: frontend, logo: threedotjs, aliases: [three.js, threejs, three, react-three-fiber]}
+  Framer Motion: {category: frontend, logo: framer, aliases: [framer-motion, motion]}
+  Chart.js: {category: frontend, logo: chartdotjs, aliases: [chart.js, chartjs]}
+  D3.js: {category: frontend, logo: d3, aliases: [d3.js, d3, d3js]}
+  Leaflet: {category: frontend, logo: leaflet, aliases: [leaflet.js, leaflet, leafletjs, react-leaflet]}
+  Flutter: {category: frontend, logo: flutter, aliases: [flutter, flutterflow-flutter]}
+  FlutterFlow: {category: frontend, aliases: [flutterflow]}
+  Expo: {category: frontend, logo: expo, aliases: [expo.io, expo, expo-go]}
+  SwiftUI: {category: frontend, logo: swift, aliases: [swiftui, swift-ui]}
+  Jetpack Compose: {category: frontend, logo: jetpackcompose, aliases: [jetpack-compose]}
+  Streamlit: {category: frontend, logo: streamlit, aliases: [streamlit, streamlit-cloud]}
+  Gradio: {category: frontend, logo: gradio, aliases: [gradio]}
+  Reflex: {category: frontend, aliases: [reflex, reflex.dev]}
+  Electron: {category: frontend, logo: electron, aliases: [electron, electron.js, electronjs]}
+  Chrome Extension: {category: frontend, logo: googlechrome, aliases: [chrome-extension, chrome-extensions, chrome-extension-api, chrome-extensions-api, chrome-api]}
+  Chrome: {category: other, logo: googlechrome, aliases: [chrome, google-chrome]}
+  Tkinter: {category: frontend, aliases: [tkinter]}
+  Pygame: {category: other, aliases: [pygame]}
+  p5.js: {category: frontend, logo: p5dotjs, aliases: [p5.js, p5js, p5]}
+  Jinja: {category: frontend, logo: jinja, aliases: [jinja, jinja2]}
+  EJS: {category: frontend, logo: ejs, aliases: [ejs]}
+  Axios: {category: frontend, logo: axios, aliases: [axios]}
+  JSX: {category: frontend, logo: react, aliases: [jsx, tsx]}
+  Ionic: {category: frontend, logo: ionic, aliases: [ionic]}
+
+  # ------------------------------------------------------------------ backend frameworks / runtimes
+  Node.js: {category: backend framework, logo: nodedotjs, aliases: [node.js, nodejs, node, node-js]}
+  Express.js: {category: backend framework, logo: express, aliases: [express.js, express, expressjs, express-js]}
+  Flask: {category: backend framework, logo: flask, aliases: [flask, flask-api, python-flask]}
+  Django: {category: backend framework, logo: django, aliases: [django]}
+  Django REST Framework: {category: backend framework, logo: django, aliases: [django-rest-framework, djangorestframework, drf]}
+  FastAPI: {category: backend framework, logo: fastapi, aliases: [fastapi, fast-api]}
+  Spring Boot: {category: backend framework, logo: springboot, aliases: [spring, springboot, spring-boot, spring-framework]}
+  Ruby on Rails: {category: backend framework, logo: rubyonrails, aliases: [ruby-on-rails, rails, rubyonrails]}
+  Laravel: {category: backend framework, logo: laravel, aliases: [laravel]}
+  NestJS: {category: backend framework, logo: nestjs, aliases: [nestjs, nest.js, nest]}
+  ASP.NET: {category: backend framework, logo: dotnet, aliases: [asp.net, asp.net-core, aspnet]}
+  .NET: {category: backend framework, logo: dotnet, aliases: [.net, net, dotnet, .net-core, net-core]}
+  Bun: {category: backend framework, logo: bun, aliases: [bun]}
+  Deno: {category: backend framework, logo: deno, aliases: [deno]}
+  Socket.IO: {category: backend framework, logo: socketdotio, aliases: [socket.io, socketio, socket-io]}
+  WebSockets: {category: backend framework, aliases: [websockets, websocket, web-sockets]}
+  GraphQL: {category: backend framework, logo: graphql, aliases: [graphql]}
+  tRPC: {category: backend framework, logo: trpc, aliases: [trpc]}
+  Hono: {category: backend framework, logo: hono, aliases: [hono]}
+  REST API: {category: backend framework, aliases: [rest, rest-api, restapi, restful-api, restful, rest-apis]}
+  Motoko: {category: language, aliases: [motoko]}
+  Velo by Wix: {category: backend framework, logo: wix, aliases: [velo, velo-by-wix]}
+
+  # ------------------------------------------------------------------ databases
+  MongoDB: {category: database, logo: mongodb, aliases: [mongodb, mongo, mongo-db, mongodb-atlas, mongodbatlas, atlas, mongodb-atlas-vector-search]}
+  Mongoose: {category: database, logo: mongoose, aliases: [mongoose]}
+  PostgreSQL: {category: database, logo: postgresql, aliases: [postgresql, postgres, postgressql, postgre, postgre-sql, psql]}
+  MySQL: {category: database, logo: mysql, aliases: [mysql, my-sql]}
+  SQLite: {category: database, logo: sqlite, aliases: [sqlite, sqlite3]}
+  SQL: {category: database, aliases: [sql]}
+  Supabase: {category: database, logo: supabase, aliases: [supabase, supabase-auth, supabase-db]}
+  Firestore: {category: database, logo: firebase, aliases: [firestore, cloud-firestore, firebase-firestore, google-firestore]}
+  Redis: {category: database, logo: redis, aliases: [redis, redis-cloud, upstash-redis]}
+  Convex: {category: database, logo: convex, aliases: [convex]}
+  CockroachDB: {category: database, logo: cockroachlabs, aliases: [cockroachdb, cockroach-db, cockroach, cockroachlabs]}
+  Neo4j: {category: database, logo: neo4j, aliases: [neo4j]}
+  Snowflake: {category: database, logo: snowflake, aliases: [snowflake]}
+  Databricks: {category: database, logo: databricks, aliases: [databricks]}
+  Prisma: {category: database, logo: prisma, aliases: [prisma, prisma-orm]}
+  Drizzle ORM: {category: database, logo: drizzle, aliases: [drizzle, drizzle-orm]}
+  SQLAlchemy: {category: database, logo: sqlalchemy, aliases: [sqlalchemy]}
+  DynamoDB: {category: database, logo: amazondynamodb, aliases: [dynamodb, amazon-dynamodb, aws-dynamodb]}
+  TiDB: {category: database, logo: tidb, aliases: [tidb, tidb-cloud, tidb-serverless]}
+  Elasticsearch: {category: database, logo: elasticsearch, aliases: [elasticsearch, elastic, elastic-search]}
+  Neon: {category: database, aliases: [neon, neon-db, neondb, neon-postgres]}
+  Appwrite: {category: database, logo: appwrite, aliases: [appwrite]}
+  IPFS: {category: database, logo: ipfs, aliases: [ipfs]}
+
+  # ------------------------------------------------------------------ cloud / hosting
+  AWS: {category: cloud/hosting, logo: amazonwebservices, aliases: [amazon-web-services, aws, amazon-aws, amazonwebservices, amazon, aws-cloud]}
+  AWS Lambda: {category: cloud/hosting, logo: awslambda, aliases: [lambda, aws-lambda, amazon-lambda]}
+  Amazon EC2: {category: cloud/hosting, logo: amazonec2, aliases: [ec2, amazon-ec2, aws-ec2]}
+  Amazon S3: {category: cloud/hosting, logo: amazons3, aliases: [s3, amazon-s3, aws-s3]}
+  Amazon SageMaker: {category: cloud/hosting, aliases: [sagemaker, amazon-sagemaker, aws-sagemaker]}
+  AWS Amplify: {category: cloud/hosting, logo: awsamplify, aliases: [amplify, aws-amplify]}
+  Google Cloud: {category: cloud/hosting, logo: googlecloud, aliases: [google-cloud, gcp, google-cloud-platform, googlecloud, google-cloud-services, gcloud]}
+  Google Cloud Run: {category: cloud/hosting, logo: googlecloud, aliases: [google-cloud-run, cloud-run, cloudrun, gcp-cloud-run]}
+  Firebase: {category: cloud/hosting, logo: firebase, aliases: [firebase, google-firebase, firebase-auth, firebase-authentication, firebase-hosting]}
+  Azure: {category: cloud/hosting, aliases: [azure, microsoft-azure, azure-cloud]}
+  Vercel: {category: cloud/hosting, logo: vercel, aliases: [vercel]}
+  Netlify: {category: cloud/hosting, logo: netlify, aliases: [netlify]}
+  Heroku: {category: cloud/hosting, logo: heroku, aliases: [heroku]}
+  Render: {category: cloud/hosting, logo: render, aliases: [render, render.com]}
+  Railway: {category: cloud/hosting, logo: railway, aliases: [railway, railway.app]}
+  Cloudflare: {category: cloud/hosting, logo: cloudflare, aliases: [cloudflare, cloudflare-workers, cloudflare-pages, workers-ai, cloudflare-workers-ai]}
+  DigitalOcean: {category: cloud/hosting, logo: digitalocean, aliases: [digitalocean, digital-ocean]}
+  Akamai Linode: {category: cloud/hosting, logo: linode, aliases: [linode, akamai, akamai-linode]}
+  Docker: {category: cloud/hosting, logo: docker, aliases: [docker, docker-compose, dockerfile]}
+  Kubernetes: {category: cloud/hosting, logo: kubernetes, aliases: [kubernetes, k8s]}
+  Replit: {category: cloud/hosting, logo: replit, aliases: [replit, repl.it, repl]}
+  Domain.com: {category: cloud/hosting, aliases: [domain.com]}
+  GoDaddy: {category: cloud/hosting, logo: godaddy, aliases: [godaddy, godaddy-registry]}
+  Glitch: {category: cloud/hosting, logo: glitch, aliases: [glitch]}
+  Ngrok: {category: cloud/hosting, logo: ngrok, aliases: [ngrok]}
+  IBM Cloud: {category: cloud/hosting, logo: ibm, aliases: [ibm-cloud, ibmcloud]}
+
+  # ------------------------------------------------------------------ languages
+  Python: {category: language, logo: python, aliases: [python, python3, python-3, py, python3.11, python3.12]}
+  JavaScript: {category: language, logo: javascript, aliases: [javascript, js, javscript, java-script, vanilla-js, vanilla-javascript, es6]}
+  TypeScript: {category: language, logo: typescript, aliases: [typescript, ts, type-script]}
+  Java: {category: language, logo: openjdk, aliases: [java]}
+  C#: {category: language, aliases: [c#, csharp, c-sharp]}
+  C++: {category: language, logo: cplusplus, aliases: [c++, cpp, cplusplus]}
+  C: {category: language, logo: c, aliases: [c]}
+  Go: {category: language, logo: go, aliases: [go, golang]}
+  Rust: {category: language, logo: rust, aliases: [rust, rustlang]}
+  Kotlin: {category: language, logo: kotlin, aliases: [kotlin]}
+  Swift: {category: language, logo: swift, aliases: [swift]}
+  Dart: {category: language, logo: dart, aliases: [dart]}
+  PHP: {category: language, logo: php, aliases: [php]}
+  Ruby: {category: language, logo: ruby, aliases: [ruby]}
+  R: {category: language, logo: r, aliases: [r, rlang]}
+  Lua: {category: language, logo: lua, aliases: [lua, luau]}
+  MATLAB: {category: language, aliases: [matlab]}
+  Bash: {category: language, logo: gnubash, aliases: [bash, shell, shell-script, shellscript]}
+  Solidity: {category: language, logo: solidity, aliases: [solidity]}
+  GDScript: {category: language, logo: godotengine, aliases: [gdscript]}
+  Move (language): {category: language, aliases: [move-language]}
+  JSON: {category: language, logo: json, aliases: [json]}
+  Markdown: {category: language, logo: markdown, aliases: [markdown]}
+  XML: {category: language, aliases: [xml]}
+
+  # ------------------------------------------------------------------ hardware
+  Arduino: {category: hardware, logo: arduino, aliases: [arduino, arduino-uno, arduino-ide, arduino-nano]}
+  Raspberry Pi: {category: hardware, logo: raspberrypi, aliases: [raspberry-pi, raspberrypi, raspberry, rpi, raspberry-pi-4, raspberry-pi-5]}
+  ESP32: {category: hardware, logo: espressif, aliases: [esp32, esp-32, esp8266, esp32-cam]}
+  Sensors: {category: hardware, aliases: [sensors, sensor]}
+  Meta Quest: {category: hardware, logo: meta, aliases: [oculus, meta-quest, oculus-quest, oculus-quest-2, quest-2, quest-3, meta-quest-3, metaquest]}
+  HoloLens: {category: hardware, aliases: [hololens, microsoft-hololens, hololens-2]}
+  Snap Spectacles: {category: hardware, logo: snapchat, aliases: [spectacles, snap-spectacles, specs]}
+  NVIDIA Jetson: {category: hardware, logo: nvidia, aliases: [jetson, jetson-nano, nvidia-jetson]}
+  3D printing: {category: hardware, aliases: [3dprinting, 3d-printing, 3d-printer]}
+  Bluetooth: {category: hardware, logo: bluetooth, aliases: [bluetooth, ble, bluetooth-low-energy]}
+
+  # ------------------------------------------------------------------ design tools
+  Figma: {category: design tool, logo: figma, aliases: [figma]}
+  FigJam: {category: design tool, logo: figma, aliases: [figjam]}
+  Canva: {category: design tool, logo: canva, aliases: [canva]}
+  Adobe Photoshop: {category: design tool, aliases: [photoshop, adobe-photoshop]}
+  Adobe Illustrator: {category: design tool, aliases: [adobe-illustrator, illustrator]}
+  Adobe XD: {category: design tool, aliases: [adobe-xd, adobexd, xd]}
+  Adobe (other): {category: design tool, aliases: [adobe, adobe-creative-suite, adobe-creative-cloud, adobe-express, adobe-premiere-pro, premiere-pro, after-effects, adobe-after-effects]}
+  Blender: {category: design tool, logo: blender, aliases: [blender]}
+  Procreate: {category: design tool, aliases: [procreate]}
+  Aseprite: {category: design tool, logo: aseprite, aliases: [aseprite]}
+  Framer: {category: design tool, logo: framer, aliases: [framer]}
+  Miro: {category: design tool, logo: miro, aliases: [miro]}
+  GIMP: {category: design tool, logo: gimp, aliases: [gimp]}
+  Autodesk Fusion 360: {category: design tool, logo: autodesk, aliases: [autodesk-fusion-360, fusion-360, fusion360, autodesk-fusion]}
+  SolidWorks: {category: design tool, logo: dassaultsystemes, aliases: [solidworks]}
+  Tinkercad: {category: design tool, aliases: [tinkercad]}
+  Spline: {category: design tool, aliases: [spline, spline-3d]}
+
+  # ------------------------------------------------------------------ AI coding tools (category other)
+  Cursor: {category: other, group: AI coding tool, logo: cursor, aliases: [cursor, cursor-ai, cursor-ide, cursorai]}
+  Claude Code: {category: other, group: AI coding tool, logo: claude, aliases: [claude-code, claudecode, claude-code-cli]}
+  GitHub Copilot: {category: other, group: AI coding tool, logo: githubcopilot, aliases: [github-copilot, copilot, githubcopilot, copilot-agent]}
+  Windsurf: {category: other, group: AI coding tool, logo: windsurf, aliases: [windsurf, codeium]}
+  Lovable: {category: other, group: AI coding tool, aliases: [lovable, lovable.dev, lovable-ai]}
+  Bolt.new: {category: other, group: AI coding tool, aliases: [bolt.new, bolt, boltnew, bolt.diy, bolt-new]}
+  v0: {category: other, group: AI coding tool, logo: v0, aliases: [v0, v0.dev, vercel-v0]}
+  Kiro: {category: other, group: AI coding tool, aliases: [kiro, kiro-ide, amazon-kiro, aws-kiro]}
+  Gemini CLI: {category: other, group: AI coding tool, logo: googlegemini, aliases: [gemini-cli, geminicli]}
+  OpenAI Codex: {category: other, group: AI coding tool, logo: openai, aliases: [codex, openai-codex, codex-cli]}
+  Google Antigravity: {category: other, group: AI coding tool, aliases: [antigravity, google-antigravity]}
+  Trae: {category: other, group: AI coding tool, aliases: [trae, trae-ai, trae-ide]}
+  Amazon Q: {category: other, group: AI coding tool, aliases: [amazon-q, amazon-q-developer, amazonq]}
+  Replit Agent: {category: other, group: AI coding tool, logo: replit, aliases: [replit-agent, replit-ai]}
+  Firebase Studio: {category: other, group: AI coding tool, logo: firebase, aliases: [firebase-studio-ide, project-idx, idx]}
+  Cline: {category: other, group: AI coding tool, aliases: [cline]}
+  Jules: {category: other, group: AI coding tool, aliases: [jules, google-jules]}
+
+  # ------------------------------------------------------------------ generic AI concept tags (category other)
+  AI (generic tag): {category: other, group: generic AI concept, aliases: [ai, artificial-intelligence, a.i, ai/ml, ai-ml, genai, gen-ai, generative-ai, generativeai]}
+  LLM (generic tag): {category: other, group: generic AI concept, aliases: [llm, llms, large-language-models, large-language-model]}
+  Machine learning (tag): {category: other, group: generic AI concept, aliases: [machine-learning, ml, machinelearning]}
+  Deep learning (tag): {category: other, group: generic AI concept, aliases: [deep-learning, deeplearning]}
+  NLP (tag): {category: other, group: generic AI concept, aliases: [natural-language-processing, nlp]}
+  Computer vision (tag): {category: other, group: generic AI concept, aliases: [computer-vision, computervision, cv]}
+  RAG (tag): {category: other, group: generic AI concept, aliases: [rag, retrieval-augmented-generation]}
+  AI agents (tag): {category: other, group: generic AI concept, aliases: [ai-agents, ai-agent, agents, agentic-ai, agentic, agent, multi-agent]}
+
+  # ------------------------------------------------------------------ ML libraries (category other)
+  TensorFlow: {category: other, logo: tensorflow, aliases: [tensorflow, tensorflow-lite, tflite, keras-tensorflow]}
+  TensorFlow.js: {category: other, logo: tensorflow, aliases: [tensorflow.js, tensorflowjs, tfjs]}
+  PyTorch: {category: other, logo: pytorch, aliases: [pytorch, pytoch, torch, torchvision]}
+  Keras: {category: other, logo: keras, aliases: [keras]}
+  scikit-learn: {category: other, logo: scikitlearn, aliases: [scikit-learn, sklearn, scikit, scikitlearn]}
+  pandas: {category: other, logo: pandas, aliases: [pandas, panda]}
+  NumPy: {category: other, logo: numpy, aliases: [numpy]}
+  Matplotlib: {category: other, aliases: [matplotlib]}
+  Seaborn: {category: other, aliases: [seaborn]}
+  Plotly: {category: other, logo: plotly, aliases: [plotly, plotly-dash]}
+  SciPy: {category: other, logo: scipy, aliases: [scipy]}
+  OpenCV: {category: other, logo: opencv, aliases: [opencv, cv2, opencv-python, open-cv]}
+  MediaPipe: {category: other, logo: mediapipe, aliases: [mediapipe, google-mediapipe]}
+  YOLO: {category: other, aliases: [yolo, yolov5, yolov8, yolov11, yolo11, ultralytics, yolov7]}
+  NLTK: {category: other, aliases: [nltk]}
+  spaCy: {category: other, logo: spacy, aliases: [spacy]}
+  Jupyter: {category: other, logo: jupyter, aliases: [jupyter, jupyter-notebook, jupyternotebook, jupyter-notebooks, jupyterlab, ipynb]}
+  Google Colab: {category: other, logo: googlecolab, aliases: [colab, google-colab, googlecolab, google-collab, collab]}
+  Kaggle: {category: other, logo: kaggle, aliases: [kaggle]}
+  Pillow: {category: other, aliases: [pillow, pil]}
+  Beautiful Soup: {category: other, aliases: [beautiful-soup, beautifulsoup, beautifulsoup4, bs4]}
+  Selenium: {category: other, logo: selenium, aliases: [selenium]}
+  Teachable Machine: {category: other, aliases: [teachable-machine]}
+  Tesseract: {category: other, aliases: [tesseract, pytesseract, tesseract-ocr]}
+  CUDA: {category: other, logo: nvidia, aliases: [cuda]}
+
+  # ------------------------------------------------------------------ dev tools, platforms, APIs (category other)
+  GitHub: {category: other, logo: github, aliases: [github, github-api, githubapi]}
+  GitHub Actions: {category: other, logo: githubactions, aliases: [github-actions]}
+  Git: {category: other, logo: git, aliases: [git]}
+  GitLab: {category: other, logo: gitlab, aliases: [gitlab]}
+  VS Code: {category: other, aliases: [vscode, visual-studio-code, visualstudiocode, vs-code]}
+  Visual Studio: {category: other, aliases: [visual-studio, visualstudio]}
+  Android Studio: {category: other, logo: androidstudio, aliases: [android-studio, androidstudio]}
+  Xcode: {category: other, logo: xcode, aliases: [xcode]}
+  IntelliJ IDEA: {category: other, logo: intellijidea, aliases: [intellij-idea, intellij]}
+  PyCharm: {category: other, logo: pycharm, aliases: [pycharm]}
+  Android: {category: other, logo: android, aliases: [android]}
+  iOS: {category: other, logo: ios, aliases: [ios]}
+  Unity: {category: other, logo: unity, aliases: [unity, unity3d, unity-3d, unity-engine]}
+  Unreal Engine: {category: other, logo: unrealengine, aliases: [unreal-engine, unreal, unrealengine, ue5, unreal-engine-5]}
+  Godot: {category: other, logo: godotengine, aliases: [godot, godot-engine, godot4]}
+  Lens Studio: {category: other, logo: snapchat, aliases: [lensstudio, lens-studio, lenstudio, lens]}
+  Twilio: {category: other, logo: twilio, aliases: [twilio, twilio-api]}
+  Stripe: {category: other, logo: stripe, aliases: [stripe, stripe-api]}
+  Auth0: {category: other, logo: auth0, aliases: [auth0]}
+  Clerk: {category: other, logo: clerk, aliases: [clerk, clerk-auth]}
+  RevenueCat: {category: other, aliases: [revenuecat]}
+  PropelAuth: {category: other, aliases: [propelauth]}
+  Postman: {category: other, logo: postman, aliases: [postman]}
+  npm: {category: other, logo: npm, aliases: [npm]}
+  PyPI: {category: other, logo: pypi, aliases: [python-package-index, pypi, pip]}
+  Google Maps: {category: other, logo: googlemaps, aliases: [google-maps, googlemaps, google-maps-api, google-maps-platform, google-maps-javascript-api, maps-javascript-api]}
+  Google Places: {category: other, logo: googlemaps, aliases: [google-places, google-places-api]}
+  Mapbox: {category: other, logo: mapbox, aliases: [mapbox]}
+  OpenStreetMap: {category: other, logo: openstreetmap, aliases: [openstreetmap, osm]}
+  Google APIs (other): {category: other, logo: google, aliases: [google, google-api, google-apis]}
+  Discord: {category: other, logo: discord, aliases: [discord, discord-api, discord-bot]}
+  discord.py: {category: other, logo: discord, aliases: [discord.py]}
+  discord.js: {category: other, logo: discord, aliases: [discord.js]}
+  Telegram: {category: other, logo: telegram, aliases: [telegram, telegram-bot, telegram-api]}
+  Slack: {category: other, aliases: [slack, slack-api]}
+  Spotify API: {category: other, logo: spotify, aliases: [spotify, spotify-api, spotify-web-api]}
+  YouTube API: {category: other, logo: youtube, aliases: [youtube, youtube-api, youtube-data-api]}
+  OpenWeatherMap: {category: other, aliases: [openweathermap, openweather, openweathermap-api, openweather-api]}
+  NewsAPI: {category: other, aliases: [newsapi, news-api]}
+  RapidAPI: {category: other, aliases: [rapidapi]}
+  Wix: {category: other, logo: wix, aliases: [wix]}
+  WordPress: {category: other, logo: wordpress, aliases: [wordpress]}
+  Notion: {category: other, logo: notion, aliases: [notion, notion-api]}
+  Excel: {category: other, aliases: [excel, microsoft-excel]}
+  Tableau: {category: other, aliases: [tableau]}
+  Power BI: {category: other, aliases: [powerbi, power-bi]}
+  MIT App Inventor: {category: other, aliases: [mit-app-inventor, app-inventor]}
+  Scratch: {category: other, logo: scratch, aliases: [scratch]}
+  PartyRock: {category: other, aliases: [partyrock, amazon-partyrock]}
+  Pega: {category: other, aliases: [pega]}
+  Unity ML-Agents: {category: other, logo: unity, aliases: [ml-agents, unity-ml-agents]}
+  Linux: {category: other, logo: linux, aliases: [linux]}
+  Ubuntu: {category: other, logo: ubuntu, aliases: [ubuntu]}
+  Nginx: {category: other, logo: nginx, aliases: [nginx]}
+  JWT: {category: other, logo: jsonwebtokens, aliases: [jwt, json-web-token, jsonwebtoken]}
+  OAuth: {category: other, aliases: [oauth, oauth2, oauth-2.0]}
+  WebRTC: {category: other, logo: webrtc, aliases: [webrtc]}
+  WebGL: {category: other, logo: webgl, aliases: [webgl]}
+  Web Speech API: {category: other, aliases: [web-speech-api, webspeech-api, speech-recognition, speechrecognition, speech-recognition-api]}
+  FFmpeg: {category: other, logo: ffmpeg, aliases: [ffmpeg]}
+  Terraform: {category: other, logo: terraform, aliases: [terraform]}
+  Cloudinary: {category: other, logo: cloudinary, aliases: [cloudinary]}
+  SendGrid: {category: other, aliases: [sendgrid]}
+  Mapbox GL: {category: other, logo: mapbox, aliases: [mapbox-gl, mapbox-gl-js]}
+
+  # ------------------------------------------------------------------ web3 (category other unless language)
+  Ethereum: {category: other, logo: ethereum, aliases: [ethereum, eth]}
+  Web3 (tag): {category: other, aliases: [web3, web3.0, web-3]}
+  Blockchain (tag): {category: other, aliases: [blockchain]}
+  Smart contracts (tag): {category: other, aliases: [smart-contracts, smart-contract, smartcontract, smartcontracts]}
+  NFT (tag): {category: other, aliases: [nft, nfts]}
+  Hardhat: {category: other, logo: hardhat, aliases: [hardhat]}
+  Truffle: {category: other, aliases: [truffle, truffle-suite]}
+  Ganache: {category: other, aliases: [ganache]}
+  Foundry: {category: other, aliases: [foundry, foundry-rs]}
+  ethers.js: {category: other, logo: ethers, aliases: [ethers, ethers.js, ethersjs, etherjs, ether.js]}
+  web3.js: {category: other, logo: web3dotjs, aliases: [web3.js, web3js]}
+  wagmi: {category: other, aliases: [wagmi]}
+  MetaMask: {category: other, logo: metamask, aliases: [metamask, meta-mask]}
+  OpenZeppelin: {category: other, logo: openzeppelin, aliases: [openzeppelin, openzepplin, open-zeppelin]}
+  Chainlink: {category: other, logo: chainlink, aliases: [chainlink, chainlink-vrf, chainlink-functions, chainlink-ccip, ccip]}
+  Polygon: {category: other, logo: polygon, aliases: [polygon, matic, polygon-matic]}
+  Solana: {category: other, logo: solana, aliases: [solana]}
+  NEAR: {category: other, aliases: [near, near-protocol, near-api-js, near-sdk, near-sdk-js, near-cli, near-sdk-rs]}
+  Hedera: {category: other, logo: hedera, aliases: [hedera, hedera-hashgraph, hashgraph]}
+  Filecoin: {category: other, logo: filecoin, aliases: [filecoin]}
+  Moralis: {category: other, aliases: [moralis]}
+  Alchemy: {category: other, aliases: [alchemyapi, alchemy, alchemy-api]}
+  Infura: {category: other, logo: infura, aliases: [infura]}
+  The Graph: {category: other, aliases: [thegraph, the-graph]}
+  Internet Computer: {category: other, logo: internetcomputer, aliases: [internetcomputer, internet-computer, icp, dfinity]}
+  TRON: {category: other, aliases: [tron, tronweb]}
+  XRP Ledger: {category: other, logo: xrp, aliases: [xrpl, xrp-ledger, xrp]}
+  Avalanche: {category: other, aliases: [avalanche, avax]}
+  Pinata: {category: other, aliases: [pinata]}
+  thirdweb: {category: other, aliases: [thirdweb]}
+  DeSo: {category: other, aliases: [deso]}
+  Arweave: {category: other, aliases: [arweave]}
+  Cosmos: {category: other, aliases: [cosmos, cosmos-sdk]}
+  Sui: {category: other, logo: sui, aliases: [sui]}
+  Aptos: {category: other, aliases: [aptos]}
+  Base (chain): {category: other, aliases: [base-chain, coinbase-base]}
+  Coinbase: {category: other, logo: coinbase, aliases: [coinbase, coinbase-cdp]}
+  Stellar: {category: other, logo: stellar, aliases: [stellar, soroban]}
+  TigerGraph: {category: database, aliases: [tigergraph, pytigergraph]}
