@@ -15,6 +15,7 @@ import httpx
 from .config import CACHE, LOGS, MIN_INTERVAL_S, USER_AGENT
 
 log = logging.getLogger("hackrace.http")
+SUBDOMAIN_CHECKS = 5
 
 
 class Fetcher:
@@ -23,6 +24,8 @@ class Fetcher:
         self.min_interval = min_interval
         self._last = 0.0
         self._robots: dict[str, urllib.robotparser.RobotFileParser] = {}
+        self._robots_body: dict[str, str] = {}
+        self._sub_ok = 0
         self.client = httpx.Client(headers={"User-Agent": USER_AGENT}, follow_redirects=True,
                                    timeout=httpx.Timeout(30.0, connect=15.0))
         LOGS.mkdir(parents=True, exist_ok=True)
@@ -58,15 +61,29 @@ class Fetcher:
 
     def allowed(self, url: str) -> bool:
         host = urlsplit(url).netloc
-        # every *.devpost.com subdomain serves the same robots.txt as devpost.com;
-        # check each distinct host once anyway, through the same cache and rate limit
-        if host not in self._robots:
-            robots_url = f"https://{host}/robots.txt"
-            status, body = self.get_raw(robots_url, check_robots=False)
+        key = host
+        if host.endswith(".devpost.com"):
+            # hackathon subdomains are one Rails app with one robots.txt. Verify that on the
+            # first few subdomains; once SUBDOMAIN_CHECKS of them match devpost.com's file,
+            # reuse it for every *.devpost.com host instead of spending a request per host.
+            if self._sub_ok >= SUBDOMAIN_CHECKS:
+                key = "devpost.com"
+        if key not in self._robots:
+            status, body = self.get_raw(f"https://{key}/robots.txt", check_robots=False)
+            body = body if status == 200 else ""
             rp = urllib.robotparser.RobotFileParser()
-            rp.parse(body.splitlines() if status == 200 else [])
-            self._robots[host] = rp
-        return self._robots[host].can_fetch(USER_AGENT, url)
+            rp.parse(body.splitlines())
+            self._robots[key] = rp
+            self._robots_body[key] = body
+            if key != "devpost.com" and key.endswith(".devpost.com"):
+                if "devpost.com" not in self._robots_body:
+                    self.allowed("https://devpost.com/")
+                if body == self._robots_body["devpost.com"]:
+                    self._sub_ok += 1
+                else:
+                    self._sub_ok = -10**9      # a mismatch: check every host individually
+                    log.warning("robots.txt on %s differs from devpost.com", key)
+        return self._robots[key].can_fetch(USER_AGENT, url)
 
     # -- fetch ----------------------------------------------------------------
     def get_raw(self, url: str, *, check_robots: bool = True, refresh: bool = False,
