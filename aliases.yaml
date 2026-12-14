@@ -393,6 +393,18 @@ canonical:
   SendGrid: {category: other, aliases: [sendgrid]}
   Mapbox GL: {category: other, logo: mapbox, aliases: [mapbox-gl, mapbox-gl-js]}
 
+  # ------------------------------------------------------------------ generic non-AI tags (category other)
+  API (tag): {category: other, aliases: [api, apis, api-integration, apis-integration]}
+  Database (tag): {category: other, aliases: [database, databases, db]}
+  Cloud (tag): {category: other, aliases: [cloud, cloud-computing]}
+  IoT (tag): {category: other, aliases: [iot, internet-of-things]}
+  AR (tag): {category: other, aliases: [ar, augmented-reality]}
+  VR (tag): {category: other, aliases: [vr, virtual-reality]}
+  Web (tag): {category: other, aliases: [web, web-development, webdev]}
+  Twitter / X API: {category: other, aliases: [twitter, twitter-api, x-api]}
+  PowerPoint: {category: other, aliases: [powerpoint, microsoft-powerpoint]}
+  Requests (Python): {category: other, aliases: [requests, python-requests]}
+
   # ------------------------------------------------------------------ web3 (category other unless language)
   Ethereum: {category: other, logo: ethereum, aliases: [ethereum, eth]}
   Web3 (tag): {category: other, aliases: [web3, web3.0, web-3]}
@@ -433,3 +445,15 @@ canonical:
   Coinbase: {category: other, logo: coinbase, aliases: [coinbase, coinbase-cdp]}
   Stellar: {category: other, logo: stellar, aliases: [stellar, soroban]}
   TigerGraph: {category: database, aliases: [tigergraph, pytigergraph]}
+
+# Pairs flagged by verify's near-duplicate check among the top 150 canonical tags, reviewed
+# by hand and confirmed to be different technologies (kept apart on purpose).
+not_duplicates:
+  - [JavaScript, Java]
+  - [React, React Native]
+  - [Google Cloud, Cloud (tag)]
+  - [Android Studio, Android]
+  - [Google Maps, Google APIs (other)]
+  - [Swift, SwiftUI]
+  - [Web3 (tag), web3.js]
+  - [Web3 (tag), web3.storage]
