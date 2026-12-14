@@ -1,0 +1,183 @@
+canonical,category,group,logo,p1_projects,p1_share,p1_rank,p2_projects,p2_share,p2_rank,rank_change,status,share_change_pp
+Python,language,,python,9884,31.0769,2,808,39.7834,1,1,up,8.7065
+React,frontend,,react,6342,19.9403,5,720,35.4505,2,3,up,15.5102
+TypeScript,language,,typescript,1788,5.6218,11,712,35.0566,3,8,up,29.4348
+JavaScript,language,,javascript,10009,31.4699,1,552,27.1787,4,-3,down,-4.2912
+Gemini,LLM/model API,,googlegemini,1,0.0031,3492,479,23.5844,5,3487,NEW,23.5813
+CSS,frontend,,css,7653,24.0623,4,445,21.9104,6,-2,down,-2.1519
+HTML,frontend,,html5,8299,26.0934,3,415,20.4333,7,-4,down,-5.6601
+Node.js,backend framework,,nodedotjs,3582,11.2624,6,386,19.0054,8,-2,down,7.743
+Tailwind CSS,frontend,,tailwindcss,842,2.6474,25,375,18.4638,9,16,up,15.8164
+Next.js,frontend,,nextdotjs,1301,4.0906,16,339,16.6913,10,6,up,12.6007
+FastAPI,backend framework,,fastapi,233,0.7326,87,322,15.8543,11,76,up,15.1217
+Vite,frontend,,vite,97,0.305,160,292,14.3772,12,148,NEW,14.0722
+OpenAI,LLM/model API,,openai,222,0.698,92,217,10.6844,13,79,up,9.9864
+PostgreSQL,database,,postgresql,524,1.6475,43,202,9.9458,14,29,up,8.2983
+GitHub,other,,github,1731,5.4425,12,195,9.6012,15,-3,down,4.1587
+Vercel,cloud/hosting,,vercel,314,0.9873,70,193,9.5027,16,54,up,8.5154
+Claude,LLM/model API,,claude,0,0.0,,192,9.4535,17,,NEW,9.4535
+AI (generic tag),other,generic AI concept,,228,0.7169,88,177,8.7149,18,70,up,7.998
+Docker,cloud/hosting,,docker,409,1.286,55,158,7.7794,19,36,up,6.4934
+Supabase,database,,supabase,56,0.1761,227,151,7.4348,20,207,NEW,7.2587
+Express.js,backend framework,,express,1449,4.5559,14,145,7.1393,21,-7,down,2.5834
+SQLite,database,,sqlite,357,1.1225,62,136,6.6962,22,40,up,5.5737
+OpenAI Codex,other,AI coding tool,openai,6,0.0189,1059,134,6.5977,23,1036,NEW,6.5788
+API (tag),other,,,928,2.9178,20,118,5.8099,24,-4,down,2.8921
+REST API,backend framework,,,211,0.6634,94,115,5.6622,25,69,up,4.9988
+MCP,agent framework,,modelcontextprotocol,0,0.0,,113,5.5638,26,,NEW,5.5638
+Firebase,cloud/hosting,,firebase,1974,6.2066,10,102,5.0222,27,-17,down,-1.1844
+Vitest,other,,vitest,1,0.0031,3503,94,4.6283,28,3475,NEW,4.6252
+NumPy,other,,numpy,533,1.6758,41,88,4.3328,29,12,up,2.657
+MongoDB,database,,mongodb,1236,3.8862,17,83,4.0867,30,-13,down,0.2005
+Render,cloud/hosting,,render,11,0.0346,669,81,3.9882,31,638,NEW,3.9536
+ElevenLabs,LLM/model API,,elevenlabs,0,0.0,,79,3.8897,32,,NEW,3.8897
+JSON,language,,json,520,1.635,44,78,3.8405,33,11,up,2.2055
+Zod,other,,zod,2,0.0063,2287,76,3.742,34,2253,NEW,3.7357
+AI agents (tag),other,generic AI concept,,0,0.0,,75,3.6928,35,,NEW,3.6928
+Playwright,other,,,2,0.0063,2286,75,3.6928,36,2250,NEW,3.6865
+Git,other,,git,434,1.3646,51,74,3.6435,37,14,up,2.2789
+AWS,cloud/hosting,,amazonwebservices,882,2.7731,23,71,3.4958,38,-15,down,0.7227
+React Native,frontend,,react,718,2.2575,29,71,3.4958,39,-10,down,1.2383
+Three.js,frontend,,threedotjs,152,0.4779,113,71,3.4958,40,73,up,3.0179
+Pydantic,other,,pydantic,1,0.0031,3499,69,3.3973,41,3458,NEW,3.3942
+Pytest,other,,pytest,1,0.0031,3500,66,3.2496,42,3458,NEW,3.2465
+Flask,backend framework,,flask,2151,6.7631,9,63,3.1019,43,-34,down,-3.6612
+Google APIs (other),other,,google,279,0.8772,75,63,3.1019,44,31,up,2.2247
+Uvicorn,backend framework,,,9,0.0283,787,63,3.1019,45,742,NEW,3.0736
+Google Cloud,cloud/hosting,,googlecloud,927,2.9146,21,62,3.0527,46,-25,down,0.1381
+Groq,LLM/model API,,,1,0.0031,3494,61,3.0034,47,3447,NEW,3.0003
+WebSockets,backend framework,,,88,0.2767,176,61,3.0034,48,128,NEW,2.7267
+Expo,frontend,,expo,184,0.5785,106,60,2.9542,49,57,up,2.3757
+PayPal,other,,paypal,10,0.0314,726,60,2.9542,50,676,NEW,2.9228
+Google Cloud Run,cloud/hosting,,googlecloud,18,0.0566,455,59,2.905,51,404,NEW,2.8484
+Framer Motion,frontend,,framer,31,0.0975,330,58,2.8557,52,278,NEW,2.7582
+Cloudflare,cloud/hosting,,cloudflare,74,0.2327,192,57,2.8065,53,139,NEW,2.5738
+Firestore,database,,firebase,187,0.588,103,52,2.5603,54,49,up,1.9723
+RevenueCat,other,,,0,0.0,,52,2.5603,55,,NEW,2.5603
+Streamlit,frontend,,streamlit,270,0.8489,78,52,2.5603,56,22,up,1.7114
+scikit-learn,other,,scikitlearn,355,1.1162,64,49,2.4126,57,7,up,1.2964
+Swift,language,,swift,403,1.2671,56,48,2.3634,58,-2,down,1.0963
+LLM (generic tag),other,generic AI concept,,1,0.0031,3495,47,2.3141,59,3436,NEW,2.311
+Figma,design tool,,figma,2383,7.4925,8,46,2.2649,60,-52,down,-5.2276
+Machine learning (tag),other,generic AI concept,,666,2.094,31,46,2.2649,61,-30,down,0.1709
+PyTorch,other,,pytorch,389,1.2231,59,44,2.1664,62,-3,down,0.9433
+pandas,other,,pandas,609,1.9148,34,43,2.1172,63,-29,down,0.2024
+OpenCV,other,,opencv,590,1.8551,35,41,2.0187,64,-29,down,0.1636
+Vertex AI,LLM/model API,,googlecloud,6,0.0189,1061,41,2.0187,65,996,NEW,1.9998
+C++,language,,cplusplus,767,2.4116,28,39,1.9202,66,-38,down,-0.4914
+Redis,database,,redis,116,0.3647,139,38,1.871,67,72,NEW,1.5063
+Google ADK,agent framework,,,0,0.0,,37,1.8218,68,,NEW,1.8218
+Lucide,design tool,,lucide,0,0.0,,37,1.8218,69,,NEW,1.8218
+OpenStreetMap,other,,openstreetmap,40,0.1258,282,37,1.8218,70,212,NEW,1.696
+SwiftUI,frontend,,swift,110,0.3459,147,36,1.7725,71,76,NEW,1.4266
+Flutter,frontend,,flutter,1157,3.6378,18,35,1.7233,72,-54,down,-1.9145
+VS Code,other,,,445,1.3992,50,35,1.7233,73,-23,down,0.3241
+Web (tag),other,,,94,0.2956,166,35,1.7233,74,92,NEW,1.4277
+Zustand,frontend,,,6,0.0189,1062,35,1.7233,75,987,NEW,1.7044
+Android,other,,android,355,1.1162,63,34,1.6741,76,-13,down,0.5579
+SQLAlchemy,database,,sqlalchemy,95,0.2987,164,34,1.6741,77,87,NEW,1.3754
+iOS,other,,ios,156,0.4905,111,34,1.6741,78,33,up,1.1836
+Arduino,hardware,,arduino,529,1.6633,42,33,1.6248,79,-37,down,-0.0385
+Leaflet,frontend,,leaflet,73,0.2295,194,33,1.6248,80,114,NEW,1.3953
+NVIDIA NIM,LLM/model API,,nvidia,0,0.0,,33,1.6248,81,,NEW,1.6248
+MediaPipe,other,,mediapipe,139,0.437,121,32,1.5756,82,39,NEW,1.1386
+Unity,other,,unity,828,2.6034,26,32,1.5756,83,-57,down,-1.0278
+Amazon Bedrock,LLM/model API,,,0,0.0,,31,1.5263,84,,NEW,1.5263
+C#,language,,,865,2.7197,24,31,1.5263,85,-61,down,-1.1934
+shadcn/ui,frontend,,shadcnui,0,0.0,,31,1.5263,86,,NEW,1.5263
+GitHub Actions,other,,githubactions,23,0.0723,390,30,1.4771,87,303,NEW,1.4048
+Java,language,,openjdk,1549,4.8703,13,29,1.4279,88,-75,down,-3.4424
+Kotlin,language,,kotlin,214,0.6729,93,29,1.4279,89,4,up,0.755
+Railway,cloud/hosting,,railway,14,0.044,561,29,1.4279,90,471,NEW,1.3839
+Recharts,frontend,,,11,0.0346,668,29,1.4279,91,577,NEW,1.3933
+npm,other,,npm,114,0.3584,141,28,1.3786,92,49,NEW,1.0202
+Nebius AI,LLM/model API,,,0,0.0,,27,1.3294,93,,NEW,1.3294
+Cloud (tag),other,,,128,0.4025,129,26,1.2802,94,35,NEW,0.8777
+Claude Code,other,AI coding tool,claude,0,0.0,,25,1.2309,95,,NEW,1.2309
+Prisma,database,,prisma,102,0.3207,155,25,1.2309,96,59,NEW,0.9102
+Web Speech API,other,,,37,0.1163,302,25,1.2309,97,205,NEW,1.1146
+AG Grid,frontend,,,0,0.0,,24,1.1817,98,,NEW,1.1817
+JWT,other,,jsonwebtokens,52,0.1635,235,24,1.1817,99,136,NEW,1.0182
+OpenRouter,LLM/model API,,,0,0.0,,24,1.1817,100,,NEW,1.1817
+RAG (tag),other,generic AI concept,,0,0.0,,24,1.1817,101,,NEW,1.1817
+Pillow,other,,,71,0.2232,196,23,1.1324,102,94,NEW,0.9092
+ESP32,hardware,,espressif,89,0.2798,174,22,1.0832,103,71,NEW,0.8034
+Ollama,LLM/model API,,ollama,0,0.0,,22,1.0832,104,,NEW,1.0832
+Whisper,LLM/model API,,,10,0.0314,727,22,1.0832,105,622,NEW,1.0518
+AWS Lambda,cloud/hosting,,awslambda,91,0.2861,171,21,1.034,106,65,NEW,0.7479
+Blender,design tool,,blender,275,0.8646,76,21,1.034,107,-31,down,0.1694
+Google Maps,other,,googlemaps,558,1.7544,40,21,1.034,108,-68,down,-0.7204
+SQL,database,,,433,1.3614,52,21,1.034,109,-57,down,-0.3274
+Computer vision (tag),other,generic AI concept,,80,0.2515,186,20,0.9847,110,76,NEW,0.7332
+Dart,language,,dart,622,1.9557,33,20,0.9847,111,-78,down,-0.971
+FFmpeg,other,,ffmpeg,22,0.0692,405,20,0.9847,112,293,NEW,0.9155
+Rust,language,,rust,567,1.7827,39,20,0.9847,113,-74,down,-0.798
+Strands Agents,agent framework,,,0,0.0,,20,0.9847,114,,NEW,0.9847
+Chrome,other,,googlechrome,150,0.4716,116,19,0.9355,115,1,up,0.4639
+Devvit (Reddit),other,,reddit,0,0.0,,19,0.9355,116,,NEW,0.9355
+Firebase AI Logic,LLM/model API,,firebase,0,0.0,,19,0.9355,117,,NEW,0.9355
+Go,language,,go,336,1.0564,65,19,0.9355,118,-53,down,-0.1209
+Google Antigravity,other,AI coding tool,,0,0.0,,19,0.9355,119,,NEW,0.9355
+Hono,backend framework,,hono,0,0.0,,19,0.9355,120,,NEW,0.9355
+NLP (tag),other,generic AI concept,,323,1.0156,68,17,0.837,133,-65,DROPPED,-0.1786
+Twilio,other,,twilio,929,2.9209,19,17,0.837,135,-116,DROPPED,-2.0839
+Matplotlib,other,,,210,0.6603,95,15,0.7386,146,-51,DROPPED,0.0783
+Raspberry Pi,hardware,,raspberrypi,203,0.6383,97,14,0.6893,157,-60,DROPPED,0.051
+Xcode,other,,xcode,182,0.5722,108,13,0.6401,164,-56,DROPPED,0.0679
+Netlify,cloud/hosting,,netlify,192,0.6037,101,12,0.5908,169,-68,DROPPED,-0.0129
+TensorFlow,other,,tensorflow,900,2.8297,22,12,0.5908,170,-148,DROPPED,-2.2389
+Canva,design tool,,canva,390,1.2262,58,11,0.5416,182,-124,DROPPED,-0.6846
+MySQL,database,,mysql,584,1.8362,37,11,0.5416,189,-152,DROPPED,-1.2946
+Axios,frontend,,axios,171,0.5377,109,10,0.4924,201,-92,DROPPED,-0.0453
+Solidity,language,,solidity,2527,7.9453,7,10,0.4924,210,-203,DROPPED,-7.4529
+C,language,,c,237,0.7452,85,9,0.4431,219,-134,DROPPED,-0.3021
+Replit,cloud/hosting,,replit,486,1.5281,46,9,0.4431,224,-178,DROPPED,-1.085
+Azure,cloud/hosting,,,432,1.3583,53,8,0.3939,238,-185,DROPPED,-0.9644
+Mongoose,database,,mongoose,147,0.4622,117,8,0.3939,243,-126,DROPPED,-0.0683
+Socket.IO,backend framework,,socketdotio,223,0.7011,91,8,0.3939,246,-155,DROPPED,-0.3072
+Blockchain (tag),other,,,393,1.2357,57,7,0.3447,271,-214,DROPPED,-0.891
+CockroachDB,database,,cockroachlabs,263,0.8269,81,7,0.3447,272,-191,DROPPED,-0.4822
+PHP,language,,php,458,1.44,48,7,0.3447,277,-229,DROPPED,-1.0953
+Vue.js,frontend,,vuedotjs,447,1.4054,49,7,0.3447,279,-230,DROPPED,-1.0607
+Pygame,other,,,331,1.0407,66,6,0.2954,318,-252,DROPPED,-0.7453
+Bootstrap,frontend,,bootstrap,1379,4.3358,15,5,0.2462,365,-350,DROPPED,-4.0896
+Android Studio,other,,androidstudio,584,1.8362,36,4,0.1969,436,-400,DROPPED,-1.6393
+Django,backend framework,,django,694,2.182,30,4,0.1969,439,-409,DROPPED,-1.9851
+Lens Studio,other,,snapchat,244,0.7672,83,4,0.1969,442,-359,DROPPED,-0.5703
+Tkinter,frontend,,,234,0.7357,86,4,0.1969,450,-364,DROPPED,-0.5388
+Discord,other,,discord,286,0.8992,74,3,0.1477,553,-479,DROPPED,-0.7515
+Ethereum,other,,ethereum,201,0.632,98,3,0.1477,554,-456,DROPPED,-0.4843
+Google Colab,other,,googlecolab,151,0.4748,114,3,0.1477,558,-444,DROPPED,-0.3271
+Hardhat,other,,hardhat,627,1.9714,32,3,0.1477,560,-528,DROPPED,-1.8237
+Jupyter,other,,jupyter,270,0.8489,77,3,0.1477,562,-485,DROPPED,-0.7012
+Material UI,frontend,,mui,320,1.0061,69,3,0.1477,564,-495,DROPPED,-0.8584
+Polygon,other,,polygon,501,1.5752,45,3,0.1477,567,-522,DROPPED,-1.4275
+Visual Studio,other,,,388,1.2199,60,3,0.1477,575,-515,DROPPED,-1.0722
+ethers.js,other,,ethers,410,1.2891,54,3,0.1477,629,-575,DROPPED,-1.1414
+Adobe Illustrator,design tool,,,196,0.6163,99,2,0.0985,785,-686,DROPPED,-0.5178
+Adobe Photoshop,design tool,,,286,0.8992,73,2,0.0985,786,-713,DROPPED,-0.8007
+Angular,frontend,,angular,288,0.9055,72,2,0.0985,787,-715,DROPPED,-0.807
+Beautiful Soup,other,,,190,0.5974,102,2,0.0985,790,-688,DROPPED,-0.4989
+GraphQL,backend framework,,graphql,205,0.6446,96,2,0.0985,795,-699,DROPPED,-0.5461
+Keras,other,,keras,266,0.8363,79,2,0.0985,796,-717,DROPPED,-0.7378
+MetaMask,other,,metamask,227,0.7137,89,2,0.0985,799,-710,DROPPED,-0.6152
+XML,language,,,183,0.5754,107,2,0.0985,805,-698,DROPPED,-0.4769
+AssemblyAI,LLM/model API,,,146,0.459,118,1,0.0492,1272,-1154,DROPPED,-0.4098
+IPFS,database,,ipfs,826,2.5971,27,1,0.0492,1286,-1259,DROPPED,-2.5479
+Sass,frontend,,sass,243,0.764,84,1,0.0492,1298,-1214,DROPPED,-0.7148
+Web3 (tag),other,,,358,1.1256,61,1,0.0492,1304,-1243,DROPPED,-1.0764
+Alchemy,other,,,150,0.4716,115,0,0.0,,,DROPPED,-0.4716
+Chainlink,other,,chainlink,473,1.4872,47,0,0.0,,,DROPPED,-1.4872
+Chakra UI,frontend,,chakraui,184,0.5785,105,0,0.0,,,DROPPED,-0.5785
+Cohere,LLM/model API,,,226,0.7106,90,0,0.0,,,DROPPED,-0.7106
+Domain.com,cloud/hosting,,,144,0.4528,119,0,0.0,,,DROPPED,-0.4528
+Filecoin,other,,filecoin,186,0.5848,104,0,0.0,,,DROPPED,-0.5848
+Heroku,cloud/hosting,,heroku,568,1.7859,38,0,0.0,,,DROPPED,-1.7859
+Moralis,other,,,264,0.8301,80,0,0.0,,,DROPPED,-0.8301
+Motoko,language,,,163,0.5125,110,0,0.0,,,DROPPED,-0.5125
+NEAR,other,,,296,0.9307,71,0,0.0,,,DROPPED,-0.9307
+Truffle,other,,,194,0.61,100,0,0.0,,,DROPPED,-0.61
+Twitter / X API,other,,,142,0.4465,120,0,0.0,,,DROPPED,-0.4465
+Velo by Wix,backend framework,,wix,153,0.4811,112,0,0.0,,,DROPPED,-0.4811
+Wix,other,,wix,257,0.808,82,0,0.0,,,DROPPED,-0.808
+jQuery,frontend,,jquery,324,1.0187,67,0,0.0,,,DROPPED,-1.0187
