@@ -176,7 +176,9 @@ def compute(con) -> tuple[dict, dict[str, pd.DataFrame]]:
     # bias control
     a, b = tables["all"].set_index("canonical"), tables["no_ai_sponsor"].set_index("canonical")
     common = a.index.intersection(b.index)
-    pr = a.loc[common, "p2_rank"].astype(float).rank().corr(b.loc[common, "p2_rank"].astype(float).rank())  # Spearman
+    ra, rb = a.loc[common, "p2_rank"].astype(float), b.loc[common, "p2_rank"].astype(float)
+    both = ra.notna() & rb.notna()
+    pr = ra[both].rank().corr(rb[both].rank())  # Spearman over tags ranked in both cuts
     st_changed = int((a.loc[common, "status"] != b.loc[common, "status"]).sum())
     r_all = {x["name"] for x in figs["cuts"]["all"]["risers"]}
     r_noai = {x["name"] for x in figs["cuts"]["no_ai_sponsor"]["risers"]}
