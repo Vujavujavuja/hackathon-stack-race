@@ -71,6 +71,9 @@ def render(f: dict) -> str:
       f"({100 * cov.get('coverage_listing', 0):.1f}%), {_n(cov.get('in_hf_with_projects'))} with projects "
       f"({100 * cov.get('coverage_with_projects', 0):.1f}%). The second figure is under the 80% threshold, so the "
       f"P1 hackathons missing from HF were scraped.\n")
+    a(f"Gallery pages of scraped hackathons list {_n(sc.get('gallery_listed_urls', 0))} project URLs; their headers "
+      f"state {_n(sc.get('gallery_stated_total', 0))} submissions. The difference is submissions counted by Devpost "
+      f"but not shown in the public gallery (no page shows a duplicate; some pages show fewer than 24 entries).\n")
     fetched = sc.get("parsed", 0)
     total = sc.get("gallery_urls", 0)
     a(f"Project pages parsed from scraped galleries: {_n(fetched)} of {_n(total)} gallery project URLs "

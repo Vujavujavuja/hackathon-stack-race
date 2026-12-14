@@ -155,6 +155,18 @@ def build_scraped_projects(f: Fetcher, hacks: dict[int, dict]) -> tuple[list[dic
             for u in urls:
                 url_hacks[u].append(hid)
     stats = collections.Counter(gallery_urls=len(url_hacks))
+    # gallery headers state a total ("1 - 24 of N") that includes projects not shown publicly
+    from .scrape import gallery_page_url
+    from .parse import parse_gallery
+    for hid in gal:
+        h = hacks.get(int(hid))
+        u = gallery_page_url(h["url"], 1) if h else None
+        if u and f.cached(u):
+            st, body = f._read(u)
+            if st == 200:
+                g = parse_gallery(body)
+                stats["gallery_stated_total"] += g["total"] if g["total"] is not None else len(g["project_urls"])
+                stats["gallery_listed_urls"] += len(gal[hid])
     out = []
     for url, hids in url_hacks.items():
         if not f.cached(url):
