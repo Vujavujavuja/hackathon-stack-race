@@ -193,14 +193,25 @@ def draw(cut: str, df: pd.DataFrame, size: tuple[int, int], n_tiles: int, meta: 
         ax.text(x, M - 6, word.strip(), fontproperties=SERIF, fontsize=pt(hpx, dpi), color=col, va="top", ha="left")
         x += text_w(word.strip(), hpx, SERIF) + hpx * 0.26
     sub_y = M + hpx * 1.08
-    sub = (f"{CUT_LABEL[cut]}. Tile size: share of Devpost projects using the technology, "
-           f"Dec 2025 to Nov 2026 (n = {meta['n_p2']:,}).")
-    sub2 = f"Colour: change in rank vs Dec 2021 to Nov 2022 (n = {meta['n_p1']:,}). Top {n_tiles} by share."
+    paras = [f"{CUT_LABEL[cut]}. Tile size: share of Devpost projects using the technology, "
+             f"Dec 2025 to Nov 2026 (n = {meta['n_p2']:,}).",
+             f"Colour: change in rank vs Dec 2021 to Nov 2022 (n = {meta['n_p1']:,}). Top {n_tiles} by share."]
     fs_sub = 19 if H > W else 17
-    for i, s in enumerate((sub, sub2)):
+    lines = []
+    for para in paras:                       # greedy wrap to the canvas width
+        cur = ""
+        for word in para.split():
+            cand = f"{cur} {word}".strip()
+            if cur and text_w(cand, fs_sub, SANS) > W - 2 * M:
+                lines.append(cur)
+                cur = word
+            else:
+                cur = cand
+        lines.append(cur)
+    for i, s in enumerate(lines):
         ax.text(M, sub_y + i * fs_sub * 1.4, s, fontproperties=SANS, fontsize=pt(fs_sub, dpi), color=MUTED, va="top")
 
-    top = sub_y + 2 * fs_sub * 1.4 + 22
+    top = sub_y + len(lines) * fs_sub * 1.4 + 22
     legend_h, footer_h = 40, 34
     bottom = H - M - footer_h - legend_h - 12
     tw, th = W - 2 * M, bottom - top
