@@ -1,0 +1,801 @@
+[
+ {
+  "name": "Python",
+  "status": "up",
+  "rank_change": 1,
+  "label": "\u25b21",
+  "colour": "#1E9E4A",
+  "p2_share": 39.7834,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   47.0,
+   221.6,
+   351.8,
+   237.6
+  ]
+ },
+ {
+  "name": "React",
+  "status": "up",
+  "rank_change": 3,
+  "label": "\u25b23",
+  "colour": "#1E9E4A",
+  "p2_share": 35.4505,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   404.8,
+   221.6,
+   312.9,
+   237.6
+  ]
+ },
+ {
+  "name": "TypeScript",
+  "status": "up",
+  "rank_change": 8,
+  "label": "\u25b28",
+  "colour": "#1E9E4A",
+  "p2_share": 35.0566,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   723.7,
+   221.6,
+   309.3,
+   237.6
+  ]
+ },
+ {
+  "name": "JavaScript",
+  "status": "down",
+  "rank_change": -3,
+  "label": "\u25bc3",
+  "colour": "#D93A2F",
+  "p2_share": 27.1787,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   47.0,
+   465.2,
+   204.1,
+   277.4
+  ]
+ },
+ {
+  "name": "Gemini",
+  "status": "NEW",
+  "rank_change": 3487,
+  "label": "NEW",
+  "colour": "#0B5E2C",
+  "p2_share": 23.5844,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   47.0,
+   748.6,
+   204.1,
+   239.9
+  ]
+ },
+ {
+  "name": "CSS",
+  "status": "down",
+  "rank_change": -2,
+  "label": "\u25bc2",
+  "colour": "#D93A2F",
+  "p2_share": 21.9104,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   47.0,
+   994.5,
+   204.1,
+   222.5
+  ]
+ },
+ {
+  "name": "HTML",
+  "status": "down",
+  "rank_change": -4,
+  "label": "\u25bc4",
+  "colour": "#D93A2F",
+  "p2_share": 20.4333,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   257.1,
+   465.2,
+   209.7,
+   201.6
+  ]
+ },
+ {
+  "name": "Node.js",
+  "status": "down",
+  "rank_change": -2,
+  "label": "\u25bc2",
+  "colour": "#D93A2F",
+  "p2_share": 19.0054,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   257.1,
+   672.7,
+   209.7,
+   187.1
+  ]
+ },
+ {
+  "name": "Tailwind CSS",
+  "status": "up",
+  "rank_change": 16,
+  "label": "\u25b216",
+  "colour": "#1E9E4A",
+  "p2_share": 18.4638,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   257.1,
+   865.8,
+   209.7,
+   181.6
+  ]
+ },
+ {
+  "name": "Next.js",
+  "status": "up",
+  "rank_change": 6,
+  "label": "\u25b26",
+  "colour": "#1E9E4A",
+  "p2_share": 16.6913,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   257.1,
+   1053.4,
+   209.7,
+   163.6
+  ]
+ },
+ {
+  "name": "FastAPI",
+  "status": "up",
+  "rank_change": 76,
+  "label": "\u25b276",
+  "colour": "#1E9E4A",
+  "p2_share": 15.8543,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   472.8,
+   465.2,
+   213.4,
+   152.3
+  ]
+ },
+ {
+  "name": "Vite",
+  "status": "NEW",
+  "rank_change": 148,
+  "label": "NEW",
+  "colour": "#0B5E2C",
+  "p2_share": 14.3772,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   692.2,
+   465.2,
+   193.0,
+   152.3
+  ]
+ },
+ {
+  "name": "OpenAI",
+  "status": "up",
+  "rank_change": 79,
+  "label": "\u25b279",
+  "colour": "#1E9E4A",
+  "p2_share": 10.6844,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   891.1,
+   465.2,
+   141.9,
+   152.3
+  ]
+ },
+ {
+  "name": "PostgreSQL",
+  "status": "up",
+  "rank_change": 29,
+  "label": "\u25b229",
+  "colour": "#1E9E4A",
+  "p2_share": 9.9458,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   472.8,
+   623.5,
+   140.3,
+   143.0
+  ]
+ },
+ {
+  "name": "GitHub",
+  "status": "down",
+  "rank_change": -3,
+  "label": "\u25bc3",
+  "colour": "#D93A2F",
+  "p2_share": 9.6012,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   619.0,
+   623.5,
+   135.2,
+   143.0
+  ]
+ },
+ {
+  "name": "Vercel",
+  "status": "up",
+  "rank_change": 54,
+  "label": "\u25b254",
+  "colour": "#1E9E4A",
+  "p2_share": 9.5027,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   760.2,
+   623.5,
+   133.8,
+   143.0
+  ]
+ },
+ {
+  "name": "Claude",
+  "status": "NEW",
+  "rank_change": null,
+  "label": "NEW",
+  "colour": "#0B5E2C",
+  "p2_share": 9.4535,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   900.0,
+   623.5,
+   133.0,
+   143.0
+  ]
+ },
+ {
+  "name": "AI (generic tag)",
+  "status": "up",
+  "rank_change": 70,
+  "label": "\u25b270",
+  "colour": "#1E9E4A",
+  "p2_share": 8.7149,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   472.8,
+   772.4,
+   110.4,
+   158.1
+  ]
+ },
+ {
+  "name": "Docker",
+  "status": "up",
+  "rank_change": 36,
+  "label": "\u25b236",
+  "colour": "#1E9E4A",
+  "p2_share": 7.7794,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   472.8,
+   936.5,
+   110.4,
+   140.5
+  ]
+ },
+ {
+  "name": "Supabase",
+  "status": "NEW",
+  "rank_change": 207,
+  "label": "NEW",
+  "colour": "#0B5E2C",
+  "p2_share": 7.4348,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   472.8,
+   1083.0,
+   110.4,
+   134.0
+  ]
+ },
+ {
+  "name": "Express.js",
+  "status": "down",
+  "rank_change": -7,
+  "label": "\u25bc7",
+  "colour": "#D93A2F",
+  "p2_share": 7.1393,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   589.1,
+   772.4,
+   116.4,
+   121.8
+  ]
+ },
+ {
+  "name": "SQLite",
+  "status": "up",
+  "rank_change": 40,
+  "label": "\u25b240",
+  "colour": "#1E9E4A",
+  "p2_share": 6.6962,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   711.5,
+   772.4,
+   108.8,
+   121.8
+  ]
+ },
+ {
+  "name": "OpenAI Codex",
+  "status": "NEW",
+  "rank_change": 1036,
+  "label": "NEW",
+  "colour": "#0B5E2C",
+  "p2_share": 6.5977,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   826.3,
+   772.4,
+   107.1,
+   121.8
+  ]
+ },
+ {
+  "name": "API (tag)",
+  "status": "down",
+  "rank_change": -4,
+  "label": "\u25bc4",
+  "colour": "#D93A2F",
+  "p2_share": 5.8099,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   939.4,
+   772.4,
+   93.6,
+   121.8
+  ]
+ },
+ {
+  "name": "REST API",
+  "status": "up",
+  "rank_change": 69,
+  "label": "\u25b269",
+  "colour": "#1E9E4A",
+  "p2_share": 5.6622,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   589.1,
+   900.2,
+   104.3,
+   106.5
+  ]
+ },
+ {
+  "name": "MCP",
+  "status": "NEW",
+  "rank_change": null,
+  "label": "NEW",
+  "colour": "#0B5E2C",
+  "p2_share": 5.5638,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   589.1,
+   1012.7,
+   104.3,
+   104.5
+  ]
+ },
+ {
+  "name": "Firebase",
+  "status": "down",
+  "rank_change": -17,
+  "label": "\u25bc17",
+  "colour": "#D93A2F",
+  "p2_share": 5.0222,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   589.1,
+   1123.2,
+   104.3,
+   93.8
+  ]
+ },
+ {
+  "name": "Vitest",
+  "status": "NEW",
+  "rank_change": 3475,
+  "label": "NEW",
+  "colour": "#0B5E2C",
+  "p2_share": 4.6283,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   699.4,
+   900.2,
+   82.6,
+   108.5
+  ]
+ },
+ {
+  "name": "NumPy",
+  "status": "up",
+  "rank_change": 12,
+  "label": "\u25b212",
+  "colour": "#1E9E4A",
+  "p2_share": 4.3328,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   699.4,
+   1014.7,
+   82.6,
+   101.2
+  ]
+ },
+ {
+  "name": "MongoDB",
+  "status": "down",
+  "rank_change": -13,
+  "label": "\u25bc13",
+  "colour": "#D93A2F",
+  "p2_share": 4.0867,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   699.4,
+   1121.9,
+   82.6,
+   95.1
+  ]
+ },
+ {
+  "name": "Render",
+  "status": "NEW",
+  "rank_change": 638,
+  "label": "NEW",
+  "colour": "#0B5E2C",
+  "p2_share": 3.9882,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   788.0,
+   900.2,
+   79.4,
+   96.3
+  ]
+ },
+ {
+  "name": "ElevenLabs",
+  "status": "NEW",
+  "rank_change": null,
+  "label": "NEW",
+  "colour": "#0B5E2C",
+  "p2_share": 3.8897,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   873.4,
+   900.2,
+   77.3,
+   96.3
+  ]
+ },
+ {
+  "name": "JSON",
+  "status": "up",
+  "rank_change": 11,
+  "label": "\u25b211",
+  "colour": "#1E9E4A",
+  "p2_share": 3.8405,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   956.7,
+   900.2,
+   76.3,
+   96.3
+  ]
+ },
+ {
+  "name": "Zod",
+  "status": "NEW",
+  "rank_change": 2253,
+  "label": "NEW",
+  "colour": "#0B5E2C",
+  "p2_share": 3.742,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   788.0,
+   1002.5,
+   67.9,
+   105.0
+  ]
+ },
+ {
+  "name": "AI agents (tag)",
+  "status": "NEW",
+  "rank_change": null,
+  "label": "NEW",
+  "colour": "#0B5E2C",
+  "p2_share": 3.6928,
+  "layout": "vertical",
+  "shown": [
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   788.0,
+   1113.5,
+   67.9,
+   103.5
+  ]
+ },
+ {
+  "name": "Playwright",
+  "status": "NEW",
+  "rank_change": 2250,
+  "label": "NEW",
+  "colour": "#0B5E2C",
+  "p2_share": 3.6928,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   861.9,
+   1002.5,
+   83.2,
+   84.7
+  ]
+ },
+ {
+  "name": "Git",
+  "status": "up",
+  "rank_change": 14,
+  "label": "\u25b214",
+  "colour": "#1E9E4A",
+  "p2_share": 3.6435,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   951.0,
+   1002.5,
+   82.0,
+   84.7
+  ]
+ },
+ {
+  "name": "AWS",
+  "status": "down",
+  "rank_change": -15,
+  "label": "\u25bc15",
+  "colour": "#D93A2F",
+  "p2_share": 3.4958,
+  "layout": "horizontal",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   861.9,
+   1093.3,
+   112.1,
+   58.9
+  ]
+ },
+ {
+  "name": "React Native",
+  "status": "down",
+  "rank_change": -10,
+  "label": "\u25bc10",
+  "colour": "#D93A2F",
+  "p2_share": 3.4958,
+  "layout": "horizontal",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   861.9,
+   1158.1,
+   112.1,
+   58.9
+  ]
+ },
+ {
+  "name": "Three.js",
+  "status": "up",
+  "rank_change": 73,
+  "label": "\u25b273",
+  "colour": "#1E9E4A",
+  "p2_share": 3.4958,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   980.0,
+   1093.3,
+   53.0,
+   123.7
+  ]
+ }
+]
