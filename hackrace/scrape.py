@@ -154,8 +154,11 @@ def run() -> None:
     # 3. P1 multi-hackathon prize projects (HF's prize column is per project)
     scrape_projects(f, hf_multi_hackathon_project_urls("P1"), "p1multi")
 
-    # 4. hackathon pages for both windows (sponsors for the bias cut, exact dates)
-    scrape_pages(f, p2 + p1)
+    # 4. hackathon pages (sponsors for the bias cut, exact dates), only for hackathons that
+    #    have projects in the dataset: a gallery with projects, or projects in HF
+    from .fetch import hf_hackathon_ids_with_projects
+    with_projects = {int(k) for k, v in gal.items() if v} | hf_hackathon_ids_with_projects()
+    scrape_pages(f, [h for h in p2 + p1 if h["hackathon_id"] in with_projects])
 
     # 5. every gallery project page, shuffled: the long tail of the crawl
     scrape_projects(f, [u for v in gal.values() for u in v], "gallery")
