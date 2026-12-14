@@ -277,7 +277,7 @@ canonical:
   GitHub Copilot: {category: other, group: AI coding tool, logo: githubcopilot, aliases: [github-copilot, copilot, githubcopilot, copilot-agent]}
   Windsurf: {category: other, group: AI coding tool, logo: windsurf, aliases: [windsurf, codeium]}
   Lovable: {category: other, group: AI coding tool, aliases: [lovable, lovable.dev, lovable-ai]}
-  Bolt.new: {category: other, group: AI coding tool, aliases: [bolt.new, bolt, boltnew, bolt.diy, bolt-new]}
+  Bolt.new: {category: other, group: AI coding tool, aliases: [bolt.new, boltnew, bolt.diy, bolt-new]}
   v0: {category: other, group: AI coding tool, logo: v0, aliases: [v0, v0.dev, vercel-v0]}
   Kiro: {category: other, group: AI coding tool, aliases: [kiro, kiro-ide, amazon-kiro, aws-kiro]}
   Gemini CLI: {category: other, group: AI coding tool, logo: googlegemini, aliases: [gemini-cli, geminicli]}
