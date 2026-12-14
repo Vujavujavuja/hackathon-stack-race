@@ -1,6 +1,7 @@
 """Polite, cached HTTP fetcher: 1 request/second, robots.txt, retries, on-disk cache."""
 from __future__ import annotations
 
+import fcntl
 import gzip
 import hashlib
 import json
@@ -16,13 +17,13 @@ from .config import CACHE, LOGS, MIN_INTERVAL_S, USER_AGENT
 
 log = logging.getLogger("hackrace.http")
 SUBDOMAIN_CHECKS = 5
+RATE_FILE = LOGS / ".last_request"
 
 
 class Fetcher:
     def __init__(self, cache_dir: Path = CACHE, min_interval: float = MIN_INTERVAL_S):
         self.cache_dir = cache_dir
         self.min_interval = min_interval
-        self._last = 0.0
         self._robots: dict[str, urllib.robotparser.RobotFileParser] = {}
         self._robots_body: dict[str, str] = {}
         self._sub_ok = 0
@@ -54,10 +55,23 @@ class Fetcher:
 
     # -- politeness ---------------------------------------------------------
     def _wait(self) -> None:
-        dt_ = time.monotonic() - self._last
-        if dt_ < self.min_interval:
-            time.sleep(self.min_interval - dt_)
-        self._last = time.monotonic()
+        """Global throttle shared by every hackrace process on this machine (scrape and
+        verify may run at once): a lock file holds the time of the last request."""
+        with RATE_FILE.open("a+") as fh:
+            fcntl.flock(fh, fcntl.LOCK_EX)
+            fh.seek(0)
+            try:
+                last = float(fh.read().strip() or 0)
+            except ValueError:
+                last = 0.0
+            wait = last + self.min_interval - time.time()
+            if wait > 0:
+                time.sleep(wait)
+            fh.seek(0)
+            fh.truncate()
+            fh.write(f"{time.time():.3f}")
+            fh.flush()
+            fcntl.flock(fh, fcntl.LOCK_UN)
 
     def allowed(self, url: str) -> bool:
         host = urlsplit(url).netloc
