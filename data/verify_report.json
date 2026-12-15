@@ -1,6 +1,10 @@
 {
- "passed": 801,
+ "passed": 817,
  "failures": [],
+ "parser_agreement": {
+  "compared": 384,
+  "within_10pct": 378
+ },
  "spot_check": {
   "checked": 30,
   "tags_match": 30,
