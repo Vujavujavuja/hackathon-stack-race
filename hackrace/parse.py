@@ -125,4 +125,27 @@ def parse_project(html: str) -> dict:
                             "hackathon_slug": host_slug(a.attributes.get("href") or ""),
                             "hackathon_name": _text(a), "prizes": prizes})
     team = tree.css("#app-team li.software-team-member")
-    return {"title": title, "tags": tags, "submissions": submissions, "team_size": len(team)}
+    return {"title": title, "tags": tags, "submissions": submissions, "team_size": len(team),
+            "writeup": parse_writeup(tree)}
+
+
+def _clean_ws(s: str) -> str:
+    return re.sub(r"[ \t\r\f\v ]+", " ", s).strip()
+
+
+def parse_writeup(tree) -> str:
+    """The project write-up in the same shape as the HF dataset's `full_desc`: gallery captions,
+    then the write-up blocks (headings, paragraphs, list items), separated by blank lines."""
+    root = tree.css_first("#app-details-left")
+    if root is None:
+        return ""
+    blocks = [_clean_ws(_text(i)) for i in root.css("#gallery li p i")]
+    body = next((d for d in root.iter() if d.tag == "div" and not d.attributes.get("id")
+                 and "app-links" not in (d.attributes.get("class") or "")), None)
+    if body is not None:
+        for el in body.iter():
+            if el.tag in ("ul", "ol"):
+                blocks += [_clean_ws(li.text(deep=True, separator=" ")) for li in el.css("li")]
+            else:
+                blocks.append(_clean_ws(el.text(deep=True, separator=" ")))
+    return "\n\n".join(b for b in blocks if b)
