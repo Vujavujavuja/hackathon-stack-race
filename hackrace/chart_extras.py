@@ -362,36 +362,47 @@ def run() -> None:
 
 # --------------------------------------------------------------------------- plain figure
 def topics_paper(e) -> dict:
-    """Plain matplotlib figure of the topic shares: paired dots with 95% Wilson CIs, no house
-    style, headline or footer. Written as PNG (300 dpi), SVG and PDF."""
+    """Plain matplotlib slope chart of topic shares, P1 -> P2: no house style, headline or
+    footer. Blue = rose, red = fell, grey = 95% CIs overlap. PNG (300 dpi), SVG and PDF."""
     c = e["topics"]["cuts"]["all"]
     types = set(e["topics"]["types"])
-    names = sorted(c["P2"]["topics"], key=lambda n: c["P2"]["topics"][n]["pct"])
+    names = list(c["P1"]["topics"])
     with plt.rc_context({"font.family": "serif", "font.serif": ["DejaVu Serif"], "font.size": 9,
                          "axes.spines.top": False, "axes.spines.right": False, "svg.fonttype": "none"}):
-        fig, ax = plt.subplots(figsize=(6.5, 4.6))
-        y = list(range(len(names)))
-        for per, off, kw in (("P1", -0.15, dict(color="0.55", marker="o", mfc="white", label=f"{P1_LABEL} (n = {c['P1']['writeups']:,})")),
-                             ("P2", 0.15, dict(color="black", marker="o", label=f"{P2_LABEL} (n = {c['P2']['writeups']:,})"))):
-            t = c[per]["topics"]
-            pct = [t[n]["pct"] for n in names]
-            err = [[p - t[n]["ci95"][0] for n, p in zip(names, pct)], [t[n]["ci95"][1] - p for n, p in zip(names, pct)]]
-            ax.errorbar(pct, [v + off for v in y], xerr=err, ls="none", ms=4.5, capsize=2, elinewidth=0.8, **kw)
-        for i, n in enumerate(names):
-            ax.plot([c["P1"]["topics"][n]["pct"], c["P2"]["topics"][n]["pct"]], [i - 0.15, i + 0.15],
-                    color="0.8", lw=0.6, zorder=0)
-        ax.set_yticks(y, [n + (" (project type)" if n in types else "") for n in names])
-        ax.set_xlabel("Share of project write-ups (%)")
-        ax.set_xlim(0, None)
-        ax.grid(axis="x", color="0.92", lw=0.6)
-        ax.set_axisbelow(True)
-        ax.legend(frameon=False, loc="lower right", fontsize=8)
+        fig, ax = plt.subplots(figsize=(6.5, 6.0))
+        vmax = max(c[p]["topics"][n]["pct"] for p in ("P1", "P2") for n in names)
+        ytop = math.ceil(vmax / 5) * 5
+        gap = ytop * 0.028
+        rows = []
+        for n in names:
+            a, b = c["P1"]["topics"][n], c["P2"]["topics"][n]
+            col = "tab:blue" if b["ci95"][0] > a["ci95"][1] else "tab:red" if b["ci95"][1] < a["ci95"][0] else "0.65"
+            rows.append((n, a["pct"], b["pct"], col))
+        floor = -3 * gap
+        la = spread([r[1] for r in rows], gap, floor, ytop)
+        lb = spread([r[2] for r in rows], gap, floor, ytop)
+        for (n, a, b, col), ya, yb in zip(rows, la, lb):
+            label = n + (" (type)" if n in types else "")
+            ax.plot([0, 1], [a, b], color=col, lw=1.4, marker="o", ms=3.5, ls="--" if n in types else "-")
+            for x0, x1, v, yl in ((0, -0.035, a, ya), (1, 1.035, b, yb)):     # leader to a shifted label
+                if abs(yl - v) > gap * 0.3:
+                    ax.plot([x0, x1], [v, yl], color="0.75", lw=0.5)
+            ax.text(-0.04, ya, f"{label}  {a:.1f}", ha="right", va="center", fontsize=8, color="black" if col != "0.65" else "0.45")
+            ax.text(1.04, yb, f"{b:.1f}  {label}", ha="left", va="center", fontsize=8, color="black" if col != "0.65" else "0.45")
+        ax.set_xlim(-0.75, 1.75)
+        ax.set_ylim(min(la + lb + [0]) - gap, ytop * 1.03)
+        ax.set_xticks([0, 1], [f"{P1_LABEL}\n(n = {c['P1']['writeups']:,})", f"{P2_LABEL}\n(n = {c['P2']['writeups']:,})"])
+        ax.spines["bottom"].set_bounds(0, 1)
+        ax.spines["left"].set_visible(False)
+        ax.set_yticks([])
+        for xx in (0, 1):
+            ax.axvline(xx, color="0.85", lw=0.8, zorder=0)
+        ax.text(-0.75, ytop * 1.03, "Share of project write-ups (%)", ha="left", va="top", fontsize=9)
         fig.tight_layout()
         stem = CHARTS / "topics_paper"
         for ext, kw in ((".png", {"dpi": 300}), (".svg", {}), (".pdf", {})):
             fig.savefig(stem.with_suffix(ext), **kw)
         plt.close(fig)
-    data = {"rows": [{"topic": n, "p1_pct": c["P1"]["topics"][n]["pct"], "p2_pct": c["P2"]["topics"][n]["pct"]}
-                     for n in names]}
+    data = {"rows": [{"topic": n, "p1_pct": a, "p2_pct": b} for n, a, b, _ in rows]}
     stem.with_suffix(".data.json").write_text(json.dumps(data, indent=1))
     return data
