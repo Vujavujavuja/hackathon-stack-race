@@ -310,6 +310,8 @@ def run(spot_check: int = 30) -> bool:
     ck = Checks()
     con = duckdb.connect(str(DB_PATH), read_only=True)
     figs_sql, ranks = sql_figures(con)
+    from . import verify_extras
+    figs_sql["extras"], extra_report = verify_extras.compute(con, ranks["all"], ck)
     figs_py = json.loads((DATA / "findings_figures.json").read_text())
     diffs = same(json.loads(json.dumps(figs_sql, default=str)), figs_py)
     for d in diffs[:30]:
@@ -318,7 +320,8 @@ def run(spot_check: int = 30) -> bool:
     rendered = render(json.loads(json.dumps(figs_sql, default=str)))
     ck.ok(rendered == (ROOT / "findings.md").read_text(), "findings.md differs from the re-render of SQL figures")
     sanity(con, ranks, ck)
-    report = {"passed": ck.passed, "failures": ck.failures}
+    verify_extras.charts(figs_py["extras"], ck)
+    report = {"passed": ck.passed, "failures": ck.failures} | extra_report
     if spot_check:
         report["spot_check"] = spot_check_res = spot_check_live(con, spot_check, ck)
         log.info("spot check: %s", {k: v for k, v in spot_check_res.items() if k != "mismatches"})
