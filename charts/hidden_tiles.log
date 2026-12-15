@@ -1,7 +1,6 @@
-treemap_all_1080x1350	AI agents (tag)	hidden=name	67.9x103.5px
-treemap_winners_1080x1080	React Native	hidden=name	70.6x99.6px
-treemap_winners_1080x1080	WebSockets	hidden=name	70.6x99.6px
-treemap_no_ai_sponsor_1080x1350	Devvit (Reddit)	hidden=name	78.8x91.2px
-treemap_no_ai_sponsor_1080x1350	OpenStreetMap	hidden=name	67.6x88.3px
-treemap_no_ai_sponsor_1080x1080	React Native	hidden=name	65.7x94.6px
-treemap_no_ai_sponsor_1080x1080	Devvit (Reddit)	hidden=name	58.1x95.9px
+treemap_all_1080x1350	React Native	hidden=name	63.1x107.8px
+treemap_all_1080x1350	AI agents (tag)	hidden=name	62.2x107.8px
+treemap_winners_1080x1350	Machine learning (tag)	hidden=name	70.8x93.0px
+treemap_winners_1080x1350	MediaPipe	hidden=name	65.7x86.8px
+treemap_no_ai_sponsor_1080x1080	Three.js	hidden=name	98.8x62.4px
+treemap_no_ai_sponsor_1080x1080	Devvit (Reddit)	hidden=name	92.5x58.2px

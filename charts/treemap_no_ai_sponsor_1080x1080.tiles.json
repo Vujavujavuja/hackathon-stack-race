@@ -5,7 +5,7 @@
   "rank_change": 4,
   "label": "\u25b24",
   "colour": "#1E9E4A",
-  "p2_share": 34.608,
+  "p2_share": 33.5496,
   "layout": "vertical",
   "shown": [
    "name",
@@ -15,8 +15,8 @@
   "rect": [
    47.0,
    226.8,
-   240.6,
-   246.3
+   241.4,
+   243.9
   ]
  },
  {
@@ -25,7 +25,7 @@
   "rank_change": 0,
   "label": "=",
   "colour": "#D6D2C8",
-  "p2_share": 33.4608,
+  "p2_share": 33.1789,
   "layout": "vertical",
   "shown": [
    "name",
@@ -34,9 +34,9 @@
   ],
   "rect": [
    47.0,
-   479.1,
-   240.6,
-   237.9
+   476.7,
+   241.4,
+   241.1
   ]
  },
  {
@@ -45,7 +45,7 @@
   "rank_change": 8,
   "label": "\u25b28",
   "colour": "#1E9E4A",
-  "p2_share": 31.5488,
+  "p2_share": 30.7692,
   "layout": "vertical",
   "shown": [
    "name",
@@ -54,9 +54,9 @@
   ],
   "rect": [
    47.0,
-   723.0,
-   240.6,
-   224.0
+   723.8,
+   241.4,
+   223.2
   ]
  },
  {
@@ -65,7 +65,7 @@
   "rank_change": -3,
   "label": "\u25bc3",
   "colour": "#D93A2F",
-  "p2_share": 30.0191,
+  "p2_share": 30.5839,
   "layout": "vertical",
   "shown": [
    "name",
@@ -73,39 +73,19 @@
    "logo"
   ],
   "rect": [
-   293.6,
+   294.4,
    226.8,
-   193.7,
-   264.2
-  ]
- },
- {
-  "name": "HTML",
-  "status": "down",
-  "rank_change": -2,
-  "label": "\u25bc2",
-  "colour": "#D93A2F",
-  "p2_share": 25.4302,
-  "layout": "vertical",
-  "shown": [
-   "name",
-   "delta",
-   "logo"
-  ],
-  "rect": [
-   293.6,
-   497.0,
-   193.7,
-   222.9
+   201.7,
+   265.4
   ]
  },
  {
   "name": "CSS",
   "status": "down",
-  "rank_change": -2,
-  "label": "\u25bc2",
+  "rank_change": -1,
+  "label": "\u25bc1",
   "colour": "#D93A2F",
-  "p2_share": 25.239,
+  "p2_share": 26.1353,
   "layout": "vertical",
   "shown": [
    "name",
@@ -113,19 +93,19 @@
    "logo"
   ],
   "rect": [
-   293.6,
-   725.8,
-   193.7,
-   221.2
+   294.4,
+   498.2,
+   201.7,
+   225.9
   ]
  },
  {
-  "name": "Gemini",
-  "status": "NEW",
-  "rank_change": 3083,
-  "label": "NEW",
-  "colour": "#0B5E2C",
-  "p2_share": 18.738,
+  "name": "HTML",
+  "status": "down",
+  "rank_change": -3,
+  "label": "\u25bc3",
+  "colour": "#D93A2F",
+  "p2_share": 25.1158,
   "layout": "vertical",
   "shown": [
    "name",
@@ -133,19 +113,19 @@
    "logo"
   ],
   "rect": [
-   493.3,
-   226.8,
-   180.3,
-   174.8
+   294.4,
+   730.1,
+   201.7,
+   216.9
   ]
  },
  {
   "name": "Tailwind CSS",
   "status": "up",
-  "rank_change": 17,
-  "label": "\u25b217",
+  "rank_change": 18,
+  "label": "\u25b218",
   "colour": "#1E9E4A",
-  "p2_share": 18.3556,
+  "p2_share": 18.2576,
   "layout": "vertical",
   "shown": [
    "name",
@@ -153,10 +133,30 @@
    "logo"
   ],
   "rect": [
-   679.6,
+   502.1,
    226.8,
-   176.5,
-   174.8
+   176.4,
+   178.5
+  ]
+ },
+ {
+  "name": "Gemini",
+  "status": "NEW",
+  "rank_change": 2015,
+  "label": "NEW",
+  "colour": "#0B5E2C",
+  "p2_share": 17.7943,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   684.4,
+   226.8,
+   171.7,
+   178.5
   ]
  },
  {
@@ -165,7 +165,7 @@
   "rank_change": -3,
   "label": "\u25bc3",
   "colour": "#D93A2F",
-  "p2_share": 17.782,
+  "p2_share": 17.7016,
   "layout": "vertical",
   "shown": [
    "name",
@@ -176,7 +176,7 @@
    862.2,
    226.8,
    170.8,
-   174.8
+   178.5
   ]
  },
  {
@@ -185,7 +185,7 @@
   "rank_change": 5,
   "label": "\u25b25",
   "colour": "#1E9E4A",
-  "p2_share": 15.6788,
+  "p2_share": 14.5505,
   "layout": "vertical",
   "shown": [
    "name",
@@ -193,10 +193,10 @@
    "logo"
   ],
   "rect": [
-   493.3,
-   407.6,
-   135.8,
-   192.8
+   502.1,
+   411.3,
+   191.4,
+   129.8
   ]
  },
  {
@@ -205,7 +205,7 @@
   "rank_change": 140,
   "label": "NEW",
   "colour": "#0B5E2C",
-  "p2_share": 15.6788,
+  "p2_share": 14.4578,
   "layout": "vertical",
   "shown": [
    "name",
@@ -213,10 +213,10 @@
    "logo"
   ],
   "rect": [
-   493.3,
-   606.3,
-   135.8,
-   192.8
+   699.5,
+   411.3,
+   190.2,
+   129.8
   ]
  },
  {
@@ -225,7 +225,7 @@
   "rank_change": 29,
   "label": "\u25b229",
   "colour": "#1E9E4A",
-  "p2_share": 11.6635,
+  "p2_share": 10.5653,
   "layout": "vertical",
   "shown": [
    "name",
@@ -233,10 +233,10 @@
    "logo"
   ],
   "rect": [
-   493.3,
-   805.1,
-   135.8,
-   141.9
+   895.7,
+   411.3,
+   137.3,
+   129.8
   ]
  },
  {
@@ -245,7 +245,7 @@
   "rank_change": 77,
   "label": "\u25b277",
   "colour": "#1E9E4A",
-  "p2_share": 10.7075,
+  "p2_share": 9.7312,
   "layout": "vertical",
   "shown": [
    "name",
@@ -253,10 +253,10 @@
    "logo"
   ],
   "rect": [
-   635.1,
-   407.6,
-   139.9,
-   125.9
+   502.1,
+   547.1,
+   123.2,
+   132.8
   ]
  },
  {
@@ -265,7 +265,7 @@
   "rank_change": -2,
   "label": "\u25bc2",
   "colour": "#D93A2F",
-  "p2_share": 9.5602,
+  "p2_share": 9.7312,
   "layout": "vertical",
   "shown": [
    "name",
@@ -273,10 +273,30 @@
    "logo"
   ],
   "rect": [
-   781.0,
-   407.6,
-   124.3,
-   125.9
+   502.1,
+   685.9,
+   123.2,
+   132.8
+  ]
+ },
+ {
+  "name": "Vercel",
+  "status": "up",
+  "rank_change": 51,
+  "label": "\u25b251",
+  "colour": "#1E9E4A",
+  "p2_share": 8.9898,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   502.1,
+   824.8,
+   123.2,
+   122.2
   ]
  },
  {
@@ -285,7 +305,7 @@
   "rank_change": null,
   "label": "NEW",
   "colour": "#0B5E2C",
-  "p2_share": 9.369,
+  "p2_share": 8.8971,
   "layout": "vertical",
   "shown": [
    "name",
@@ -293,30 +313,10 @@
    "logo"
   ],
   "rect": [
-   911.3,
-   407.6,
-   121.7,
-   125.9
-  ]
- },
- {
-  "name": "Vercel",
-  "status": "up",
-  "rank_change": 50,
-  "label": "\u25b250",
-  "colour": "#1E9E4A",
-  "p2_share": 9.1778,
-  "layout": "vertical",
-  "shown": [
-   "name",
-   "delta",
-   "logo"
-  ],
-  "rect": [
-   635.1,
-   539.5,
-   140.9,
-   106.3
+   631.3,
+   547.1,
+   101.7,
+   146.2
   ]
  },
  {
@@ -325,7 +325,7 @@
   "rank_change": 191,
   "label": "NEW",
   "colour": "#0B5E2C",
-  "p2_share": 8.6042,
+  "p2_share": 8.063,
   "layout": "vertical",
   "shown": [
    "name",
@@ -333,59 +333,19 @@
    "logo"
   ],
   "rect": [
-   782.0,
-   539.5,
-   131.7,
-   106.3
-  ]
- },
- {
-  "name": "OpenAI",
-  "status": "up",
-  "rank_change": 76,
-  "label": "\u25b276",
-  "colour": "#1E9E4A",
-  "p2_share": 7.457,
-  "layout": "vertical",
-  "shown": [
-   "name",
-   "delta",
-   "logo"
-  ],
-  "rect": [
-   919.7,
-   539.5,
-   113.3,
-   106.3
-  ]
- },
- {
-  "name": "Express.js",
-  "status": "down",
-  "rank_change": -5,
-  "label": "\u25bc5",
-  "colour": "#D93A2F",
-  "p2_share": 6.8834,
-  "layout": "vertical",
-  "shown": [
-   "name",
-   "delta",
-   "logo"
-  ],
-  "rect": [
-   635.1,
-   651.8,
-   109.2,
-   101.4
+   631.3,
+   699.3,
+   101.7,
+   131.9
   ]
  },
  {
   "name": "AI (generic tag)",
   "status": "up",
-  "rank_change": 83,
-  "label": "\u25b283",
+  "rank_change": 82,
+  "label": "\u25b282",
   "colour": "#1E9E4A",
-  "p2_share": 6.6922,
+  "p2_share": 6.7655,
   "layout": "vertical",
   "shown": [
    "name",
@@ -393,19 +353,39 @@
    "logo"
   ],
   "rect": [
-   635.1,
-   759.1,
-   109.2,
-   98.4
+   631.3,
+   837.3,
+   101.7,
+   109.7
   ]
  },
  {
-  "name": "Figma",
+  "name": "OpenAI",
+  "status": "up",
+  "rank_change": 75,
+  "label": "\u25b275",
+  "colour": "#1E9E4A",
+  "p2_share": 6.7655,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   739.0,
+   547.1,
+   104.6,
+   106.7
+  ]
+ },
+ {
+  "name": "Express.js",
   "status": "down",
-  "rank_change": -13,
-  "label": "\u25bc13",
+  "rank_change": -6,
+  "label": "\u25bc6",
   "colour": "#D93A2F",
-  "p2_share": 5.7361,
+  "p2_share": 6.3021,
   "layout": "vertical",
   "shown": [
    "name",
@@ -413,50 +393,10 @@
    "logo"
   ],
   "rect": [
-   635.1,
-   863.5,
-   109.2,
-   83.5
-  ]
- },
- {
-  "name": "REST API",
-  "status": "up",
-  "rank_change": 64,
-  "label": "\u25b264",
-  "colour": "#1E9E4A",
-  "p2_share": 5.7361,
-  "layout": "vertical",
-  "shown": [
-   "name",
-   "delta",
-   "logo"
-  ],
-  "rect": [
-   750.3,
-   651.8,
-   97.1,
-   94.0
-  ]
- },
- {
-  "name": "Docker",
-  "status": "up",
-  "rank_change": 35,
-  "label": "\u25b235",
-  "colour": "#1E9E4A",
-  "p2_share": 5.1625,
-  "layout": "vertical",
-  "shown": [
-   "name",
-   "delta",
-   "logo"
-  ],
-  "rect": [
-   853.4,
-   651.8,
-   86.8,
-   94.0
+   849.6,
+   547.1,
+   97.0,
+   106.7
   ]
  },
  {
@@ -465,7 +405,7 @@
   "rank_change": null,
   "label": "NEW",
   "colour": "#0B5E2C",
-  "p2_share": 5.1625,
+  "p2_share": 5.2827,
   "layout": "vertical",
   "shown": [
    "name",
@@ -473,19 +413,39 @@
    "logo"
   ],
   "rect": [
-   946.2,
-   651.8,
-   86.8,
-   94.0
+   952.6,
+   547.1,
+   80.4,
+   106.7
+  ]
+ },
+ {
+  "name": "REST API",
+  "status": "up",
+  "rank_change": 64,
+  "label": "\u25b264",
+  "colour": "#1E9E4A",
+  "p2_share": 5.19,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   739.0,
+   659.8,
+   90.7,
+   92.9
   ]
  },
  {
   "name": "API (tag)",
   "status": "down",
-  "rank_change": -3,
-  "label": "\u25bc3",
+  "rank_change": -1,
+  "label": "\u25bc1",
   "colour": "#D93A2F",
-  "p2_share": 4.9713,
+  "p2_share": 5.0973,
   "layout": "vertical",
   "shown": [
    "name",
@@ -493,10 +453,50 @@
    "logo"
   ],
   "rect": [
-   750.3,
-   751.8,
-   79.4,
-   98.6
+   739.0,
+   758.7,
+   90.7,
+   91.1
+  ]
+ },
+ {
+  "name": "Figma",
+  "status": "down",
+  "rank_change": -16,
+  "label": "\u25bc16",
+  "colour": "#D93A2F",
+  "p2_share": 5.0973,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   739.0,
+   855.9,
+   90.7,
+   91.1
+  ]
+ },
+ {
+  "name": "Git",
+  "status": "up",
+  "rank_change": 27,
+  "label": "\u25b227",
+  "colour": "#1E9E4A",
+  "p2_share": 4.6339,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   835.7,
+   659.8,
+   95.7,
+   78.0
   ]
  },
  {
@@ -505,7 +505,7 @@
   "rank_change": -9,
   "label": "\u25bc9",
   "colour": "#D93A2F",
-  "p2_share": 4.5889,
+  "p2_share": 4.6339,
   "layout": "vertical",
   "shown": [
    "name",
@@ -513,19 +513,19 @@
    "logo"
   ],
   "rect": [
-   750.3,
-   856.4,
-   79.4,
-   90.6
+   937.3,
+   659.8,
+   95.7,
+   78.0
   ]
  },
  {
-  "name": "NumPy",
+  "name": "Docker",
   "status": "up",
-  "rank_change": 27,
-  "label": "\u25b227",
+  "rank_change": 31,
+  "label": "\u25b231",
   "colour": "#1E9E4A",
-  "p2_share": 4.0153,
+  "p2_share": 4.1705,
   "layout": "vertical",
   "shown": [
    "name",
@@ -534,37 +534,18 @@
   ],
   "rect": [
    835.7,
-   751.8,
-   65.7,
-   94.6
-  ]
- },
- {
-  "name": "React Native",
-  "status": "same",
-  "rank_change": 0,
-  "label": "=",
-  "colour": "#D6D2C8",
-  "p2_share": 4.0153,
-  "layout": "vertical",
-  "shown": [
-   "delta",
-   "logo"
-  ],
-  "rect": [
-   835.7,
-   852.4,
-   65.7,
-   94.6
+   743.8,
+   98.0,
+   67.9
   ]
  },
  {
   "name": "SQLite",
   "status": "up",
-  "rank_change": 34,
-  "label": "\u25b234",
+  "rank_change": 35,
+  "label": "\u25b235",
   "colour": "#1E9E4A",
-  "p2_share": 3.8241,
+  "p2_share": 3.9852,
   "layout": "vertical",
   "shown": [
    "name",
@@ -572,10 +553,69 @@
    "logo"
   ],
   "rect": [
-   907.5,
-   751.8,
-   61.4,
-   95.9
+   939.7,
+   743.8,
+   93.3,
+   67.9
+  ]
+ },
+ {
+  "name": "Three.js",
+  "status": "up",
+  "rank_change": 83,
+  "label": "\u25b283",
+  "colour": "#1E9E4A",
+  "p2_share": 3.8925,
+  "layout": "vertical",
+  "shown": [
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   835.7,
+   817.8,
+   98.8,
+   62.4
+  ]
+ },
+ {
+  "name": "Firebase",
+  "status": "down",
+  "rank_change": -20,
+  "label": "\u25bc20",
+  "colour": "#D93A2F",
+  "p2_share": 3.7998,
+  "layout": "horizontal",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   835.7,
+   886.2,
+   98.8,
+   60.8
+  ]
+ },
+ {
+  "name": "React Native",
+  "status": "down",
+  "rank_change": -3,
+  "label": "\u25bc3",
+  "colour": "#D93A2F",
+  "p2_share": 3.7998,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   940.5,
+   817.8,
+   92.5,
+   65.1
   ]
  },
  {
@@ -584,57 +624,17 @@
   "rank_change": null,
   "label": "NEW",
   "colour": "#0B5E2C",
-  "p2_share": 3.6329,
+  "p2_share": 3.4291,
   "layout": "vertical",
   "shown": [
    "delta",
    "logo"
   ],
   "rect": [
-   974.9,
-   751.8,
-   58.1,
-   95.9
-  ]
- },
- {
-  "name": "Git",
-  "status": "up",
-  "rank_change": 21,
-  "label": "\u25b221",
-  "colour": "#1E9E4A",
-  "p2_share": 3.6329,
-  "layout": "vertical",
-  "shown": [
-   "name",
-   "delta",
-   "logo"
-  ],
-  "rect": [
-   907.5,
-   853.7,
-   59.8,
-   93.3
-  ]
- },
- {
-  "name": "JSON",
-  "status": "up",
-  "rank_change": 10,
-  "label": "\u25b210",
-  "colour": "#1E9E4A",
-  "p2_share": 3.6329,
-  "layout": "vertical",
-  "shown": [
-   "name",
-   "delta",
-   "logo"
-  ],
-  "rect": [
-   973.2,
-   853.7,
-   59.8,
-   93.3
+   940.5,
+   888.8,
+   92.5,
+   58.2
   ]
  }
 ]

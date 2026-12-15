@@ -5,7 +5,7 @@
   "rank_change": 1,
   "label": "\u25b21",
   "colour": "#1E9E4A",
-  "p2_share": 39.7834,
+  "p2_share": 39.3925,
   "layout": "vertical",
   "shown": [
    "name",
@@ -15,8 +15,8 @@
   "rect": [
    47.0,
    203.0,
-   251.8,
-   264.5
+   248.4,
+   263.2
   ]
  },
  {
@@ -25,7 +25,7 @@
   "rank_change": 3,
   "label": "\u25b23",
   "colour": "#1E9E4A",
-  "p2_share": 35.4505,
+  "p2_share": 35.6596,
   "layout": "vertical",
   "shown": [
    "name",
@@ -34,9 +34,9 @@
   ],
   "rect": [
    47.0,
-   473.5,
-   251.8,
-   235.1
+   472.2,
+   248.4,
+   237.7
   ]
  },
  {
@@ -45,7 +45,7 @@
   "rank_change": 8,
   "label": "\u25b28",
   "colour": "#1E9E4A",
-  "p2_share": 35.0566,
+  "p2_share": 34.709,
   "layout": "vertical",
   "shown": [
    "name",
@@ -54,9 +54,9 @@
   ],
   "rect": [
    47.0,
-   714.6,
-   251.8,
-   232.4
+   715.8,
+   248.4,
+   231.2
   ]
  },
  {
@@ -65,7 +65,7 @@
   "rank_change": -3,
   "label": "\u25bc3",
   "colour": "#D93A2F",
-  "p2_share": 27.1787,
+  "p2_share": 27.9388,
   "layout": "vertical",
   "shown": [
    "name",
@@ -73,39 +73,19 @@
    "logo"
   ],
   "rect": [
-   304.8,
+   301.4,
    203.0,
-   208.3,
-   216.4
-  ]
- },
- {
-  "name": "Gemini",
-  "status": "NEW",
-  "rank_change": 3487,
-  "label": "NEW",
-  "colour": "#0B5E2C",
-  "p2_share": 23.5844,
-  "layout": "vertical",
-  "shown": [
-   "name",
-   "delta",
-   "logo"
-  ],
-  "rect": [
-   519.1,
-   203.0,
-   180.0,
-   216.4
+   212.3,
+   216.5
   ]
  },
  {
   "name": "CSS",
   "status": "down",
-  "rank_change": -2,
-  "label": "\u25bc2",
+  "rank_change": -1,
+  "label": "\u25bc1",
   "colour": "#D93A2F",
-  "p2_share": 21.9104,
+  "p2_share": 22.6524,
   "layout": "vertical",
   "shown": [
    "name",
@@ -113,10 +93,30 @@
    "logo"
   ],
   "rect": [
-   705.1,
+   519.7,
    203.0,
-   166.8,
-   216.4
+   171.0,
+   216.5
+  ]
+ },
+ {
+  "name": "Gemini",
+  "status": "NEW",
+  "rank_change": 2276,
+  "label": "NEW",
+  "colour": "#0B5E2C",
+  "p2_share": 22.6293,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   696.7,
+   203.0,
+   170.8,
+   216.5
   ]
  },
  {
@@ -125,7 +125,7 @@
   "rank_change": -4,
   "label": "\u25bc4",
   "colour": "#D93A2F",
-  "p2_share": 20.4333,
+  "p2_share": 21.1917,
   "layout": "vertical",
   "shown": [
    "name",
@@ -133,10 +133,10 @@
    "logo"
   ],
   "rect": [
-   877.9,
+   873.4,
    203.0,
-   155.1,
-   216.4
+   159.6,
+   216.5
   ]
  },
  {
@@ -145,7 +145,7 @@
   "rank_change": -2,
   "label": "\u25bc2",
   "colour": "#D93A2F",
-  "p2_share": 19.0054,
+  "p2_share": 19.4992,
   "layout": "vertical",
   "shown": [
    "name",
@@ -153,10 +153,10 @@
    "logo"
   ],
   "rect": [
-   304.8,
-   425.4,
-   174.0,
-   179.2
+   301.4,
+   425.5,
+   173.6,
+   182.8
   ]
  },
  {
@@ -165,7 +165,7 @@
   "rank_change": 16,
   "label": "\u25b216",
   "colour": "#1E9E4A",
-  "p2_share": 18.4638,
+  "p2_share": 18.8268,
   "layout": "vertical",
   "shown": [
    "name",
@@ -173,10 +173,10 @@
    "logo"
   ],
   "rect": [
-   304.8,
-   610.5,
-   174.0,
-   173.9
+   301.4,
+   614.3,
+   173.6,
+   176.3
   ]
  },
  {
@@ -185,7 +185,7 @@
   "rank_change": 6,
   "label": "\u25b26",
   "colour": "#1E9E4A",
-  "p2_share": 16.6913,
+  "p2_share": 16.1604,
   "layout": "vertical",
   "shown": [
    "name",
@@ -193,19 +193,19 @@
    "logo"
   ],
   "rect": [
-   304.8,
-   790.4,
-   174.0,
-   156.6
+   301.4,
+   796.6,
+   173.6,
+   150.4
   ]
  },
  {
   "name": "FastAPI",
   "status": "up",
-  "rank_change": 76,
-  "label": "\u25b276",
+  "rank_change": 77,
+  "label": "\u25b277",
   "colour": "#1E9E4A",
-  "p2_share": 15.8543,
+  "p2_share": 15.9518,
   "layout": "vertical",
   "shown": [
    "name",
@@ -213,10 +213,10 @@
    "logo"
   ],
   "rect": [
-   484.8,
-   425.4,
-   130.0,
-   198.5
+   481.0,
+   425.5,
+   130.7,
+   196.9
   ]
  },
  {
@@ -225,7 +225,7 @@
   "rank_change": 148,
   "label": "NEW",
   "colour": "#0B5E2C",
-  "p2_share": 14.3772,
+  "p2_share": 14.4911,
   "layout": "vertical",
   "shown": [
    "name",
@@ -233,10 +233,10 @@
    "logo"
   ],
   "rect": [
-   484.8,
-   629.8,
-   130.0,
-   179.4
+   481.0,
+   628.4,
+   130.7,
+   178.3
   ]
  },
  {
@@ -245,7 +245,7 @@
   "rank_change": 79,
   "label": "\u25b279",
   "colour": "#1E9E4A",
-  "p2_share": 10.6844,
+  "p2_share": 11.0364,
   "layout": "vertical",
   "shown": [
    "name",
@@ -253,39 +253,19 @@
    "logo"
   ],
   "rect": [
-   484.8,
-   815.2,
-   130.0,
-   131.8
-  ]
- },
- {
-  "name": "PostgreSQL",
-  "status": "up",
-  "rank_change": 29,
-  "label": "\u25b229",
-  "colour": "#1E9E4A",
-  "p2_share": 9.9458,
-  "layout": "vertical",
-  "shown": [
-   "name",
-   "delta",
-   "logo"
-  ],
-  "rect": [
-   620.8,
-   425.4,
-   137.2,
-   115.8
+   481.0,
+   812.7,
+   130.7,
+   134.3
   ]
  },
  {
   "name": "GitHub",
   "status": "down",
-  "rank_change": -3,
-  "label": "\u25bc3",
+  "rank_change": -2,
+  "label": "\u25bc2",
   "colour": "#D93A2F",
-  "p2_share": 9.6012,
+  "p2_share": 10.1785,
   "layout": "vertical",
   "shown": [
    "name",
@@ -293,19 +273,19 @@
    "logo"
   ],
   "rect": [
-   764.0,
-   425.4,
-   132.2,
-   115.8
+   617.7,
+   425.5,
+   137.0,
+   117.7
   ]
  },
  {
-  "name": "Vercel",
+  "name": "PostgreSQL",
   "status": "up",
-  "rank_change": 54,
-  "label": "\u25b254",
+  "rank_change": 28,
+  "label": "\u25b228",
   "colour": "#1E9E4A",
-  "p2_share": 9.5027,
+  "p2_share": 10.0626,
   "layout": "vertical",
   "shown": [
    "name",
@@ -313,10 +293,10 @@
    "logo"
   ],
   "rect": [
-   902.2,
-   425.4,
-   130.8,
-   115.8
+   760.7,
+   425.5,
+   135.4,
+   117.7
   ]
  },
  {
@@ -325,7 +305,7 @@
   "rank_change": null,
   "label": "NEW",
   "colour": "#0B5E2C",
-  "p2_share": 9.4535,
+  "p2_share": 9.738,
   "layout": "vertical",
   "shown": [
    "name",
@@ -333,19 +313,19 @@
    "logo"
   ],
   "rect": [
-   620.8,
-   547.2,
-   106.1,
-   141.9
+   902.1,
+   425.5,
+   130.9,
+   117.7
   ]
  },
  {
   "name": "AI (generic tag)",
   "status": "up",
-  "rank_change": 70,
-  "label": "\u25b270",
+  "rank_change": 69,
+  "label": "\u25b269",
   "colour": "#1E9E4A",
-  "p2_share": 8.7149,
+  "p2_share": 9.3207,
   "layout": "vertical",
   "shown": [
    "name",
@@ -353,19 +333,39 @@
    "logo"
   ],
   "rect": [
-   620.8,
-   695.0,
-   106.1,
-   130.3
+   617.7,
+   549.2,
+   107.4,
+   136.9
+  ]
+ },
+ {
+  "name": "Vercel",
+  "status": "up",
+  "rank_change": 52,
+  "label": "\u25b252",
+  "colour": "#1E9E4A",
+  "p2_share": 9.2975,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   617.7,
+   692.1,
+   107.4,
+   136.5
   ]
  },
  {
   "name": "Docker",
   "status": "up",
-  "rank_change": 36,
-  "label": "\u25b236",
+  "rank_change": 35,
+  "label": "\u25b235",
   "colour": "#1E9E4A",
-  "p2_share": 7.7794,
+  "p2_share": 7.7208,
   "layout": "vertical",
   "shown": [
    "name",
@@ -373,10 +373,10 @@
    "logo"
   ],
   "rect": [
-   620.8,
-   831.3,
-   106.1,
-   115.7
+   617.7,
+   834.6,
+   107.4,
+   112.4
   ]
  },
  {
@@ -385,7 +385,7 @@
   "rank_change": 207,
   "label": "NEW",
   "colour": "#0B5E2C",
-  "p2_share": 7.4348,
+  "p2_share": 7.3499,
   "layout": "vertical",
   "shown": [
    "name",
@@ -393,39 +393,19 @@
    "logo"
   ],
   "rect": [
-   732.9,
-   547.2,
-   101.0,
-   115.8
-  ]
- },
- {
-  "name": "Express.js",
-  "status": "down",
-  "rank_change": -7,
-  "label": "\u25bc7",
-  "colour": "#D93A2F",
-  "p2_share": 7.1393,
-  "layout": "vertical",
-  "shown": [
-   "name",
-   "delta",
-   "logo"
-  ],
-  "rect": [
-   839.9,
-   547.2,
-   96.7,
-   115.8
+   731.1,
+   549.2,
+   100.7,
+   113.8
   ]
  },
  {
   "name": "SQLite",
   "status": "up",
-  "rank_change": 40,
-  "label": "\u25b240",
+  "rank_change": 41,
+  "label": "\u25b241",
   "colour": "#1E9E4A",
-  "p2_share": 6.6962,
+  "p2_share": 7.2339,
   "layout": "vertical",
   "shown": [
    "name",
@@ -433,19 +413,39 @@
    "logo"
   ],
   "rect": [
-   942.6,
-   547.2,
-   90.4,
-   115.8
+   837.7,
+   549.2,
+   99.0,
+   113.8
+  ]
+ },
+ {
+  "name": "Express.js",
+  "status": "down",
+  "rank_change": -8,
+  "label": "\u25bc8",
+  "colour": "#D93A2F",
+  "p2_share": 6.6311,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   942.7,
+   549.2,
+   90.3,
+   113.8
   ]
  },
  {
   "name": "OpenAI Codex",
   "status": "NEW",
-  "rank_change": 1036,
+  "rank_change": 1034,
   "label": "NEW",
   "colour": "#0B5E2C",
-  "p2_share": 6.5977,
+  "p2_share": 6.4456,
   "layout": "vertical",
   "shown": [
    "name",
@@ -453,50 +453,10 @@
    "logo"
   ],
   "rect": [
-   732.9,
+   731.1,
    669.0,
-   105.6,
-   97.7
-  ]
- },
- {
-  "name": "API (tag)",
-  "status": "down",
-  "rank_change": -4,
-  "label": "\u25bc4",
-  "colour": "#D93A2F",
-  "p2_share": 5.8099,
-  "layout": "vertical",
-  "shown": [
-   "name",
-   "delta",
-   "logo"
-  ],
-  "rect": [
-   732.9,
-   772.7,
-   105.6,
-   85.3
-  ]
- },
- {
-  "name": "REST API",
-  "status": "up",
-  "rank_change": 69,
-  "label": "\u25b269",
-  "colour": "#1E9E4A",
-  "p2_share": 5.6622,
-  "layout": "vertical",
-  "shown": [
-   "name",
-   "delta",
-   "logo"
-  ],
-  "rect": [
-   732.9,
-   864.0,
-   105.6,
-   83.0
+   108.9,
+   91.5
   ]
  },
  {
@@ -505,7 +465,7 @@
   "rank_change": null,
   "label": "NEW",
   "colour": "#0B5E2C",
-  "p2_share": 5.5638,
+  "p2_share": 6.2138,
   "layout": "vertical",
   "shown": [
    "name",
@@ -513,10 +473,50 @@
    "logo"
   ],
   "rect": [
-   844.5,
+   731.1,
+   766.5,
+   108.9,
+   88.0
+  ]
+ },
+ {
+  "name": "API (tag)",
+  "status": "down",
+  "rank_change": -5,
+  "label": "\u25bc5",
+  "colour": "#D93A2F",
+  "p2_share": 6.121,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   731.1,
+   860.4,
+   108.9,
+   86.6
+  ]
+ },
+ {
+  "name": "REST API",
+  "status": "up",
+  "rank_change": 68,
+  "label": "\u25b268",
+  "colour": "#1E9E4A",
+  "p2_share": 5.8428,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   846.0,
    669.0,
-   96.3,
-   89.4
+   94.1,
+   95.5
   ]
  },
  {
@@ -525,7 +525,7 @@
   "rank_change": -17,
   "label": "\u25bc17",
   "colour": "#D93A2F",
-  "p2_share": 5.0222,
+  "p2_share": 5.4255,
   "layout": "vertical",
   "shown": [
    "name",
@@ -533,79 +533,59 @@
    "logo"
   ],
   "rect": [
-   946.7,
+   946.1,
    669.0,
-   86.3,
-   89.4
-  ]
- },
- {
-  "name": "Vitest",
-  "status": "NEW",
-  "rank_change": 3475,
-  "label": "NEW",
-  "colour": "#0B5E2C",
-  "p2_share": 4.6283,
-  "layout": "vertical",
-  "shown": [
-   "name",
-   "delta",
-   "logo"
-  ],
-  "rect": [
-   844.5,
-   764.4,
-   77.3,
-   91.4
-  ]
- },
- {
-  "name": "NumPy",
-  "status": "up",
-  "rank_change": 12,
-  "label": "\u25b212",
-  "colour": "#1E9E4A",
-  "p2_share": 4.3328,
-  "layout": "vertical",
-  "shown": [
-   "name",
-   "delta",
-   "logo"
-  ],
-  "rect": [
-   844.5,
-   861.8,
-   77.3,
-   85.2
-  ]
- },
- {
-  "name": "MongoDB",
-  "status": "down",
-  "rank_change": -13,
-  "label": "\u25bc13",
-  "colour": "#D93A2F",
-  "p2_share": 4.0867,
-  "layout": "horizontal",
-  "shown": [
-   "name",
-   "delta",
-   "logo"
-  ],
-  "rect": [
-   927.8,
-   764.4,
-   105.2,
-   58.4
+   86.9,
+   95.5
   ]
  },
  {
   "name": "Render",
   "status": "NEW",
-  "rank_change": 638,
+  "rank_change": 639,
   "label": "NEW",
   "colour": "#0B5E2C",
-  "p2_share": 3.9882,
+  "p2_share": 4.3357,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   846.0,
+   770.5,
+   75.5,
+   86.5
+  ]
+ },
+ {
+  "name": "Vitest",
+  "status": "NEW",
+  "rank_change": 3464,
+  "label": "NEW",
+  "colour": "#0B5E2C",
+  "p2_share": 4.2198,
+  "layout": "vertical",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   846.0,
+   863.0,
+   75.5,
+   84.0
+  ]
+ },
+ {
+  "name": "Git",
+  "status": "up",
+  "rank_change": 21,
+  "label": "\u25b221",
+  "colour": "#1E9E4A",
+  "p2_share": 4.0575,
   "layout": "horizontal",
   "shown": [
    "name",
@@ -613,10 +593,10 @@
    "logo"
   ],
   "rect": [
-   927.8,
-   828.8,
-   105.2,
-   56.9
+   927.5,
+   770.5,
+   105.5,
+   57.3
   ]
  },
  {
@@ -625,7 +605,7 @@
   "rank_change": null,
   "label": "NEW",
   "colour": "#0B5E2C",
-  "p2_share": 3.8897,
+  "p2_share": 3.8488,
   "layout": "horizontal",
   "shown": [
    "name",
@@ -633,10 +613,30 @@
    "logo"
   ],
   "rect": [
-   927.8,
-   891.7,
-   105.2,
-   55.3
+   927.5,
+   833.7,
+   105.5,
+   54.0
+  ]
+ },
+ {
+  "name": "NumPy",
+  "status": "up",
+  "rank_change": 9,
+  "label": "\u25b29",
+  "colour": "#1E9E4A",
+  "p2_share": 3.8025,
+  "layout": "horizontal",
+  "shown": [
+   "name",
+   "delta",
+   "logo"
+  ],
+  "rect": [
+   927.5,
+   893.7,
+   105.5,
+   53.3
   ]
  }
 ]
