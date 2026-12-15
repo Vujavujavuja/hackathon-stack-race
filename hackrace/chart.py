@@ -335,3 +335,5 @@ def run() -> None:
                 hidden_log.append(f"{stem.name}\t{h['tile']}\thidden={','.join(h['hidden'])}\t{h['w']}x{h['h']}px")
             log.info("wrote %s (%d tiles, %d with hidden parts)", stem.name, len(tiles), len(hidden))
     (CHARTS / "hidden_tiles.log").write_text("\n".join(hidden_log) + "\n")
+    from . import chart_extras
+    chart_extras.run()
