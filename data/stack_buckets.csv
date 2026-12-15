@@ -1,0 +1,15 @@
+bucket,p1_mean,p2_mean,change
+AI models & APIs,0.034,0.6953,0.6614
+Agent frameworks & vector DBs,0.0003,0.1565,0.1563
+AI coding tools,0.0003,0.1247,0.1245
+Generic AI tags,0.0434,0.2047,0.1613
+Dev tooling,0.1165,0.5502,0.4337
+Languages,0.992,1.2031,0.2111
+Frontend,1.0013,1.5119,0.5106
+Backend,0.3016,0.626,0.3244
+Databases,0.1632,0.4419,0.2787
+Cloud & hosting,0.2266,0.4572,0.2306
+Hardware,0.0321,0.0489,0.0168
+Design tools,0.1289,0.0709,-0.0579
+Other mapped,0.6485,0.7259,0.0774
+Unmapped tags,0.7939,2.9008,2.1069

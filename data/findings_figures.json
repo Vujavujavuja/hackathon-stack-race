@@ -12,16 +12,16 @@
  "cuts": {
   "all": {
    "P1": {
-    "projects": 31812,
-    "hackathons": 894,
+    "projects": 31815,
+    "hackathons": 897,
     "median_tags_raw": 4.0,
     "median_tags_canonical": 4.0,
-    "tagged_projects": 31805,
-    "llm_api_projects": 1002,
-    "llm_api_pct": 3.15,
+    "tagged_projects": 31808,
+    "llm_api_projects": 1005,
+    "llm_api_pct": 3.16,
     "llm_api_ci95": [
-     2.96,
-     3.35
+     2.97,
+     3.36
     ],
     "agent_framework_projects": 1,
     "agent_framework_pct": 0.0,
@@ -41,118 +41,118 @@
      0.01,
      0.05
     ],
-    "generic_ai_tag_projects": 1124,
-    "generic_ai_tag_pct": 3.53,
+    "generic_ai_tag_projects": 1128,
+    "generic_ai_tag_pct": 3.55,
     "generic_ai_tag_ci95": [
-     3.34,
-     3.74
+     3.35,
+     3.76
     ],
-    "any_ai_projects": 1996,
-    "any_ai_pct": 6.28,
+    "any_ai_projects": 2003,
+    "any_ai_pct": 6.3,
     "any_ai_ci95": [
-     6.01,
-     6.55
+     6.04,
+     6.57
     ]
    },
    "P2": {
-    "projects": 2036,
-    "hackathons": 699,
+    "projects": 4329,
+    "hackathons": 979,
     "median_tags_raw": 8.0,
     "median_tags_canonical": 8.0,
-    "tagged_projects": 2031,
-    "llm_api_projects": 983,
-    "llm_api_pct": 48.4,
+    "tagged_projects": 4313,
+    "llm_api_projects": 2126,
+    "llm_api_pct": 49.29,
     "llm_api_ci95": [
-     46.23,
-     50.57
+     47.8,
+     50.78
     ],
-    "agent_framework_projects": 233,
-    "agent_framework_pct": 11.47,
+    "agent_framework_projects": 530,
+    "agent_framework_pct": 12.29,
     "agent_framework_ci95": [
-     10.16,
-     12.93
+     11.34,
+     13.3
     ],
-    "vector_db_projects": 35,
-    "vector_db_pct": 1.72,
+    "vector_db_projects": 83,
+    "vector_db_pct": 1.92,
     "vector_db_ci95": [
-     1.24,
-     2.39
+     1.56,
+     2.38
     ],
-    "ai_coding_tool_projects": 220,
-    "ai_coding_tool_pct": 10.83,
+    "ai_coding_tool_projects": 513,
+    "ai_coding_tool_pct": 11.89,
     "ai_coding_tool_ci95": [
-     9.55,
-     12.26
+     10.96,
+     12.89
     ],
-    "generic_ai_tag_projects": 297,
-    "generic_ai_tag_pct": 14.62,
+    "generic_ai_tag_projects": 628,
+    "generic_ai_tag_pct": 14.56,
     "generic_ai_tag_ci95": [
-     13.15,
-     16.23
+     13.54,
+     15.64
     ],
-    "any_ai_projects": 1241,
-    "any_ai_pct": 61.1,
+    "any_ai_projects": 2677,
+    "any_ai_pct": 62.07,
     "any_ai_ci95": [
-     58.96,
-     63.2
+     60.61,
+     63.5
     ]
    },
    "risers": [
+    {
+     "name": "Three.js",
+     "p1_rank": 113,
+     "p2_rank": 33,
+     "rank_change": 80,
+     "p1_share": 0.48,
+     "p2_share": 3.8
+    },
     {
      "name": "OpenAI",
      "p1_rank": 92,
      "p2_rank": 13,
      "rank_change": 79,
      "p1_share": 0.7,
-     "p2_share": 10.68
+     "p2_share": 11.04
     },
     {
      "name": "FastAPI",
-     "p1_rank": 87,
+     "p1_rank": 88,
      "p2_rank": 11,
-     "rank_change": 76,
+     "rank_change": 77,
      "p1_share": 0.73,
-     "p2_share": 15.85
-    },
-    {
-     "name": "Three.js",
-     "p1_rank": 113,
-     "p2_rank": 40,
-     "rank_change": 73,
-     "p1_share": 0.48,
-     "p2_share": 3.5
+     "p2_share": 15.95
     },
     {
      "name": "AI (generic tag)",
-     "p1_rank": 88,
-     "p2_rank": 18,
-     "rank_change": 70,
-     "p1_share": 0.72,
-     "p2_share": 8.71
+     "p1_rank": 86,
+     "p2_rank": 17,
+     "rank_change": 69,
+     "p1_share": 0.74,
+     "p2_share": 9.32
     },
     {
      "name": "REST API",
      "p1_rank": 94,
-     "p2_rank": 25,
-     "rank_change": 69,
+     "p2_rank": 26,
+     "rank_change": 68,
      "p1_share": 0.66,
-     "p2_share": 5.66
+     "p2_share": 5.84
     },
     {
      "name": "Expo",
      "p1_rank": 106,
-     "p2_rank": 49,
-     "rank_change": 57,
+     "p2_rank": 48,
+     "rank_change": 58,
      "p1_share": 0.58,
-     "p2_share": 2.95
+     "p2_share": 2.99
     },
     {
      "name": "Vercel",
      "p1_rank": 70,
-     "p2_rank": 16,
-     "rank_change": 54,
+     "p2_rank": 18,
+     "rank_change": 52,
      "p1_share": 0.99,
-     "p2_share": 9.5
+     "p2_share": 9.3
     },
     {
      "name": "Firestore",
@@ -160,65 +160,49 @@
      "p2_rank": 54,
      "rank_change": 49,
      "p1_share": 0.59,
-     "p2_share": 2.56
+     "p2_share": 2.74
     },
     {
      "name": "SQLite",
      "p1_rank": 62,
-     "p2_rank": 22,
-     "rank_change": 40,
+     "p2_rank": 21,
+     "rank_change": 41,
      "p1_share": 1.12,
-     "p2_share": 6.7
+     "p2_share": 7.23
     },
     {
-     "name": "Docker",
-     "p1_rank": 55,
-     "p2_rank": 19,
-     "rank_change": 36,
-     "p1_share": 1.29,
-     "p2_share": 7.78
+     "name": "iOS",
+     "p1_rank": 111,
+     "p2_rank": 73,
+     "rank_change": 38,
+     "p1_share": 0.49,
+     "p2_share": 1.81
     }
    ],
    "fallers": [
     {
-     "name": "Dart",
-     "p1_rank": 33,
-     "p2_rank": 111,
-     "rank_change": -78,
-     "p1_share": 1.96,
-     "p2_share": 0.98
+     "name": "Rust",
+     "p1_rank": 39,
+     "p2_rank": 119,
+     "rank_change": -80,
+     "p1_share": 1.78,
+     "p2_share": 0.95
     },
     {
      "name": "Java",
      "p1_rank": 13,
-     "p2_rank": 88,
-     "rank_change": -75,
+     "p2_rank": 91,
+     "rank_change": -78,
      "p1_share": 4.87,
-     "p2_share": 1.43
+     "p2_share": 1.41
     },
     {
-     "name": "Rust",
-     "p1_rank": 39,
-     "p2_rank": 113,
-     "rank_change": -74,
-     "p1_share": 1.78,
-     "p2_share": 0.98
-    },
-    {
-     "name": "Google Maps",
-     "p1_rank": 40,
-     "p2_rank": 108,
-     "rank_change": -68,
-     "p1_share": 1.75,
-     "p2_share": 1.03
-    },
-    {
-     "name": "C#",
-     "p1_rank": 24,
-     "p2_rank": 85,
-     "rank_change": -61,
-     "p1_share": 2.72,
-     "p2_share": 1.53
+     "name": "Dart",
+     "p1_rank": 33,
+     "p2_rank": 99,
+     "rank_change": -66,
+     "p1_share": 1.96,
+     "p2_share": 1.21
     },
     {
      "name": "Unity",
@@ -226,49 +210,65 @@
      "p2_rank": 83,
      "rank_change": -57,
      "p1_share": 2.6,
-     "p2_share": 1.58
-    },
-    {
-     "name": "SQL",
-     "p1_rank": 52,
-     "p2_rank": 109,
-     "rank_change": -57,
-     "p1_share": 1.36,
-     "p2_share": 1.03
+     "p2_share": 1.65
     },
     {
      "name": "Flutter",
      "p1_rank": 18,
-     "p2_rank": 72,
-     "rank_change": -54,
+     "p2_rank": 74,
+     "rank_change": -56,
      "p1_share": 3.64,
-     "p2_share": 1.72
+     "p2_share": 1.79
     },
     {
-     "name": "Go",
-     "p1_rank": 65,
-     "p2_rank": 118,
-     "rank_change": -53,
-     "p1_share": 1.06,
-     "p2_share": 0.94
+     "name": "C#",
+     "p1_rank": 24,
+     "p2_rank": 78,
+     "rank_change": -54,
+     "p1_share": 2.72,
+     "p2_share": 1.74
     },
     {
      "name": "Figma",
      "p1_rank": 8,
-     "p2_rank": 60,
-     "rank_change": -52,
+     "p2_rank": 61,
+     "rank_change": -53,
      "p1_share": 7.49,
-     "p2_share": 2.26
+     "p2_share": 2.23
+    },
+    {
+     "name": "NLP (tag)",
+     "p1_rank": 68,
+     "p2_rank": 118,
+     "rank_change": -50,
+     "p1_share": 1.02,
+     "p2_share": 0.95
+    },
+    {
+     "name": "Arduino",
+     "p1_rank": 42,
+     "p2_rank": 87,
+     "rank_change": -45,
+     "p1_share": 1.66,
+     "p2_share": 1.51
+    },
+    {
+     "name": "SQL",
+     "p1_rank": 52,
+     "p2_rank": 96,
+     "rank_change": -44,
+     "p1_share": 1.36,
+     "p2_share": 1.3
     }
    ],
    "new": [
     {
      "name": "Gemini",
-     "p1_rank": 3492,
-     "p2_rank": 5,
-     "rank_change": 3487,
-     "p1_share": 0.0,
-     "p2_share": 23.58
+     "p1_rank": 2282,
+     "p2_rank": 6,
+     "rank_change": 2276,
+     "p1_share": 0.01,
+     "p2_share": 22.63
     },
     {
      "name": "Vite",
@@ -276,15 +276,15 @@
      "p2_rank": 12,
      "rank_change": 148,
      "p1_share": 0.3,
-     "p2_share": 14.38
+     "p2_share": 14.49
     },
     {
      "name": "Claude",
      "p1_rank": null,
-     "p2_rank": 17,
+     "p2_rank": 16,
      "rank_change": null,
      "p1_share": 0.0,
-     "p2_share": 9.45
+     "p2_share": 9.74
     },
     {
      "name": "Supabase",
@@ -292,167 +292,167 @@
      "p2_rank": 20,
      "rank_change": 207,
      "p1_share": 0.18,
-     "p2_share": 7.43
+     "p2_share": 7.35
     },
     {
      "name": "OpenAI Codex",
-     "p1_rank": 1059,
+     "p1_rank": 1057,
      "p2_rank": 23,
-     "rank_change": 1036,
+     "rank_change": 1034,
      "p1_share": 0.02,
-     "p2_share": 6.6
+     "p2_share": 6.45
     },
     {
      "name": "MCP",
      "p1_rank": null,
-     "p2_rank": 26,
+     "p2_rank": 24,
      "rank_change": null,
      "p1_share": 0.0,
-     "p2_share": 5.56
-    },
-    {
-     "name": "Vitest",
-     "p1_rank": 3503,
-     "p2_rank": 28,
-     "rank_change": 3475,
-     "p1_share": 0.0,
-     "p2_share": 4.63
+     "p2_share": 6.21
     },
     {
      "name": "Render",
-     "p1_rank": 669,
-     "p2_rank": 31,
-     "rank_change": 638,
+     "p1_rank": 667,
+     "p2_rank": 28,
+     "rank_change": 639,
      "p1_share": 0.03,
-     "p2_share": 3.99
+     "p2_share": 4.34
+    },
+    {
+     "name": "Vitest",
+     "p1_rank": 3493,
+     "p2_rank": 29,
+     "rank_change": 3464,
+     "p1_share": 0.0,
+     "p2_share": 4.22
     },
     {
      "name": "ElevenLabs",
      "p1_rank": null,
-     "p2_rank": 32,
+     "p2_rank": 31,
      "rank_change": null,
      "p1_share": 0.0,
-     "p2_share": 3.89
+     "p2_share": 3.85
+    },
+    {
+     "name": "Playwright",
+     "p1_rank": 2285,
+     "p2_rank": 34,
+     "rank_change": 2251,
+     "p1_share": 0.01,
+     "p2_share": 3.78
     },
     {
      "name": "Zod",
-     "p1_rank": 2287,
-     "p2_rank": 34,
+     "p1_rank": 2288,
+     "p2_rank": 35,
      "rank_change": 2253,
      "p1_share": 0.01,
-     "p2_share": 3.74
+     "p2_share": 3.73
     },
     {
      "name": "AI agents (tag)",
      "p1_rank": null,
-     "p2_rank": 35,
+     "p2_rank": 38,
      "rank_change": null,
      "p1_share": 0.0,
-     "p2_share": 3.69
-    },
-    {
-     "name": "Playwright",
-     "p1_rank": 2286,
-     "p2_rank": 36,
-     "rank_change": 2250,
-     "p1_share": 0.01,
-     "p2_share": 3.69
-    },
-    {
-     "name": "Pydantic",
-     "p1_rank": 3499,
-     "p2_rank": 41,
-     "rank_change": 3458,
-     "p1_share": 0.0,
-     "p2_share": 3.4
-    },
-    {
-     "name": "Pytest",
-     "p1_rank": 3500,
-     "p2_rank": 42,
-     "rank_change": 3458,
-     "p1_share": 0.0,
-     "p2_share": 3.25
-    },
-    {
-     "name": "Uvicorn",
-     "p1_rank": 787,
-     "p2_rank": 45,
-     "rank_change": 742,
-     "p1_share": 0.03,
-     "p2_share": 3.1
-    },
-    {
-     "name": "Groq",
-     "p1_rank": 3494,
-     "p2_rank": 47,
-     "rank_change": 3447,
-     "p1_share": 0.0,
-     "p2_share": 3.0
-    },
-    {
-     "name": "WebSockets",
-     "p1_rank": 176,
-     "p2_rank": 48,
-     "rank_change": 128,
-     "p1_share": 0.28,
-     "p2_share": 3.0
+     "p2_share": 3.57
     },
     {
      "name": "PayPal",
      "p1_rank": 726,
-     "p2_rank": 50,
-     "rank_change": 676,
+     "p2_rank": 40,
+     "rank_change": 686,
      "p1_share": 0.03,
-     "p2_share": 2.95
+     "p2_share": 3.36
+    },
+    {
+     "name": "Pydantic",
+     "p1_rank": 3489,
+     "p2_rank": 42,
+     "rank_change": 3447,
+     "p1_share": 0.0,
+     "p2_share": 3.34
     },
     {
      "name": "Google Cloud Run",
      "p1_rank": 455,
-     "p2_rank": 51,
-     "rank_change": 404,
+     "p2_rank": 46,
+     "rank_change": 409,
      "p1_share": 0.06,
-     "p2_share": 2.9
+     "p2_share": 3.06
     },
     {
-     "name": "Framer Motion",
-     "p1_rank": 330,
+     "name": "WebSockets",
+     "p1_rank": 176,
+     "p2_rank": 47,
+     "rank_change": 129,
+     "p1_share": 0.28,
+     "p2_share": 3.04
+    },
+    {
+     "name": "Groq",
+     "p1_rank": 3484,
+     "p2_rank": 50,
+     "rank_change": 3434,
+     "p1_share": 0.0,
+     "p2_share": 2.97
+    },
+    {
+     "name": "Pytest",
+     "p1_rank": 3490,
+     "p2_rank": 51,
+     "rank_change": 3439,
+     "p1_share": 0.0,
+     "p2_share": 2.81
+    },
+    {
+     "name": "Uvicorn",
+     "p1_rank": 785,
      "p2_rank": 52,
-     "rank_change": 278,
-     "p1_share": 0.1,
-     "p2_share": 2.86
-    },
-    {
-     "name": "Cloudflare",
-     "p1_rank": 192,
-     "p2_rank": 53,
-     "rank_change": 139,
-     "p1_share": 0.23,
+     "rank_change": 733,
+     "p1_share": 0.03,
      "p2_share": 2.81
     },
     {
      "name": "RevenueCat",
      "p1_rank": null,
-     "p2_rank": 55,
+     "p2_rank": 53,
      "rank_change": null,
      "p1_share": 0.0,
-     "p2_share": 2.56
+     "p2_share": 2.76
+    },
+    {
+     "name": "Cloudflare",
+     "p1_rank": 192,
+     "p2_rank": 55,
+     "rank_change": 137,
+     "p1_share": 0.23,
+     "p2_share": 2.67
+    },
+    {
+     "name": "Framer Motion",
+     "p1_rank": 332,
+     "p2_rank": 56,
+     "rank_change": 276,
+     "p1_share": 0.1,
+     "p2_share": 2.57
     },
     {
      "name": "LLM (generic tag)",
-     "p1_rank": 3495,
-     "p2_rank": 59,
-     "rank_change": 3436,
+     "p1_rank": 3485,
+     "p2_rank": 65,
+     "rank_change": 3420,
      "p1_share": 0.0,
-     "p2_share": 2.31
+     "p2_share": 2.04
     },
     {
      "name": "Vertex AI",
-     "p1_rank": 1061,
-     "p2_rank": 65,
-     "rank_change": 996,
+     "p1_rank": 1059,
+     "p2_rank": 66,
+     "rank_change": 993,
      "p1_share": 0.02,
-     "p2_share": 2.02
+     "p2_share": 2.04
     },
     {
      "name": "Redis",
@@ -460,7 +460,7 @@
      "p2_rank": 67,
      "rank_change": 72,
      "p1_share": 0.36,
-     "p2_share": 1.87
+     "p2_share": 1.99
     },
     {
      "name": "Google ADK",
@@ -468,7 +468,7 @@
      "p2_rank": 68,
      "rank_change": null,
      "p1_share": 0.0,
-     "p2_share": 1.82
+     "p2_share": 1.95
     },
     {
      "name": "Lucide",
@@ -476,47 +476,55 @@
      "p2_rank": 69,
      "rank_change": null,
      "p1_share": 0.0,
-     "p2_share": 1.82
+     "p2_share": 1.88
     },
     {
-     "name": "OpenStreetMap",
-     "p1_rank": 282,
+     "name": "Amazon Bedrock",
+     "p1_rank": null,
      "p2_rank": 70,
-     "rank_change": 212,
-     "p1_share": 0.13,
-     "p2_share": 1.82
-    },
-    {
-     "name": "SwiftUI",
-     "p1_rank": 147,
-     "p2_rank": 71,
-     "rank_change": 76,
-     "p1_share": 0.35,
-     "p2_share": 1.77
+     "rank_change": null,
+     "p1_share": 0.0,
+     "p2_share": 1.83
     },
     {
      "name": "Web (tag)",
      "p1_rank": 166,
-     "p2_rank": 74,
-     "rank_change": 92,
+     "p2_rank": 72,
+     "rank_change": 94,
      "p1_share": 0.3,
-     "p2_share": 1.72
+     "p2_share": 1.81
+    },
+    {
+     "name": "SwiftUI",
+     "p1_rank": 147,
+     "p2_rank": 75,
+     "rank_change": 72,
+     "p1_share": 0.35,
+     "p2_share": 1.79
     },
     {
      "name": "Zustand",
-     "p1_rank": 1062,
-     "p2_rank": 75,
-     "rank_change": 987,
+     "p1_rank": 1060,
+     "p2_rank": 76,
+     "rank_change": 984,
      "p1_share": 0.02,
-     "p2_share": 1.72
+     "p2_share": 1.79
     },
     {
-     "name": "SQLAlchemy",
-     "p1_rank": 164,
+     "name": "shadcn/ui",
+     "p1_rank": null,
      "p2_rank": 77,
-     "rank_change": 87,
-     "p1_share": 0.3,
-     "p2_share": 1.67
+     "rank_change": null,
+     "p1_share": 0.0,
+     "p2_share": 1.76
+    },
+    {
+     "name": "MediaPipe",
+     "p1_rank": 121,
+     "p2_rank": 79,
+     "rank_change": 42,
+     "p1_share": 0.44,
+     "p2_share": 1.72
     },
     {
      "name": "Leaflet",
@@ -524,337 +532,353 @@
      "p2_rank": 80,
      "rank_change": 114,
      "p1_share": 0.23,
+     "p2_share": 1.69
+    },
+    {
+     "name": "SQLAlchemy",
+     "p1_rank": 164,
+     "p2_rank": 82,
+     "rank_change": 82,
+     "p1_share": 0.3,
+     "p2_share": 1.65
+    },
+    {
+     "name": "OpenStreetMap",
+     "p1_rank": 283,
+     "p2_rank": 84,
+     "rank_change": 199,
+     "p1_share": 0.13,
      "p2_share": 1.62
     },
     {
      "name": "NVIDIA NIM",
      "p1_rank": null,
-     "p2_rank": 81,
+     "p2_rank": 85,
      "rank_change": null,
      "p1_share": 0.0,
-     "p2_share": 1.62
-    },
-    {
-     "name": "MediaPipe",
-     "p1_rank": 121,
-     "p2_rank": 82,
-     "rank_change": 39,
-     "p1_share": 0.44,
      "p2_share": 1.58
     },
     {
-     "name": "Amazon Bedrock",
-     "p1_rank": null,
-     "p2_rank": 84,
-     "rank_change": null,
-     "p1_share": 0.0,
-     "p2_share": 1.53
-    },
-    {
-     "name": "shadcn/ui",
-     "p1_rank": null,
-     "p2_rank": 86,
-     "rank_change": null,
-     "p1_share": 0.0,
-     "p2_share": 1.53
-    },
-    {
-     "name": "GitHub Actions",
-     "p1_rank": 390,
-     "p2_rank": 87,
-     "rank_change": 303,
-     "p1_share": 0.07,
+     "name": "Recharts",
+     "p1_rank": 666,
+     "p2_rank": 88,
+     "rank_change": 578,
+     "p1_share": 0.03,
      "p2_share": 1.48
     },
     {
-     "name": "Railway",
-     "p1_rank": 561,
-     "p2_rank": 90,
-     "rank_change": 471,
-     "p1_share": 0.04,
-     "p2_share": 1.43
-    },
-    {
-     "name": "Recharts",
-     "p1_rank": 668,
-     "p2_rank": 91,
-     "rank_change": 577,
-     "p1_share": 0.03,
-     "p2_share": 1.43
-    },
-    {
-     "name": "npm",
-     "p1_rank": 141,
-     "p2_rank": 92,
-     "rank_change": 49,
-     "p1_share": 0.36,
-     "p2_share": 1.38
-    },
-    {
-     "name": "Nebius AI",
-     "p1_rank": null,
-     "p2_rank": 93,
-     "rank_change": null,
-     "p1_share": 0.0,
-     "p2_share": 1.33
-    },
-    {
-     "name": "Cloud (tag)",
-     "p1_rank": 129,
-     "p2_rank": 94,
-     "rank_change": 35,
-     "p1_share": 0.4,
-     "p2_share": 1.28
-    },
-    {
-     "name": "Claude Code",
-     "p1_rank": null,
-     "p2_rank": 95,
-     "rank_change": null,
-     "p1_share": 0.0,
-     "p2_share": 1.23
+     "name": "GitHub Actions",
+     "p1_rank": 391,
+     "p2_rank": 89,
+     "rank_change": 302,
+     "p1_share": 0.07,
+     "p2_share": 1.46
     },
     {
      "name": "Prisma",
      "p1_rank": 155,
-     "p2_rank": 96,
-     "rank_change": 59,
+     "p2_rank": 90,
+     "rank_change": 65,
      "p1_share": 0.32,
-     "p2_share": 1.23
+     "p2_share": 1.44
     },
     {
-     "name": "Web Speech API",
-     "p1_rank": 302,
-     "p2_rank": 97,
-     "rank_change": 205,
-     "p1_share": 0.12,
-     "p2_share": 1.23
-    },
-    {
-     "name": "AG Grid",
+     "name": "Claude Code",
      "p1_rank": null,
-     "p2_rank": 98,
+     "p2_rank": 92,
      "rank_change": null,
      "p1_share": 0.0,
-     "p2_share": 1.18
+     "p2_share": 1.39
     },
     {
-     "name": "JWT",
-     "p1_rank": 235,
-     "p2_rank": 99,
-     "rank_change": 136,
-     "p1_share": 0.16,
-     "p2_share": 1.18
+     "name": "Cloud (tag)",
+     "p1_rank": 129,
+     "p2_rank": 93,
+     "rank_change": 36,
+     "p1_share": 0.4,
+     "p2_share": 1.39
     },
     {
      "name": "OpenRouter",
      "p1_rank": null,
-     "p2_rank": 100,
+     "p2_rank": 94,
      "rank_change": null,
      "p1_share": 0.0,
-     "p2_share": 1.18
-    },
-    {
-     "name": "RAG (tag)",
-     "p1_rank": null,
-     "p2_rank": 101,
-     "rank_change": null,
-     "p1_share": 0.0,
-     "p2_share": 1.18
-    },
-    {
-     "name": "Pillow",
-     "p1_rank": 196,
-     "p2_rank": 102,
-     "rank_change": 94,
-     "p1_share": 0.22,
-     "p2_share": 1.13
-    },
-    {
-     "name": "ESP32",
-     "p1_rank": 174,
-     "p2_rank": 103,
-     "rank_change": 71,
-     "p1_share": 0.28,
-     "p2_share": 1.08
+     "p2_share": 1.37
     },
     {
      "name": "Ollama",
      "p1_rank": null,
-     "p2_rank": 104,
+     "p2_rank": 95,
      "rank_change": null,
      "p1_share": 0.0,
-     "p2_share": 1.08
+     "p2_share": 1.32
     },
     {
-     "name": "Whisper",
-     "p1_rank": 727,
-     "p2_rank": 105,
-     "rank_change": 622,
-     "p1_share": 0.03,
-     "p2_share": 1.08
+     "name": "Pillow",
+     "p1_rank": 196,
+     "p2_rank": 97,
+     "rank_change": 99,
+     "p1_share": 0.22,
+     "p2_share": 1.25
     },
     {
-     "name": "AWS Lambda",
-     "p1_rank": 171,
-     "p2_rank": 106,
-     "rank_change": 65,
-     "p1_share": 0.29,
-     "p2_share": 1.03
+     "name": "JWT",
+     "p1_rank": 235,
+     "p2_rank": 98,
+     "rank_change": 137,
+     "p1_share": 0.16,
+     "p2_share": 1.23
+    },
+    {
+     "name": "Railway",
+     "p1_rank": 562,
+     "p2_rank": 100,
+     "rank_change": 462,
+     "p1_share": 0.04,
+     "p2_share": 1.21
     },
     {
      "name": "Computer vision (tag)",
      "p1_rank": 186,
-     "p2_rank": 110,
-     "rank_change": 76,
+     "p2_rank": 101,
+     "rank_change": 85,
      "p1_share": 0.25,
-     "p2_share": 0.98
+     "p2_share": 1.18
     },
     {
      "name": "FFmpeg",
-     "p1_rank": 405,
-     "p2_rank": 112,
-     "rank_change": 293,
+     "p1_rank": 406,
+     "p2_rank": 102,
+     "rank_change": 304,
      "p1_share": 0.07,
-     "p2_share": 0.98
+     "p2_share": 1.18
     },
     {
-     "name": "Strands Agents",
+     "name": "Nebius AI",
      "p1_rank": null,
-     "p2_rank": 114,
+     "p2_rank": 103,
      "rank_change": null,
      "p1_share": 0.0,
-     "p2_share": 0.98
+     "p2_share": 1.18
     },
     {
-     "name": "Devvit (Reddit)",
+     "name": "AG Grid",
      "p1_rank": null,
-     "p2_rank": 116,
+     "p2_rank": 104,
      "rank_change": null,
      "p1_share": 0.0,
-     "p2_share": 0.94
+     "p2_share": 1.16
     },
     {
-     "name": "Firebase AI Logic",
-     "p1_rank": null,
-     "p2_rank": 117,
-     "rank_change": null,
-     "p1_share": 0.0,
-     "p2_share": 0.94
+     "name": "Hugging Face",
+     "p1_rank": 229,
+     "p2_rank": 105,
+     "rank_change": 124,
+     "p1_share": 0.17,
+     "p2_share": 1.16
     },
     {
-     "name": "Google Antigravity",
+     "name": "LangGraph",
      "p1_rank": null,
-     "p2_rank": 119,
+     "p2_rank": 106,
      "rank_change": null,
      "p1_share": 0.0,
-     "p2_share": 0.94
+     "p2_share": 1.16
+    },
+    {
+     "name": "Web Speech API",
+     "p1_rank": 303,
+     "p2_rank": 107,
+     "rank_change": 196,
+     "p1_share": 0.12,
+     "p2_share": 1.16
     },
     {
      "name": "Hono",
      "p1_rank": null,
-     "p2_rank": 120,
+     "p2_rank": 108,
      "rank_change": null,
      "p1_share": 0.0,
-     "p2_share": 0.94
+     "p2_share": 1.09
+    },
+    {
+     "name": "WebGL",
+     "p1_rank": 236,
+     "p2_rank": 109,
+     "rank_change": 127,
+     "p1_share": 0.16,
+     "p2_share": 1.09
+    },
+    {
+     "name": "ESP32",
+     "p1_rank": 174,
+     "p2_rank": 110,
+     "rank_change": 64,
+     "p1_share": 0.28,
+     "p2_share": 1.07
+    },
+    {
+     "name": "web-audio-api",
+     "p1_rank": 3388,
+     "p2_rank": 111,
+     "rank_change": 3277,
+     "p1_share": 0.01,
+     "p2_share": 1.07
+    },
+    {
+     "name": "npm",
+     "p1_rank": 141,
+     "p2_rank": 112,
+     "rank_change": 29,
+     "p1_share": 0.36,
+     "p2_share": 1.04
+    },
+    {
+     "name": "Cursor",
+     "p1_rank": null,
+     "p2_rank": 113,
+     "rank_change": null,
+     "p1_share": 0.0,
+     "p2_share": 1.02
+    },
+    {
+     "name": "RAG (tag)",
+     "p1_rank": null,
+     "p2_rank": 114,
+     "rank_change": null,
+     "p1_share": 0.0,
+     "p2_share": 1.0
+    },
+    {
+     "name": "Tavily",
+     "p1_rank": null,
+     "p2_rank": 115,
+     "rank_change": null,
+     "p1_share": 0.0,
+     "p2_share": 0.97
+    },
+    {
+     "name": "AWS Lambda",
+     "p1_rank": 171,
+     "p2_rank": 116,
+     "rank_change": 55,
+     "p1_share": 0.29,
+     "p2_share": 0.95
+    },
+    {
+     "name": "Whisper",
+     "p1_rank": 727,
+     "p2_rank": 120,
+     "rank_change": 607,
+     "p1_share": 0.03,
+     "p2_share": 0.95
     }
    ],
    "dropped": [
     {
      "name": "Solidity",
      "p1_rank": 7,
-     "p2_rank": 210,
-     "rank_change": -203,
-     "p1_share": 7.95,
-     "p2_share": 0.49
+     "p2_rank": 167,
+     "rank_change": -160,
+     "p1_share": 7.94,
+     "p2_share": 0.63
     },
     {
      "name": "Bootstrap",
      "p1_rank": 15,
-     "p2_rank": 365,
-     "rank_change": -350,
+     "p2_rank": 351,
+     "rank_change": -336,
      "p1_share": 4.34,
-     "p2_share": 0.25
+     "p2_share": 0.26
     },
     {
      "name": "Twilio",
      "p1_rank": 19,
-     "p2_rank": 135,
-     "rank_change": -116,
+     "p2_rank": 165,
+     "rank_change": -146,
      "p1_share": 2.92,
-     "p2_share": 0.84
+     "p2_share": 0.65
     },
     {
      "name": "TensorFlow",
      "p1_rank": 22,
-     "p2_rank": 170,
-     "rank_change": -148,
+     "p2_rank": 143,
+     "rank_change": -121,
      "p1_share": 2.83,
-     "p2_share": 0.59
+     "p2_share": 0.74
     },
     {
      "name": "IPFS",
      "p1_rank": 27,
-     "p2_rank": 1286,
-     "rank_change": -1259,
+     "p2_rank": 1004,
+     "rank_change": -977,
      "p1_share": 2.6,
-     "p2_share": 0.05
+     "p2_share": 0.07
     },
     {
      "name": "Django",
      "p1_rank": 30,
-     "p2_rank": 439,
-     "rank_change": -409,
+     "p2_rank": 328,
+     "rank_change": -298,
      "p1_share": 2.18,
-     "p2_share": 0.2
+     "p2_share": 0.28
     },
     {
      "name": "Hardhat",
      "p1_rank": 32,
-     "p2_rank": 560,
-     "rank_change": -528,
+     "p2_rank": 353,
+     "rank_change": -321,
      "p1_share": 1.97,
-     "p2_share": 0.15
+     "p2_share": 0.26
     },
     {
      "name": "Android Studio",
      "p1_rank": 36,
-     "p2_rank": 436,
-     "rank_change": -400,
+     "p2_rank": 252,
+     "rank_change": -216,
      "p1_share": 1.84,
-     "p2_share": 0.2
+     "p2_share": 0.37
     },
     {
      "name": "MySQL",
      "p1_rank": 37,
-     "p2_rank": 189,
-     "rank_change": -152,
+     "p2_rank": 155,
+     "rank_change": -118,
      "p1_share": 1.84,
-     "p2_share": 0.54
+     "p2_share": 0.7
     },
     {
      "name": "Heroku",
      "p1_rank": 38,
-     "p2_rank": null,
-     "rank_change": null,
+     "p2_rank": 2205,
+     "rank_change": -2167,
      "p1_share": 1.79,
-     "p2_share": 0.0
+     "p2_share": 0.02
+    },
+    {
+     "name": "Google Maps",
+     "p1_rank": 40,
+     "p2_rank": 133,
+     "rank_change": -93,
+     "p1_share": 1.75,
+     "p2_share": 0.83
     },
     {
      "name": "Polygon",
      "p1_rank": 45,
-     "p2_rank": 567,
-     "rank_change": -522,
+     "p2_rank": 1008,
+     "rank_change": -963,
      "p1_share": 1.58,
-     "p2_share": 0.15
+     "p2_share": 0.07
     },
     {
      "name": "Replit",
      "p1_rank": 46,
-     "p2_rank": 224,
-     "rank_change": -178,
+     "p2_rank": 214,
+     "rank_change": -168,
      "p1_share": 1.53,
-     "p2_share": 0.44
+     "p2_share": 0.46
     },
     {
      "name": "Chainlink",
@@ -867,74 +891,82 @@
     {
      "name": "PHP",
      "p1_rank": 48,
-     "p2_rank": 277,
-     "rank_change": -229,
+     "p2_rank": 260,
+     "rank_change": -212,
      "p1_share": 1.44,
-     "p2_share": 0.34
+     "p2_share": 0.37
     },
     {
      "name": "Vue.js",
      "p1_rank": 49,
-     "p2_rank": 279,
-     "rank_change": -230,
+     "p2_rank": 357,
+     "rank_change": -308,
      "p1_share": 1.41,
-     "p2_share": 0.34
+     "p2_share": 0.26
     },
     {
      "name": "Azure",
      "p1_rank": 53,
-     "p2_rank": 238,
-     "rank_change": -185,
+     "p2_rank": 253,
+     "rank_change": -200,
      "p1_share": 1.36,
-     "p2_share": 0.39
+     "p2_share": 0.37
     },
     {
      "name": "ethers.js",
-     "p1_rank": 54,
-     "p2_rank": 629,
-     "rank_change": -575,
+     "p1_rank": 55,
+     "p2_rank": 361,
+     "rank_change": -306,
      "p1_share": 1.29,
-     "p2_share": 0.15
+     "p2_share": 0.26
     },
     {
      "name": "Blockchain (tag)",
      "p1_rank": 57,
-     "p2_rank": 271,
-     "rank_change": -214,
+     "p2_rank": 236,
+     "rank_change": -179,
      "p1_share": 1.24,
-     "p2_share": 0.34
+     "p2_share": 0.39
     },
     {
      "name": "Canva",
      "p1_rank": 58,
-     "p2_rank": 182,
-     "rank_change": -124,
+     "p2_rank": 237,
+     "rank_change": -179,
      "p1_share": 1.23,
-     "p2_share": 0.54
+     "p2_share": 0.39
     },
     {
      "name": "Visual Studio",
      "p1_rank": 60,
-     "p2_rank": 575,
-     "rank_change": -515,
+     "p2_rank": 336,
+     "rank_change": -276,
      "p1_share": 1.22,
-     "p2_share": 0.15
+     "p2_share": 0.28
     },
     {
      "name": "Web3 (tag)",
      "p1_rank": 61,
-     "p2_rank": 1304,
-     "rank_change": -1243,
+     "p2_rank": 591,
+     "rank_change": -530,
      "p1_share": 1.13,
-     "p2_share": 0.05
+     "p2_share": 0.14
+    },
+    {
+     "name": "Go",
+     "p1_rank": 65,
+     "p2_rank": 142,
+     "rank_change": -77,
+     "p1_share": 1.06,
+     "p2_share": 0.74
     },
     {
      "name": "Pygame",
      "p1_rank": 66,
-     "p2_rank": 318,
-     "rank_change": -252,
+     "p2_rank": 465,
+     "rank_change": -399,
      "p1_share": 1.04,
-     "p2_share": 0.3
+     "p2_share": 0.19
     },
     {
      "name": "jQuery",
@@ -945,20 +977,12 @@
      "p2_share": 0.0
     },
     {
-     "name": "NLP (tag)",
-     "p1_rank": 68,
-     "p2_rank": 133,
-     "rank_change": -65,
-     "p1_share": 1.02,
-     "p2_share": 0.84
-    },
-    {
      "name": "Material UI",
      "p1_rank": 69,
-     "p2_rank": 564,
-     "rank_change": -495,
+     "p2_rank": 672,
+     "rank_change": -603,
      "p1_share": 1.01,
-     "p2_share": 0.15
+     "p2_share": 0.12
     },
     {
      "name": "NEAR",
@@ -971,42 +995,50 @@
     {
      "name": "Angular",
      "p1_rank": 72,
-     "p2_rank": 787,
-     "rank_change": -715,
+     "p2_rank": 509,
+     "rank_change": -437,
      "p1_share": 0.91,
-     "p2_share": 0.1
+     "p2_share": 0.16
     },
     {
      "name": "Adobe Photoshop",
      "p1_rank": 73,
-     "p2_rank": 786,
-     "rank_change": -713,
+     "p2_rank": 668,
+     "rank_change": -595,
      "p1_share": 0.9,
-     "p2_share": 0.1
+     "p2_share": 0.12
     },
     {
      "name": "Discord",
      "p1_rank": 74,
-     "p2_rank": 553,
-     "rank_change": -479,
+     "p2_rank": 584,
+     "rank_change": -510,
      "p1_share": 0.9,
-     "p2_share": 0.15
+     "p2_share": 0.14
+    },
+    {
+     "name": "Blender",
+     "p1_rank": 76,
+     "p2_rank": 122,
+     "rank_change": -46,
+     "p1_share": 0.86,
+     "p2_share": 0.93
     },
     {
      "name": "Jupyter",
      "p1_rank": 77,
-     "p2_rank": 562,
-     "rank_change": -485,
+     "p2_rank": 354,
+     "rank_change": -277,
      "p1_share": 0.85,
-     "p2_share": 0.15
+     "p2_share": 0.26
     },
     {
      "name": "Keras",
      "p1_rank": 79,
-     "p2_rank": 796,
-     "rank_change": -717,
+     "p2_rank": 463,
+     "rank_change": -384,
      "p1_share": 0.84,
-     "p2_share": 0.1
+     "p2_share": 0.19
     },
     {
      "name": "Moralis",
@@ -1019,10 +1051,10 @@
     {
      "name": "CockroachDB",
      "p1_rank": 81,
-     "p2_rank": 272,
-     "rank_change": -191,
+     "p2_rank": 288,
+     "rank_change": -207,
      "p1_share": 0.83,
-     "p2_share": 0.34
+     "p2_share": 0.32
     },
     {
      "name": "Wix",
@@ -1035,122 +1067,122 @@
     {
      "name": "Lens Studio",
      "p1_rank": 83,
-     "p2_rank": 442,
-     "rank_change": -359,
+     "p2_rank": 293,
+     "rank_change": -210,
      "p1_share": 0.77,
-     "p2_share": 0.2
+     "p2_share": 0.32
     },
     {
      "name": "Sass",
      "p1_rank": 84,
-     "p2_rank": 1298,
-     "rank_change": -1214,
+     "p2_rank": 2215,
+     "rank_change": -2131,
      "p1_share": 0.76,
-     "p2_share": 0.05
+     "p2_share": 0.02
     },
     {
      "name": "C",
      "p1_rank": 85,
-     "p2_rank": 219,
-     "rank_change": -134,
+     "p2_rank": 254,
+     "rank_change": -169,
      "p1_share": 0.75,
-     "p2_share": 0.44
+     "p2_share": 0.37
     },
     {
      "name": "Tkinter",
-     "p1_rank": 86,
-     "p2_rank": 450,
-     "rank_change": -364,
+     "p1_rank": 87,
+     "p2_rank": 589,
+     "rank_change": -502,
      "p1_share": 0.74,
-     "p2_share": 0.2
+     "p2_share": 0.14
     },
     {
      "name": "MetaMask",
      "p1_rank": 89,
-     "p2_rank": 799,
-     "rank_change": -710,
+     "p2_rank": 800,
+     "rank_change": -711,
      "p1_share": 0.71,
-     "p2_share": 0.1
+     "p2_share": 0.09
     },
     {
      "name": "Cohere",
      "p1_rank": 90,
-     "p2_rank": null,
-     "rank_change": null,
+     "p2_rank": 1383,
+     "rank_change": -1293,
      "p1_share": 0.71,
-     "p2_share": 0.0
+     "p2_share": 0.05
     },
     {
      "name": "Socket.IO",
      "p1_rank": 91,
-     "p2_rank": 246,
-     "rank_change": -155,
+     "p2_rank": 215,
+     "rank_change": -124,
      "p1_share": 0.7,
-     "p2_share": 0.39
+     "p2_share": 0.46
     },
     {
      "name": "Matplotlib",
      "p1_rank": 95,
-     "p2_rank": 146,
-     "rank_change": -51,
+     "p2_rank": 164,
+     "rank_change": -69,
      "p1_share": 0.66,
-     "p2_share": 0.74
+     "p2_share": 0.65
     },
     {
      "name": "GraphQL",
      "p1_rank": 96,
-     "p2_rank": 795,
-     "rank_change": -699,
+     "p2_rank": 462,
+     "rank_change": -366,
      "p1_share": 0.64,
-     "p2_share": 0.1
+     "p2_share": 0.19
     },
     {
      "name": "Raspberry Pi",
      "p1_rank": 97,
-     "p2_rank": 157,
-     "rank_change": -60,
+     "p2_rank": 148,
+     "rank_change": -51,
      "p1_share": 0.64,
-     "p2_share": 0.69
+     "p2_share": 0.72
     },
     {
      "name": "Ethereum",
      "p1_rank": 98,
-     "p2_rank": 554,
-     "rank_change": -456,
+     "p2_rank": 460,
+     "rank_change": -362,
      "p1_share": 0.63,
-     "p2_share": 0.15
+     "p2_share": 0.19
     },
     {
      "name": "Adobe Illustrator",
      "p1_rank": 99,
-     "p2_rank": 785,
-     "rank_change": -686,
+     "p2_rank": 667,
+     "rank_change": -568,
      "p1_share": 0.62,
-     "p2_share": 0.1
+     "p2_share": 0.12
     },
     {
      "name": "Truffle",
      "p1_rank": 100,
-     "p2_rank": null,
-     "rank_change": null,
+     "p2_rank": 2219,
+     "rank_change": -2119,
      "p1_share": 0.61,
-     "p2_share": 0.0
+     "p2_share": 0.02
     },
     {
      "name": "Netlify",
      "p1_rank": 101,
-     "p2_rank": 169,
-     "rank_change": -68,
+     "p2_rank": 125,
+     "rank_change": -24,
      "p1_share": 0.6,
-     "p2_share": 0.59
+     "p2_share": 0.88
     },
     {
      "name": "Beautiful Soup",
      "p1_rank": 102,
-     "p2_rank": 790,
-     "rank_change": -688,
+     "p2_rank": 510,
+     "rank_change": -408,
      "p1_share": 0.6,
-     "p2_share": 0.1
+     "p2_share": 0.16
     },
     {
      "name": "Filecoin",
@@ -1171,26 +1203,26 @@
     {
      "name": "XML",
      "p1_rank": 107,
-     "p2_rank": 805,
-     "rank_change": -698,
+     "p2_rank": 678,
+     "rank_change": -571,
      "p1_share": 0.58,
-     "p2_share": 0.1
+     "p2_share": 0.12
     },
     {
      "name": "Xcode",
      "p1_rank": 108,
-     "p2_rank": 164,
-     "rank_change": -56,
+     "p2_rank": 135,
+     "rank_change": -27,
      "p1_share": 0.57,
-     "p2_share": 0.64
+     "p2_share": 0.83
     },
     {
      "name": "Axios",
      "p1_rank": 109,
-     "p2_rank": 201,
-     "rank_change": -92,
+     "p2_rank": 226,
+     "rank_change": -117,
      "p1_share": 0.54,
-     "p2_share": 0.49
+     "p2_share": 0.42
     },
     {
      "name": "Motoko",
@@ -1211,10 +1243,10 @@
     {
      "name": "Google Colab",
      "p1_rank": 114,
-     "p2_rank": 558,
-     "rank_change": -444,
+     "p2_rank": 291,
+     "rank_change": -177,
      "p1_share": 0.47,
-     "p2_share": 0.15
+     "p2_share": 0.32
     },
     {
      "name": "Alchemy",
@@ -1227,16 +1259,16 @@
     {
      "name": "Mongoose",
      "p1_rank": 117,
-     "p2_rank": 243,
-     "rank_change": -126,
+     "p2_rank": 240,
+     "rank_change": -123,
      "p1_share": 0.46,
      "p2_share": 0.39
     },
     {
      "name": "AssemblyAI",
      "p1_rank": 118,
-     "p2_rank": 1272,
-     "rank_change": -1154,
+     "p2_rank": 1380,
+     "rank_change": -1262,
      "p1_share": 0.46,
      "p2_share": 0.05
     },
@@ -1251,10 +1283,10 @@
     {
      "name": "Twitter / X API",
      "p1_rank": 120,
-     "p2_rank": null,
-     "rank_change": null,
+     "p2_rank": 2220,
+     "rank_change": -2100,
      "p1_share": 0.45,
-     "p2_share": 0.0
+     "p2_share": 0.02
     }
    ],
    "p2_top10": [
@@ -1263,8 +1295,8 @@
      "p1_rank": 2,
      "p2_rank": 1,
      "rank_change": 1,
-     "p1_share": 31.08,
-     "p2_share": 39.78
+     "p1_share": 31.07,
+     "p2_share": 39.39
     },
     {
      "name": "React",
@@ -1272,7 +1304,7 @@
      "p2_rank": 2,
      "rank_change": 3,
      "p1_share": 19.94,
-     "p2_share": 35.45
+     "p2_share": 35.66
     },
     {
      "name": "TypeScript",
@@ -1280,7 +1312,7 @@
      "p2_rank": 3,
      "rank_change": 8,
      "p1_share": 5.62,
-     "p2_share": 35.06
+     "p2_share": 34.71
     },
     {
      "name": "JavaScript",
@@ -1288,23 +1320,23 @@
      "p2_rank": 4,
      "rank_change": -3,
      "p1_share": 31.47,
-     "p2_share": 27.18
-    },
-    {
-     "name": "Gemini",
-     "p1_rank": 3492,
-     "p2_rank": 5,
-     "rank_change": 3487,
-     "p1_share": 0.0,
-     "p2_share": 23.58
+     "p2_share": 27.94
     },
     {
      "name": "CSS",
      "p1_rank": 4,
-     "p2_rank": 6,
-     "rank_change": -2,
+     "p2_rank": 5,
+     "rank_change": -1,
      "p1_share": 24.06,
-     "p2_share": 21.91
+     "p2_share": 22.65
+    },
+    {
+     "name": "Gemini",
+     "p1_rank": 2282,
+     "p2_rank": 6,
+     "rank_change": 2276,
+     "p1_share": 0.01,
+     "p2_share": 22.63
     },
     {
      "name": "HTML",
@@ -1312,15 +1344,15 @@
      "p2_rank": 7,
      "rank_change": -4,
      "p1_share": 26.09,
-     "p2_share": 20.43
+     "p2_share": 21.19
     },
     {
      "name": "Node.js",
      "p1_rank": 6,
      "p2_rank": 8,
      "rank_change": -2,
-     "p1_share": 11.26,
-     "p2_share": 19.01
+     "p1_share": 11.27,
+     "p2_share": 19.5
     },
     {
      "name": "Tailwind CSS",
@@ -1328,7 +1360,7 @@
      "p2_rank": 9,
      "rank_change": 16,
      "p1_share": 2.65,
-     "p2_share": 18.46
+     "p2_share": 18.83
     },
     {
      "name": "Next.js",
@@ -1336,12 +1368,12 @@
      "p2_rank": 10,
      "rank_change": 6,
      "p1_share": 4.09,
-     "p2_share": 16.69
+     "p2_share": 16.16
     }
    ],
-   "universe": 182,
-   "n_new": 62,
-   "n_dropped": 62
+   "universe": 184,
+   "n_new": 64,
+   "n_dropped": 64
   },
   "winners": {
    "P1": {
@@ -1374,118 +1406,126 @@
      0.04,
      0.18
     ],
-    "generic_ai_tag_projects": 318,
-    "generic_ai_tag_pct": 4.41,
+    "generic_ai_tag_projects": 319,
+    "generic_ai_tag_pct": 4.43,
     "generic_ai_tag_ci95": [
-     3.96,
-     4.91
+     3.98,
+     4.93
     ],
-    "any_ai_projects": 622,
-    "any_ai_pct": 8.63,
+    "any_ai_projects": 623,
+    "any_ai_pct": 8.64,
     "any_ai_ci95": [
-     8.0,
-     9.3
+     8.02,
+     9.32
     ]
    },
    "P2": {
-    "projects": 202,
-    "hackathons": 167,
-    "median_tags_raw": 9.0,
-    "median_tags_canonical": 8.5,
-    "tagged_projects": 202,
-    "llm_api_projects": 106,
-    "llm_api_pct": 52.48,
+    "projects": 436,
+    "hackathons": 308,
+    "median_tags_raw": 8.0,
+    "median_tags_canonical": 8.0,
+    "tagged_projects": 435,
+    "llm_api_projects": 222,
+    "llm_api_pct": 51.03,
     "llm_api_ci95": [
-     45.61,
-     59.25
+     46.35,
+     55.7
     ],
-    "agent_framework_projects": 9,
-    "agent_framework_pct": 4.46,
+    "agent_framework_projects": 26,
+    "agent_framework_pct": 5.98,
     "agent_framework_ci95": [
-     2.36,
-     8.25
+     4.11,
+     8.61
     ],
-    "vector_db_projects": 4,
-    "vector_db_pct": 1.98,
+    "vector_db_projects": 11,
+    "vector_db_pct": 2.53,
     "vector_db_ci95": [
-     0.77,
-     4.98
+     1.42,
+     4.47
     ],
-    "ai_coding_tool_projects": 16,
-    "ai_coding_tool_pct": 7.92,
+    "ai_coding_tool_projects": 29,
+    "ai_coding_tool_pct": 6.67,
     "ai_coding_tool_ci95": [
-     4.93,
-     12.48
+     4.68,
+     9.41
     ],
-    "generic_ai_tag_projects": 26,
-    "generic_ai_tag_pct": 12.87,
+    "generic_ai_tag_projects": 61,
+    "generic_ai_tag_pct": 14.02,
     "generic_ai_tag_ci95": [
-     8.94,
-     18.19
+     11.07,
+     17.6
     ],
-    "any_ai_projects": 124,
-    "any_ai_pct": 61.39,
+    "any_ai_projects": 259,
+    "any_ai_pct": 59.54,
     "any_ai_ci95": [
-     54.52,
-     67.83
+     54.86,
+     64.05
     ]
    },
    "risers": [
     {
-     "name": "Three.js",
-     "p1_rank": 101,
-     "p2_rank": 21,
-     "rank_change": 80,
-     "p1_share": 0.82,
-     "p2_share": 6.44
-    },
-    {
      "name": "REST API",
      "p1_rank": 113,
-     "p2_rank": 34,
-     "rank_change": 79,
+     "p2_rank": 23,
+     "rank_change": 90,
      "p1_share": 0.67,
-     "p2_share": 4.46
+     "p2_share": 5.75
     },
     {
-     "name": "Expo",
-     "p1_rank": 115,
-     "p2_rank": 38,
-     "rank_change": 77,
-     "p1_share": 0.62,
-     "p2_share": 3.96
+     "name": "Three.js",
+     "p1_rank": 101,
+     "p2_rank": 26,
+     "rank_change": 75,
+     "p1_share": 0.82,
+     "p2_share": 5.52
     },
     {
      "name": "FastAPI",
      "p1_rank": 81,
-     "p2_rank": 12,
-     "rank_change": 69,
+     "p2_rank": 11,
+     "rank_change": 70,
      "p1_share": 1.08,
-     "p2_share": 15.35
+     "p2_share": 17.24
     },
     {
      "name": "AI (generic tag)",
-     "p1_rank": 90,
-     "p2_rank": 24,
-     "rank_change": 66,
-     "p1_share": 0.94,
-     "p2_share": 5.45
+     "p1_rank": 87,
+     "p2_rank": 18,
+     "rank_change": 69,
+     "p1_share": 0.99,
+     "p2_share": 7.59
     },
     {
-     "name": "OpenAI",
-     "p1_rank": 79,
-     "p2_rank": 20,
-     "rank_change": 59,
-     "p1_share": 1.12,
-     "p2_share": 6.44
+     "name": "Expo",
+     "p1_rank": 115,
+     "p2_rank": 47,
+     "rank_change": 68,
+     "p1_share": 0.62,
+     "p2_share": 2.76
     },
     {
      "name": "MediaPipe",
      "p1_rank": 103,
-     "p2_rank": 45,
-     "rank_change": 58,
+     "p2_rank": 40,
+     "rank_change": 63,
      "p1_share": 0.78,
-     "p2_share": 3.47
+     "p2_share": 3.22
+    },
+    {
+     "name": "OpenAI",
+     "p1_rank": 79,
+     "p2_rank": 22,
+     "rank_change": 57,
+     "p1_share": 1.12,
+     "p2_share": 5.75
+    },
+    {
+     "name": "SQLite",
+     "p1_rank": 65,
+     "p2_rank": 20,
+     "rank_change": 45,
+     "p1_share": 1.37,
+     "p2_share": 7.36
     },
     {
      "name": "Vercel",
@@ -1493,123 +1533,115 @@
      "p2_rank": 16,
      "rank_change": 44,
      "p1_share": 1.43,
-     "p2_share": 9.9
+     "p2_share": 9.66
     },
     {
-     "name": "SQLite",
-     "p1_rank": 65,
-     "p2_rank": 23,
-     "rank_change": 42,
-     "p1_share": 1.37,
-     "p2_share": 5.94
-    },
-    {
-     "name": "Firestore",
-     "p1_rank": 97,
-     "p2_rank": 70,
-     "rank_change": 27,
-     "p1_share": 0.87,
-     "p2_share": 1.98
+     "name": "Google APIs (other)",
+     "p1_rank": 83,
+     "p2_rank": 54,
+     "rank_change": 29,
+     "p1_share": 1.07,
+     "p2_share": 2.53
     }
    ],
    "fallers": [
     {
+     "name": "TensorFlow",
+     "p1_rank": 22,
+     "p2_rank": 104,
+     "rank_change": -82,
+     "p1_share": 3.66,
+     "p2_share": 1.38
+    },
+    {
+     "name": "Google Cloud",
+     "p1_rank": 16,
+     "p2_rank": 84,
+     "rank_change": -68,
+     "p1_share": 5.36,
+     "p2_share": 1.61
+    },
+    {
      "name": "Figma",
      "p1_rank": 7,
-     "p2_rank": 110,
-     "rank_change": -103,
+     "p2_rank": 72,
+     "rank_change": -65,
      "p1_share": 9.56,
-     "p2_share": 0.99
-    },
-    {
-     "name": "AWS",
-     "p1_rank": 24,
-     "p2_rank": 66,
-     "rank_change": -42,
-     "p1_share": 3.39,
-     "p2_share": 1.98
-    },
-    {
-     "name": "C#",
-     "p1_rank": 25,
-     "p2_rank": 67,
-     "rank_change": -42,
-     "p1_share": 3.29,
-     "p2_share": 1.98
+     "p2_share": 1.84
     },
     {
      "name": "Google Maps",
      "p1_rank": 34,
-     "p2_rank": 71,
-     "rank_change": -37,
+     "p2_rank": 97,
+     "rank_change": -63,
      "p1_share": 2.43,
-     "p2_share": 1.98
-    },
-    {
-     "name": "Flask",
-     "p1_rank": 9,
-     "p2_rank": 43,
-     "rank_change": -34,
-     "p1_share": 8.92,
-     "p2_share": 3.47
-    },
-    {
-     "name": "Firebase",
-     "p1_rank": 10,
-     "p2_rank": 42,
-     "rank_change": -32,
-     "p1_share": 8.13,
-     "p2_share": 3.47
+     "p2_share": 1.38
     },
     {
      "name": "Unity",
      "p1_rank": 26,
-     "p2_rank": 51,
-     "rank_change": -25,
+     "p2_rank": 80,
+     "rank_change": -54,
      "p1_share": 3.23,
-     "p2_share": 2.97
+     "p2_share": 1.84
     },
     {
-     "name": "SQL",
-     "p1_rank": 56,
-     "p2_rank": 77,
-     "rank_change": -21,
-     "p1_share": 1.5,
-     "p2_share": 1.98
+     "name": "AWS",
+     "p1_rank": 24,
+     "p2_rank": 64,
+     "rank_change": -40,
+     "p1_share": 3.39,
+     "p2_share": 2.07
     },
     {
-     "name": "pandas",
-     "p1_rank": 36,
-     "p2_rank": 53,
-     "rank_change": -17,
-     "p1_share": 2.36,
-     "p2_share": 2.97
+     "name": "C#",
+     "p1_rank": 25,
+     "p2_rank": 65,
+     "rank_change": -40,
+     "p1_share": 3.29,
+     "p2_share": 2.07
     },
     {
-     "name": "Machine learning (tag)",
-     "p1_rank": 31,
-     "p2_rank": 44,
-     "rank_change": -13,
-     "p1_share": 2.62,
-     "p2_share": 3.47
+     "name": "Canva",
+     "p1_rank": 55,
+     "p2_rank": 94,
+     "rank_change": -39,
+     "p1_share": 1.54,
+     "p2_share": 1.38
+    },
+    {
+     "name": "Android",
+     "p1_rank": 82,
+     "p2_rank": 109,
+     "rank_change": -27,
+     "p1_share": 1.07,
+     "p2_share": 1.15
+    },
+    {
+     "name": "Flask",
+     "p1_rank": 9,
+     "p2_rank": 35,
+     "rank_change": -26,
+     "p1_share": 8.92,
+     "p2_share": 3.91
     }
    ],
    "new": [
     {
      "name": "Gemini",
-     "p1_rank": 1495,
+     "p1_rank": 1494,
      "p2_rank": 5,
-     "rank_change": 1490,
+     "rank_change": 1489,
      "p1_share": 0.01,
-     "p2_share": 30.2
+     "p2_share": 26.67
     },
     {
      "name": "Vite",
      "p1_rank": 146,
-     "p2_rank": 11,
-     "rank_change": 135,
+     "p2_rank": 12,
+     "rank_change": 134,
      "p1_share": 0.46,
-     "p2_share": 16.34
+     "p2_share": 15.63
     },
     {
      "name": "Claude",
@@ -1617,593 +1649,545 @@
      "p2_rank": 13,
      "rank_change": null,
      "p1_share": 0.0,
-     "p2_share": 10.4
+     "p2_share": 11.49
     },
     {
      "name": "ElevenLabs",
      "p1_rank": null,
-     "p2_rank": 14,
+     "p2_rank": 17,
      "rank_change": null,
      "p1_share": 0.0,
-     "p2_share": 9.9
+     "p2_share": 8.97
     },
     {
      "name": "Supabase",
      "p1_rank": 213,
-     "p2_rank": 18,
-     "rank_change": 195,
+     "p2_rank": 21,
+     "rank_change": 192,
      "p1_share": 0.26,
-     "p2_share": 6.93
-    },
-    {
-     "name": "WebSockets",
-     "p1_rank": 155,
-     "p2_rank": 28,
-     "rank_change": 127,
-     "p1_share": 0.42,
-     "p2_share": 4.95
+     "p2_share": 7.13
     },
     {
      "name": "ESP32",
      "p1_rank": 148,
-     "p2_rank": 30,
-     "rank_change": 118,
+     "p2_rank": 33,
+     "rank_change": 115,
      "p1_share": 0.44,
-     "p2_share": 4.46
-    },
-    {
-     "name": "Groq",
-     "p1_rank": null,
-     "p2_rank": 31,
-     "rank_change": null,
-     "p1_share": 0.0,
-     "p2_share": 4.46
-    },
-    {
-     "name": "Uvicorn",
-     "p1_rank": 1502,
-     "p2_rank": 35,
-     "rank_change": 1467,
-     "p1_share": 0.01,
-     "p2_share": 4.46
-    },
-    {
-     "name": "OpenStreetMap",
-     "p1_rank": 224,
-     "p2_rank": 40,
-     "rank_change": 184,
-     "p1_share": 0.25,
-     "p2_share": 3.96
+     "p2_share": 4.14
     },
     {
      "name": "Pydantic",
-     "p1_rank": 1498,
-     "p2_rank": 41,
-     "rank_change": 1457,
+     "p1_rank": 1499,
+     "p2_rank": 38,
+     "rank_change": 1461,
      "p1_share": 0.01,
-     "p2_share": 3.96
+     "p2_share": 3.68
     },
     {
-     "name": "AI agents (tag)",
-     "p1_rank": null,
-     "p2_rank": 49,
-     "rank_change": null,
-     "p1_share": 0.0,
-     "p2_share": 2.97
-    },
-    {
-     "name": "Leaflet",
-     "p1_rank": 186,
-     "p2_rank": 50,
-     "rank_change": 136,
-     "p1_share": 0.32,
-     "p2_share": 2.97
-    },
-    {
-     "name": "Vitest",
-     "p1_rank": 1503,
-     "p2_rank": 52,
-     "rank_change": 1451,
+     "name": "Uvicorn",
+     "p1_rank": 1505,
+     "p2_rank": 39,
+     "rank_change": 1466,
      "p1_share": 0.01,
-     "p2_share": 2.97
+     "p2_share": 3.68
     },
     {
-     "name": "shadcn/ui",
-     "p1_rank": null,
-     "p2_rank": 54,
-     "rank_change": null,
-     "p1_share": 0.0,
-     "p2_share": 2.97
-    },
-    {
-     "name": "Cloudflare",
-     "p1_rank": 147,
-     "p2_rank": 56,
-     "rank_change": 91,
-     "p1_share": 0.44,
-     "p2_share": 2.48
+     "name": "WebSockets",
+     "p1_rank": 155,
+     "p2_rank": 42,
+     "rank_change": 113,
+     "p1_share": 0.42,
+     "p2_share": 3.22
     },
     {
      "name": "Framer Motion",
      "p1_rank": 296,
-     "p2_rank": 57,
-     "rank_change": 239,
+     "p2_rank": 44,
+     "rank_change": 252,
      "p1_share": 0.15,
-     "p2_share": 2.48
+     "p2_share": 2.99
+    },
+    {
+     "name": "OpenStreetMap",
+     "p1_rank": 225,
+     "p2_rank": 45,
+     "rank_change": 180,
+     "p1_share": 0.25,
+     "p2_share": 2.99
+    },
+    {
+     "name": "Groq",
+     "p1_rank": null,
+     "p2_rank": 48,
+     "rank_change": null,
+     "p1_share": 0.0,
+     "p2_share": 2.76
     },
     {
      "name": "Pytest",
-     "p1_rank": 1499,
-     "p2_rank": 58,
-     "rank_change": 1441,
+     "p1_rank": 1500,
+     "p2_rank": 49,
+     "rank_change": 1451,
      "p1_share": 0.01,
-     "p2_share": 2.48
+     "p2_share": 2.76
     },
     {
-     "name": "RAG (tag)",
+     "name": "Vitest",
+     "p1_rank": 1506,
+     "p2_rank": 50,
+     "rank_change": 1456,
+     "p1_share": 0.01,
+     "p2_share": 2.76
+    },
+    {
+     "name": "shadcn/ui",
      "p1_rank": null,
-     "p2_rank": 59,
+     "p2_rank": 52,
      "rank_change": null,
      "p1_share": 0.0,
-     "p2_share": 2.48
+     "p2_share": 2.76
     },
     {
-     "name": "Solana",
-     "p1_rank": 176,
-     "p2_rank": 61,
-     "rank_change": 115,
-     "p1_share": 0.36,
-     "p2_share": 2.48
+     "name": "Cloudflare",
+     "p1_rank": 147,
+     "p2_rank": 53,
+     "rank_change": 94,
+     "p1_share": 0.44,
+     "p2_share": 2.53
     },
     {
-     "name": "Whisper",
-     "p1_rank": 418,
-     "p2_rank": 62,
-     "rank_change": 356,
-     "p1_share": 0.08,
-     "p2_share": 2.48
-    },
-    {
-     "name": "Zod",
-     "p1_rank": null,
-     "p2_rank": 63,
-     "rank_change": null,
-     "p1_share": 0.0,
-     "p2_share": 2.48
-    },
-    {
-     "name": "tiger-data",
-     "p1_rank": null,
-     "p2_rank": 64,
-     "rank_change": null,
-     "p1_share": 0.0,
-     "p2_share": 2.48
-    },
-    {
-     "name": "xAI Grok",
-     "p1_rank": null,
-     "p2_rank": 65,
-     "rank_change": null,
-     "p1_share": 0.0,
-     "p2_share": 2.48
+     "name": "Leaflet",
+     "p1_rank": 186,
+     "p2_rank": 56,
+     "rank_change": 130,
+     "p1_share": 0.32,
+     "p2_share": 2.53
     },
     {
      "name": "Claude Code",
      "p1_rank": null,
-     "p2_rank": 68,
+     "p2_rank": 58,
      "rank_change": null,
      "p1_share": 0.0,
-     "p2_share": 1.98
+     "p2_share": 2.3
     },
     {
-     "name": "Fastify",
-     "p1_rank": 310,
-     "p2_rank": 69,
-     "rank_change": 241,
-     "p1_share": 0.14,
-     "p2_share": 1.98
-    },
-    {
-     "name": "LLM (generic tag)",
-     "p1_rank": null,
-     "p2_rank": 72,
-     "rank_change": null,
-     "p1_share": 0.0,
-     "p2_share": 1.98
-    },
-    {
-     "name": "Lovable",
-     "p1_rank": null,
-     "p2_rank": 73,
-     "rank_change": null,
-     "p1_share": 0.0,
-     "p2_share": 1.98
-    },
-    {
-     "name": "Ollama",
-     "p1_rank": null,
-     "p2_rank": 75,
-     "rank_change": null,
-     "p1_share": 0.0,
-     "p2_share": 1.98
-    },
-    {
-     "name": "Railway",
-     "p1_rank": 415,
-     "p2_rank": 76,
-     "rank_change": 339,
+     "name": "Whisper",
+     "p1_rank": 420,
+     "p2_rank": 61,
+     "rank_change": 359,
      "p1_share": 0.08,
-     "p2_share": 1.98
+     "p2_share": 2.3
+    },
+    {
+     "name": "tigerdata",
+     "p1_rank": null,
+     "p2_rank": 62,
+     "rank_change": null,
+     "p1_share": 0.0,
+     "p2_share": 2.3
+    },
+    {
+     "name": "AI agents (tag)",
+     "p1_rank": null,
+     "p2_rank": 63,
+     "rank_change": null,
+     "p1_share": 0.0,
+     "p2_share": 2.07
+    },
+    {
+     "name": "Prisma",
+     "p1_rank": 132,
+     "p2_rank": 66,
+     "rank_change": 66,
+     "p1_share": 0.51,
+     "p2_share": 2.07
+    },
+    {
+     "name": "Stripe",
+     "p1_rank": 267,
+     "p2_rank": 68,
+     "rank_change": 199,
+     "p1_share": 0.19,
+     "p2_share": 2.07
     },
     {
      "name": "YOLO",
      "p1_rank": 316,
-     "p2_rank": 80,
-     "rank_change": 236,
+     "p2_rank": 69,
+     "rank_change": 247,
      "p1_share": 0.14,
-     "p2_share": 1.98
-    },
-    {
-     "name": "gsap",
-     "p1_rank": 813,
-     "p2_rank": 81,
-     "rank_change": 732,
-     "p1_share": 0.04,
-     "p2_share": 1.98
-    },
-    {
-     "name": "ESLint",
-     "p1_rank": 411,
-     "p2_rank": 83,
-     "rank_change": 328,
-     "p1_share": 0.08,
-     "p2_share": 1.49
-    },
-    {
-     "name": "Google Antigravity",
-     "p1_rank": null,
-     "p2_rank": 85,
-     "rank_change": null,
-     "p1_share": 0.0,
-     "p2_share": 1.49
-    },
-    {
-     "name": "Hugging Face",
-     "p1_rank": 233,
-     "p2_rank": 86,
-     "rank_change": 147,
-     "p1_share": 0.24,
-     "p2_share": 1.49
-    },
-    {
-     "name": "Llama",
-     "p1_rank": null,
-     "p2_rank": 87,
-     "rank_change": null,
-     "p1_share": 0.0,
-     "p2_share": 1.49
-    },
-    {
-     "name": "MapLibre",
-     "p1_rank": null,
-     "p2_rank": 88,
-     "rank_change": null,
-     "p1_share": 0.0,
-     "p2_share": 1.49
-    },
-    {
-     "name": "Pillow",
-     "p1_rank": 188,
-     "p2_rank": 89,
-     "rank_change": 99,
-     "p1_share": 0.31,
-     "p2_share": 1.49
-    },
-    {
-     "name": "Render",
-     "p1_rank": 966,
-     "p2_rank": 90,
-     "rank_change": 876,
-     "p1_share": 0.03,
-     "p2_share": 1.49
-    },
-    {
-     "name": "SQLAlchemy",
-     "p1_rank": 153,
-     "p2_rank": 91,
-     "rank_change": 62,
-     "p1_share": 0.42,
-     "p2_share": 1.49
-    },
-    {
-     "name": "Snowflake",
-     "p1_rank": null,
-     "p2_rank": 92,
-     "rank_change": null,
-     "p1_share": 0.0,
-     "p2_share": 1.49
-    },
-    {
-     "name": "Transformers (HF library)",
-     "p1_rank": 267,
-     "p2_rank": 93,
-     "rank_change": 174,
-     "p1_share": 0.19,
-     "p2_share": 1.49
+     "p2_share": 2.07
     },
     {
      "name": "Zustand",
-     "p1_rank": 573,
-     "p2_rank": 94,
-     "rank_change": 479,
+     "p1_rank": 574,
+     "p2_rank": 70,
+     "rank_change": 504,
      "p1_share": 0.06,
-     "p2_share": 1.49
-    },
-    {
-     "name": "lerobot",
-     "p1_rank": null,
-     "p2_rank": 95,
-     "rank_change": null,
-     "p1_share": 0.0,
-     "p2_share": 1.49
-    },
-    {
-     "name": "livekit",
-     "p1_rank": null,
-     "p2_rank": 96,
-     "rank_change": null,
-     "p1_share": 0.0,
-     "p2_share": 1.49
-    },
-    {
-     "name": "localstorage",
-     "p1_rank": 633,
-     "p2_rank": 97,
-     "rank_change": 536,
-     "p1_share": 0.06,
-     "p2_share": 1.49
-    },
-    {
-     "name": "tailscale",
-     "p1_rank": 4059,
-     "p2_rank": 98,
-     "rank_change": 3961,
-     "p1_share": 0.01,
-     "p2_share": 1.49
+     "p2_share": 2.07
     },
     {
      "name": "vultr",
-     "p1_rank": 4340,
-     "p2_rank": 99,
-     "rank_change": 4241,
+     "p1_rank": 4331,
+     "p2_rank": 71,
+     "rank_change": 4260,
      "p1_share": 0.01,
-     "p2_share": 1.49
-    },
-    {
-     "name": "Amazon Bedrock",
-     "p1_rank": null,
-     "p2_rank": 100,
-     "rank_change": null,
-     "p1_share": 0.0,
-     "p2_share": 0.99
-    },
-    {
-     "name": "Bash",
-     "p1_rank": 139,
-     "p2_rank": 101,
-     "rank_change": 38,
-     "p1_share": 0.47,
-     "p2_share": 0.99
-    },
-    {
-     "name": "Chart.js",
-     "p1_rank": 151,
-     "p2_rank": 102,
-     "rank_change": 49,
-     "p1_share": 0.42,
-     "p2_share": 0.99
-    },
-    {
-     "name": "Chrome",
-     "p1_rank": 140,
-     "p2_rank": 103,
-     "rank_change": 37,
-     "p1_share": 0.47,
-     "p2_share": 0.99
-    },
-    {
-     "name": "Clerk",
-     "p1_rank": null,
-     "p2_rank": 104,
-     "rank_change": null,
-     "p1_share": 0.0,
-     "p2_share": 0.99
-    },
-    {
-     "name": "Cursor",
-     "p1_rank": null,
-     "p2_rank": 105,
-     "rank_change": null,
-     "p1_share": 0.0,
-     "p2_share": 0.99
-    },
-    {
-     "name": "DeepSeek",
-     "p1_rank": null,
-     "p2_rank": 106,
-     "rank_change": null,
-     "p1_share": 0.0,
-     "p2_share": 0.99
-    },
-    {
-     "name": "Deepgram",
-     "p1_rank": 568,
-     "p2_rank": 107,
-     "rank_change": 461,
-     "p1_share": 0.06,
-     "p2_share": 0.99
-    },
-    {
-     "name": "DynamoDB",
-     "p1_rank": 182,
-     "p2_rank": 108,
-     "rank_change": 74,
-     "p1_share": 0.33,
-     "p2_share": 0.99
-    },
-    {
-     "name": "FFmpeg",
-     "p1_rank": 341,
-     "p2_rank": 109,
-     "rank_change": 232,
-     "p1_share": 0.11,
-     "p2_share": 0.99
-    },
-    {
-     "name": "Framer",
-     "p1_rank": 412,
-     "p2_rank": 111,
-     "rank_change": 301,
-     "p1_share": 0.08,
-     "p2_share": 0.99
-    },
-    {
-     "name": "Gemma",
-     "p1_rank": null,
-     "p2_rank": 112,
-     "rank_change": null,
-     "p1_share": 0.0,
-     "p2_share": 0.99
-    },
-    {
-     "name": "GitHub Actions",
-     "p1_rank": 289,
-     "p2_rank": 113,
-     "rank_change": 176,
-     "p1_share": 0.17,
-     "p2_share": 0.99
-    },
-    {
-     "name": "Google Places",
-     "p1_rank": 209,
-     "p2_rank": 114,
-     "rank_change": 95,
-     "p1_share": 0.26,
-     "p2_share": 0.99
-    },
-    {
-     "name": "JSX",
-     "p1_rank": 248,
-     "p2_rank": 115,
-     "rank_change": 133,
-     "p1_share": 0.21,
-     "p2_share": 0.99
-    },
-    {
-     "name": "Kaggle",
-     "p1_rank": 173,
-     "p2_rank": 116,
-     "rank_change": 57,
-     "p1_share": 0.36,
-     "p2_share": 0.99
-    },
-    {
-     "name": "LangGraph",
-     "p1_rank": null,
-     "p2_rank": 117,
-     "rank_change": null,
-     "p1_share": 0.0,
-     "p2_share": 0.99
+     "p2_share": 2.07
     },
     {
      "name": "Lucide",
      "p1_rank": null,
-     "p2_rank": 118,
+     "p2_rank": 73,
      "rank_change": null,
      "p1_share": 0.0,
-     "p2_share": 0.99
+     "p2_share": 1.84
     },
     {
      "name": "MCP",
      "p1_rank": null,
-     "p2_rank": 119,
+     "p2_rank": 74,
      "rank_change": null,
      "p1_share": 0.0,
-     "p2_share": 0.99
+     "p2_share": 1.84
     },
     {
-     "name": "Meta Quest",
-     "p1_rank": 298,
+     "name": "Playwright",
+     "p1_rank": 966,
+     "p2_rank": 75,
+     "rank_change": 891,
+     "p1_share": 0.03,
+     "p2_share": 1.84
+    },
+    {
+     "name": "RAG (tag)",
+     "p1_rank": null,
+     "p2_rank": 76,
+     "rank_change": null,
+     "p1_share": 0.0,
+     "p2_share": 1.84
+    },
+    {
+     "name": "Render",
+     "p1_rank": 967,
+     "p2_rank": 77,
+     "rank_change": 890,
+     "p1_share": 0.03,
+     "p2_share": 1.84
+    },
+    {
+     "name": "Snowflake",
+     "p1_rank": null,
+     "p2_rank": 78,
+     "rank_change": null,
+     "p1_share": 0.0,
+     "p2_share": 1.84
+    },
+    {
+     "name": "Solana",
+     "p1_rank": 176,
+     "p2_rank": 79,
+     "rank_change": 97,
+     "p1_share": 0.36,
+     "p2_share": 1.84
+    },
+    {
+     "name": "Zod",
+     "p1_rank": null,
+     "p2_rank": 81,
+     "rank_change": null,
+     "p1_share": 0.0,
+     "p2_share": 1.84
+    },
+    {
+     "name": "Computer vision (tag)",
+     "p1_rank": 161,
+     "p2_rank": 82,
+     "rank_change": 79,
+     "p1_share": 0.39,
+     "p2_share": 1.61
+    },
+    {
+     "name": "Gemma",
+     "p1_rank": null,
+     "p2_rank": 83,
+     "rank_change": null,
+     "p1_share": 0.0,
+     "p2_share": 1.61
+    },
+    {
+     "name": "Hugging Face",
+     "p1_rank": 221,
+     "p2_rank": 85,
+     "rank_change": 136,
+     "p1_share": 0.25,
+     "p2_share": 1.61
+    },
+    {
+     "name": "LLM (generic tag)",
+     "p1_rank": null,
+     "p2_rank": 86,
+     "rank_change": null,
+     "p1_share": 0.0,
+     "p2_share": 1.61
+    },
+    {
+     "name": "ONNX",
+     "p1_rank": 1497,
+     "p2_rank": 88,
+     "rank_change": 1409,
+     "p1_share": 0.01,
+     "p2_share": 1.61
+    },
+    {
+     "name": "Ollama",
+     "p1_rank": null,
+     "p2_rank": 89,
+     "rank_change": null,
+     "p1_share": 0.0,
+     "p2_share": 1.61
+    },
+    {
+     "name": "OpenRouter",
+     "p1_rank": null,
+     "p2_rank": 90,
+     "rank_change": null,
+     "p1_share": 0.0,
+     "p2_share": 1.61
+    },
+    {
+     "name": "Railway",
+     "p1_rank": 416,
+     "p2_rank": 91,
+     "rank_change": 325,
+     "p1_share": 0.08,
+     "p2_share": 1.61
+    },
+    {
+     "name": "llama.cpp",
+     "p1_rank": null,
+     "p2_rank": 92,
+     "rank_change": null,
+     "p1_share": 0.0,
+     "p2_share": 1.61
+    },
+    {
+     "name": "Amazon Bedrock",
+     "p1_rank": null,
+     "p2_rank": 93,
+     "rank_change": null,
+     "p1_share": 0.0,
+     "p2_share": 1.38
+    },
+    {
+     "name": "Chrome",
+     "p1_rank": 140,
+     "p2_rank": 95,
+     "rank_change": 45,
+     "p1_share": 0.47,
+     "p2_share": 1.38
+    },
+    {
+     "name": "ESLint",
+     "p1_rank": 412,
+     "p2_rank": 96,
+     "rank_change": 316,
+     "p1_share": 0.08,
+     "p2_share": 1.38
+    },
+    {
+     "name": "JWT",
+     "p1_rank": 204,
+     "p2_rank": 98,
+     "rank_change": 106,
+     "p1_share": 0.28,
+     "p2_share": 1.38
+    },
+    {
+     "name": "Kotlin",
+     "p1_rank": 136,
+     "p2_rank": 99,
+     "rank_change": 37,
+     "p1_share": 0.5,
+     "p2_share": 1.38
+    },
+    {
+     "name": "LangGraph",
+     "p1_rank": null,
+     "p2_rank": 100,
+     "rank_change": null,
+     "p1_share": 0.0,
+     "p2_share": 1.38
+    },
+    {
+     "name": "Recharts",
+     "p1_rank": 417,
+     "p2_rank": 101,
+     "rank_change": 316,
+     "p1_share": 0.08,
+     "p2_share": 1.38
+    },
+    {
+     "name": "SQLAlchemy",
+     "p1_rank": 153,
+     "p2_rank": 102,
+     "rank_change": 51,
+     "p1_share": 0.42,
+     "p2_share": 1.38
+    },
+    {
+     "name": "Sensors",
+     "p1_rank": 314,
+     "p2_rank": 103,
+     "rank_change": 211,
+     "p1_share": 0.14,
+     "p2_share": 1.38
+    },
+    {
+     "name": "svg",
+     "p1_rank": 405,
+     "p2_rank": 106,
+     "rank_change": 299,
+     "p1_share": 0.1,
+     "p2_share": 1.38
+    },
+    {
+     "name": "timescaledb",
+     "p1_rank": 1405,
+     "p2_rank": 107,
+     "rank_change": 1298,
+     "p1_share": 0.03,
+     "p2_share": 1.38
+    },
+    {
+     "name": "xAI Grok",
+     "p1_rank": null,
+     "p2_rank": 108,
+     "rank_change": null,
+     "p1_share": 0.0,
+     "p2_share": 1.38
+    },
+    {
+     "name": "Bash",
+     "p1_rank": 139,
+     "p2_rank": 110,
+     "rank_change": 29,
+     "p1_share": 0.47,
+     "p2_share": 1.15
+    },
+    {
+     "name": "FFmpeg",
+     "p1_rank": 341,
+     "p2_rank": 111,
+     "rank_change": 230,
+     "p1_share": 0.11,
+     "p2_share": 1.15
+    },
+    {
+     "name": "Fastify",
+     "p1_rank": 310,
+     "p2_rank": 112,
+     "rank_change": 198,
+     "p1_share": 0.14,
+     "p2_share": 1.15
+    },
+    {
+     "name": "Framer",
+     "p1_rank": 413,
+     "p2_rank": 114,
+     "rank_change": 299,
+     "p1_share": 0.08,
+     "p2_share": 1.15
+    },
+    {
+     "name": "GitHub Actions",
+     "p1_rank": 290,
+     "p2_rank": 115,
+     "rank_change": 175,
+     "p1_share": 0.17,
+     "p2_share": 1.15
+    },
+    {
+     "name": "OpenAI Codex",
+     "p1_rank": 472,
+     "p2_rank": 116,
+     "rank_change": 356,
+     "p1_share": 0.07,
+     "p2_share": 1.15
+    },
+    {
+     "name": "Pillow",
+     "p1_rank": 188,
+     "p2_rank": 117,
+     "rank_change": 71,
+     "p1_share": 0.31,
+     "p2_share": 1.15
+    },
+    {
+     "name": "Plotly",
+     "p1_rank": 183,
+     "p2_rank": 118,
+     "rank_change": 65,
+     "p1_share": 0.33,
+     "p2_share": 1.15
+    },
+    {
+     "name": "WebGL",
+     "p1_rank": 160,
      "p2_rank": 120,
-     "rank_change": 178,
-     "p1_share": 0.15,
-     "p2_share": 0.99
+     "rank_change": 40,
+     "p1_share": 0.4,
+     "p2_share": 1.15
     }
    ],
    "dropped": [
     {
      "name": "Solidity",
      "p1_rank": 8,
-     "p2_rank": null,
-     "rank_change": null,
+     "p2_rank": 173,
+     "rank_change": -165,
      "p1_share": 9.41,
-     "p2_share": 0.0
+     "p2_share": 0.69
     },
     {
      "name": "Twilio",
      "p1_rank": 15,
-     "p2_rank": 235,
-     "rank_change": -220,
+     "p2_rank": 176,
+     "rank_change": -161,
      "p1_share": 5.8,
-     "p2_share": 0.49
-    },
-    {
-     "name": "Google Cloud",
-     "p1_rank": 16,
-     "p2_rank": 200,
-     "rank_change": -184,
-     "p1_share": 5.36,
-     "p2_share": 0.49
+     "p2_share": 0.69
     },
     {
      "name": "Bootstrap",
      "p1_rank": 17,
-     "p2_rank": 184,
-     "rank_change": -167,
+     "p2_rank": 354,
+     "rank_change": -337,
      "p1_share": 4.9,
-     "p2_share": 0.49
+     "p2_share": 0.23
     },
     {
      "name": "IPFS",
      "p1_rank": 20,
-     "p2_rank": null,
-     "rank_change": null,
+     "p2_rank": 378,
+     "rank_change": -358,
      "p1_share": 3.91,
-     "p2_share": 0.0
+     "p2_share": 0.23
     },
     {
      "name": "Java",
      "p1_rank": 21,
-     "p2_rank": 204,
-     "rank_change": -183,
+     "p2_rank": 158,
+     "rank_change": -137,
      "p1_share": 3.9,
-     "p2_share": 0.49
-    },
-    {
-     "name": "TensorFlow",
-     "p1_rank": 22,
-     "p2_rank": 133,
-     "rank_change": -111,
-     "p1_share": 3.66,
-     "p2_share": 0.99
+     "p2_share": 0.69
     },
     {
      "name": "Flutter",
      "p1_rank": 23,
-     "p2_rank": 195,
-     "rank_change": -172,
+     "p2_rank": 153,
+     "rank_change": -130,
      "p1_share": 3.4,
-     "p2_share": 0.49
+     "p2_share": 0.69
     },
     {
      "name": "Django",
@@ -2216,10 +2200,10 @@
     {
      "name": "Hardhat",
      "p1_rank": 33,
-     "p2_rank": null,
-     "rank_change": null,
+     "p2_rank": 377,
+     "rank_change": -344,
      "p1_share": 2.5,
-     "p2_share": 0.0
+     "p2_share": 0.23
     },
     {
      "name": "Heroku",
@@ -2232,10 +2216,10 @@
     {
      "name": "Rust",
      "p1_rank": 38,
-     "p2_rank": 227,
-     "rank_change": -189,
+     "p2_rank": 171,
+     "rank_change": -133,
      "p1_share": 2.32,
-     "p2_share": 0.49
+     "p2_share": 0.69
     },
     {
      "name": "Polygon",
@@ -2256,58 +2240,50 @@
     {
      "name": "Azure",
      "p1_rank": 44,
-     "p2_rank": null,
-     "rank_change": null,
+     "p2_rank": 218,
+     "rank_change": -174,
      "p1_share": 1.83,
-     "p2_share": 0.0
+     "p2_share": 0.46
     },
     {
      "name": "ethers.js",
      "p1_rank": 45,
-     "p2_rank": null,
-     "rank_change": null,
+     "p2_rank": 277,
+     "rank_change": -232,
      "p1_share": 1.83,
-     "p2_share": 0.0
-    },
-    {
-     "name": "Swift",
-     "p1_rank": 46,
-     "p2_rank": 132,
-     "rank_change": -86,
-     "p1_share": 1.8,
-     "p2_share": 0.99
+     "p2_share": 0.46
     },
     {
      "name": "Dart",
      "p1_rank": 47,
-     "p2_rank": null,
-     "rank_change": null,
+     "p2_rank": 363,
+     "rank_change": -316,
      "p1_share": 1.79,
-     "p2_share": 0.0
+     "p2_share": 0.23
     },
     {
      "name": "MySQL",
      "p1_rank": 48,
-     "p2_rank": null,
-     "rank_change": null,
+     "p2_rank": 389,
+     "rank_change": -341,
      "p1_share": 1.79,
-     "p2_share": 0.0
+     "p2_share": 0.23
     },
     {
      "name": "Vue.js",
      "p1_rank": 49,
-     "p2_rank": 134,
-     "rank_change": -85,
+     "p2_rank": 251,
+     "rank_change": -202,
      "p1_share": 1.73,
-     "p2_share": 0.99
+     "p2_share": 0.46
     },
     {
      "name": "Android Studio",
      "p1_rank": 52,
-     "p2_rank": null,
-     "rank_change": null,
+     "p2_rank": 216,
+     "rank_change": -164,
      "p1_share": 1.71,
-     "p2_share": 0.0
+     "p2_share": 0.46
     },
     {
      "name": "jQuery",
@@ -2328,34 +2304,34 @@
     {
      "name": "Web3 (tag)",
      "p1_rank": 58,
-     "p2_rank": null,
-     "rank_change": null,
+     "p2_rank": 252,
+     "rank_change": -194,
      "p1_share": 1.44,
-     "p2_share": 0.0
+     "p2_share": 0.46
     },
     {
      "name": "Blockchain (tag)",
      "p1_rank": 59,
-     "p2_rank": 183,
-     "rank_change": -124,
+     "p2_rank": 220,
+     "rank_change": -161,
      "p1_share": 1.43,
-     "p2_share": 0.49
+     "p2_share": 0.46
     },
     {
      "name": "Go",
      "p1_rank": 61,
-     "p2_rank": 198,
-     "rank_change": -137,
+     "p2_rank": 229,
+     "rank_change": -168,
      "p1_share": 1.39,
-     "p2_share": 0.49
+     "p2_share": 0.46
     },
     {
      "name": "Replit",
      "p1_rank": 62,
-     "p2_rank": 128,
-     "rank_change": -66,
+     "p2_rank": 244,
+     "rank_change": -182,
      "p1_share": 1.39,
-     "p2_share": 0.99
+     "p2_share": 0.46
     },
     {
      "name": "Wix",
@@ -2368,18 +2344,18 @@
     {
      "name": "Material UI",
      "p1_rank": 69,
-     "p2_rank": null,
-     "rank_change": null,
+     "p2_rank": 386,
+     "rank_change": -317,
      "p1_share": 1.3,
-     "p2_share": 0.0
+     "p2_share": 0.23
     },
     {
      "name": "Visual Studio",
      "p1_rank": 70,
-     "p2_rank": 236,
-     "rank_change": -166,
+     "p2_rank": 413,
+     "rank_change": -343,
      "p1_share": 1.23,
-     "p2_share": 0.49
+     "p2_share": 0.23
     },
     {
      "name": "Adobe Photoshop",
@@ -2392,10 +2368,10 @@
     {
      "name": "Angular",
      "p1_rank": 73,
-     "p2_rank": null,
-     "rank_change": null,
+     "p2_rank": 217,
+     "rank_change": -144,
      "p1_share": 1.17,
-     "p2_share": 0.0
+     "p2_share": 0.46
     },
     {
      "name": "DeSo",
@@ -2408,10 +2384,10 @@
     {
      "name": "Pygame",
      "p1_rank": 75,
-     "p2_rank": 225,
-     "rank_change": -150,
+     "p2_rank": 401,
+     "rank_change": -326,
      "p1_share": 1.15,
-     "p2_share": 0.49
+     "p2_share": 0.23
     },
     {
      "name": "Domain.com",
@@ -2432,34 +2408,26 @@
     {
      "name": "Blender",
      "p1_rank": 78,
-     "p2_rank": 182,
-     "rank_change": -104,
+     "p2_rank": 219,
+     "rank_change": -141,
      "p1_share": 1.12,
-     "p2_share": 0.49
+     "p2_share": 0.46
     },
     {
      "name": "PHP",
      "p1_rank": 80,
-     "p2_rank": 222,
-     "rank_change": -142,
+     "p2_rank": 396,
+     "rank_change": -316,
      "p1_share": 1.1,
-     "p2_share": 0.49
-    },
-    {
-     "name": "Android",
-     "p1_rank": 82,
-     "p2_rank": 181,
-     "rank_change": -99,
-     "p1_share": 1.07,
-     "p2_share": 0.49
+     "p2_share": 0.23
     },
     {
      "name": "Keras",
      "p1_rank": 84,
-     "p2_rank": 206,
-     "rank_change": -122,
+     "p2_rank": 234,
+     "rank_change": -150,
      "p1_share": 1.05,
-     "p2_share": 0.49
+     "p2_share": 0.46
     },
     {
      "name": "Sass",
@@ -2479,7 +2447,7 @@
     },
     {
      "name": "Velo by Wix",
-     "p1_rank": 87,
+     "p1_rank": 88,
      "p2_rank": null,
      "rank_change": null,
      "p1_share": 0.99,
@@ -2487,7 +2455,7 @@
     },
     {
      "name": "Filecoin",
-     "p1_rank": 88,
+     "p1_rank": 89,
      "p2_rank": null,
      "rank_change": null,
      "p1_share": 0.97,
@@ -2495,7 +2463,7 @@
     },
     {
      "name": "Chakra UI",
-     "p1_rank": 89,
+     "p1_rank": 90,
      "p2_rank": null,
      "rank_change": null,
      "p1_share": 0.96,
@@ -2504,18 +2472,18 @@
     {
      "name": "Jupyter",
      "p1_rank": 91,
-     "p2_rank": 205,
-     "rank_change": -114,
+     "p2_rank": 233,
+     "rank_change": -142,
      "p1_share": 0.94,
-     "p2_share": 0.49
+     "p2_share": 0.46
     },
     {
      "name": "MetaMask",
      "p1_rank": 92,
-     "p2_rank": null,
-     "rank_change": null,
+     "p2_rank": 387,
+     "rank_change": -295,
      "p1_share": 0.94,
-     "p2_share": 0.0
+     "p2_share": 0.23
     },
     {
      "name": "Cohere",
@@ -2528,34 +2496,42 @@
     {
      "name": "Matplotlib",
      "p1_rank": 94,
-     "p2_rank": 215,
-     "rank_change": -121,
+     "p2_rank": 166,
+     "rank_change": -72,
      "p1_share": 0.92,
-     "p2_share": 0.49
+     "p2_share": 0.69
     },
     {
      "name": "Netlify",
      "p1_rank": 95,
-     "p2_rank": 218,
-     "rank_change": -123,
+     "p2_rank": 392,
+     "rank_change": -297,
      "p1_share": 0.89,
-     "p2_share": 0.49
+     "p2_share": 0.23
     },
     {
      "name": "Discord",
      "p1_rank": 98,
-     "p2_rank": null,
-     "rank_change": null,
+     "p2_rank": 366,
+     "rank_change": -268,
      "p1_share": 0.85,
-     "p2_share": 0.0
+     "p2_share": 0.23
     },
     {
      "name": "C",
      "p1_rank": 99,
-     "p2_rank": 186,
-     "rank_change": -87,
+     "p2_rank": 356,
+     "rank_change": -257,
      "p1_share": 0.83,
-     "p2_share": 0.49
+     "p2_share": 0.23
+    },
+    {
+     "name": "Auth0",
+     "p1_rank": 100,
+     "p2_rank": 123,
+     "rank_change": -23,
+     "p1_share": 0.82,
+     "p2_share": 0.92
     },
     {
      "name": "Adobe Illustrator",
@@ -2576,10 +2552,10 @@
     {
      "name": "GraphQL",
      "p1_rank": 105,
-     "p2_rank": null,
-     "rank_change": null,
+     "p2_rank": 376,
+     "rank_change": -271,
      "p1_share": 0.75,
-     "p2_share": 0.0
+     "p2_share": 0.23
     },
     {
      "name": "Ethereum",
@@ -2600,10 +2576,10 @@
     {
      "name": "Xcode",
      "p1_rank": 108,
-     "p2_rank": null,
-     "rank_change": null,
+     "p2_rank": 179,
+     "rank_change": -71,
      "p1_share": 0.71,
-     "p2_share": 0.0
+     "p2_share": 0.69
     },
     {
      "name": "Hedera",
@@ -2616,26 +2592,26 @@
     {
      "name": "Beautiful Soup",
      "p1_rank": 110,
-     "p2_rank": null,
-     "rank_change": null,
+     "p2_rank": 352,
+     "rank_change": -242,
      "p1_share": 0.68,
-     "p2_share": 0.0
+     "p2_share": 0.23
     },
     {
      "name": "Truffle",
      "p1_rank": 111,
-     "p2_rank": null,
-     "rank_change": null,
+     "p2_rank": 412,
+     "rank_change": -301,
      "p1_share": 0.68,
-     "p2_share": 0.0
+     "p2_share": 0.23
     },
     {
      "name": "Axios",
      "p1_rank": 112,
-     "p2_rank": null,
-     "rank_change": null,
+     "p2_rank": 349,
+     "rank_change": -237,
      "p1_share": 0.67,
-     "p2_share": 0.0
+     "p2_share": 0.23
     },
     {
      "name": "AssemblyAI",
@@ -2648,26 +2624,18 @@
     {
      "name": "Mongoose",
      "p1_rank": 116,
-     "p2_rank": null,
-     "rank_change": null,
+     "p2_rank": 236,
+     "rank_change": -120,
      "p1_share": 0.62,
-     "p2_share": 0.0
+     "p2_share": 0.46
     },
     {
      "name": "Redux",
      "p1_rank": 117,
-     "p2_rank": null,
-     "rank_change": null,
+     "p2_rank": 402,
+     "rank_change": -285,
      "p1_share": 0.62,
-     "p2_share": 0.0
-    },
-    {
-     "name": "iOS",
-     "p1_rank": 118,
-     "p2_rank": null,
-     "rank_change": null,
-     "p1_share": 0.62,
-     "p2_share": 0.0
+     "p2_share": 0.23
     },
     {
      "name": "OpenZeppelin",
@@ -2680,10 +2648,10 @@
     {
      "name": "SwiftUI",
      "p1_rank": 120,
-     "p2_rank": null,
-     "rank_change": null,
+     "p2_rank": 130,
+     "rank_change": -10,
      "p1_share": 0.61,
-     "p2_share": 0.0
+     "p2_share": 0.92
     }
    ],
    "p2_top10": [
@@ -2693,7 +2661,7 @@
      "p2_rank": 1,
      "rank_change": 1,
      "p1_share": 31.71,
-     "p2_share": 42.57
+     "p2_share": 41.38
     },
     {
      "name": "React",
@@ -2701,31 +2669,31 @@
      "p2_rank": 2,
      "rank_change": 3,
      "p1_share": 25.39,
-     "p2_share": 38.61
-    },
-    {
-     "name": "JavaScript",
-     "p1_rank": 1,
-     "p2_rank": 3,
-     "rank_change": -2,
-     "p1_share": 34.91,
-     "p2_share": 36.14
+     "p2_share": 38.16
     },
     {
      "name": "TypeScript",
      "p1_rank": 11,
-     "p2_rank": 4,
-     "rank_change": 7,
+     "p2_rank": 3,
+     "rank_change": 8,
      "p1_share": 7.92,
-     "p2_share": 35.64
+     "p2_share": 36.78
+    },
+    {
+     "name": "JavaScript",
+     "p1_rank": 1,
+     "p2_rank": 4,
+     "rank_change": -3,
+     "p1_share": 34.91,
+     "p2_share": 32.41
     },
     {
      "name": "Gemini",
-     "p1_rank": 1495,
+     "p1_rank": 1494,
      "p2_rank": 5,
-     "rank_change": 1490,
+     "rank_change": 1489,
      "p1_share": 0.01,
-     "p2_share": 30.2
+     "p2_share": 26.67
     },
     {
      "name": "CSS",
@@ -2733,23 +2701,23 @@
      "p2_rank": 6,
      "rank_change": -2,
      "p1_share": 25.84,
-     "p2_share": 25.74
-    },
-    {
-     "name": "HTML",
-     "p1_rank": 3,
-     "p2_rank": 7,
-     "rank_change": -4,
-     "p1_share": 27.72,
-     "p2_share": 22.28
+     "p2_share": 25.29
     },
     {
      "name": "Tailwind CSS",
      "p1_rank": 19,
-     "p2_rank": 8,
-     "rank_change": 11,
+     "p2_rank": 7,
+     "rank_change": 12,
      "p1_share": 4.05,
-     "p2_share": 21.29
+     "p2_share": 22.07
+    },
+    {
+     "name": "HTML",
+     "p1_rank": 3,
+     "p2_rank": 8,
+     "rank_change": -5,
+     "p1_share": 27.72,
+     "p2_share": 20.0
     },
     {
      "name": "Next.js",
@@ -2757,7 +2725,7 @@
      "p2_rank": 9,
      "rank_change": 5,
      "p1_share": 5.8,
-     "p2_share": 20.79
+     "p2_share": 19.77
     },
     {
      "name": "Node.js",
@@ -2765,25 +2733,25 @@
      "p2_rank": 10,
      "rank_change": -4,
      "p1_share": 14.11,
-     "p2_share": 19.8
+     "p2_share": 18.39
     }
    ],
-   "universe": 188,
-   "n_new": 68,
-   "n_dropped": 68
+   "universe": 184,
+   "n_new": 64,
+   "n_dropped": 64
   },
   "no_ai_sponsor": {
    "P1": {
-    "projects": 27523,
-    "hackathons": 756,
+    "projects": 27526,
+    "hackathons": 759,
     "median_tags_raw": 4.0,
     "median_tags_canonical": 4.0,
-    "tagged_projects": 27521,
-    "llm_api_projects": 683,
-    "llm_api_pct": 2.48,
+    "tagged_projects": 27524,
+    "llm_api_projects": 686,
+    "llm_api_pct": 2.49,
     "llm_api_ci95": [
-     2.3,
-     2.67
+     2.31,
+     2.68
     ],
     "agent_framework_projects": 1,
     "agent_framework_pct": 0.0,
@@ -2803,78 +2771,78 @@
      0.01,
      0.04
     ],
-    "generic_ai_tag_projects": 811,
-    "generic_ai_tag_pct": 2.95,
+    "generic_ai_tag_projects": 814,
+    "generic_ai_tag_pct": 2.96,
     "generic_ai_tag_ci95": [
-     2.75,
-     3.15
+     2.76,
+     3.16
     ],
-    "any_ai_projects": 1413,
-    "any_ai_pct": 5.13,
+    "any_ai_projects": 1419,
+    "any_ai_pct": 5.16,
     "any_ai_ci95": [
-     4.88,
-     5.4
+     4.9,
+     5.42
     ]
    },
    "P2": {
-    "projects": 523,
-    "hackathons": 276,
+    "projects": 1083,
+    "hackathons": 410,
     "median_tags_raw": 7.0,
-    "median_tags_canonical": 6.0,
-    "tagged_projects": 523,
-    "llm_api_projects": 187,
-    "llm_api_pct": 35.76,
+    "median_tags_canonical": 7.0,
+    "tagged_projects": 1079,
+    "llm_api_projects": 391,
+    "llm_api_pct": 36.24,
     "llm_api_ci95": [
-     31.77,
-     39.95
+     33.42,
+     39.15
     ],
-    "agent_framework_projects": 14,
-    "agent_framework_pct": 2.68,
+    "agent_framework_projects": 29,
+    "agent_framework_pct": 2.69,
     "agent_framework_ci95": [
-     1.6,
-     4.44
+     1.88,
+     3.83
     ],
-    "vector_db_projects": 6,
-    "vector_db_pct": 1.15,
+    "vector_db_projects": 9,
+    "vector_db_pct": 0.83,
     "vector_db_ci95": [
-     0.53,
-     2.48
+     0.44,
+     1.58
     ],
-    "ai_coding_tool_projects": 40,
-    "ai_coding_tool_pct": 7.65,
+    "ai_coding_tool_projects": 84,
+    "ai_coding_tool_pct": 7.78,
     "ai_coding_tool_ci95": [
-     5.67,
-     10.25
+     6.33,
+     9.54
     ],
-    "generic_ai_tag_projects": 48,
-    "generic_ai_tag_pct": 9.18,
+    "generic_ai_tag_projects": 102,
+    "generic_ai_tag_pct": 9.45,
     "generic_ai_tag_ci95": [
-     6.99,
-     11.96
+     7.85,
+     11.35
     ],
-    "any_ai_projects": 239,
-    "any_ai_pct": 45.7,
+    "any_ai_projects": 490,
+    "any_ai_pct": 45.41,
     "any_ai_ci95": [
-     41.48,
-     49.98
+     42.46,
+     48.39
     ]
    },
    "risers": [
     {
-     "name": "AI (generic tag)",
-     "p1_rank": 103,
-     "p2_rank": 20,
-     "rank_change": 83,
-     "p1_share": 0.58,
-     "p2_share": 6.69
-    },
-    {
      "name": "Three.js",
      "p1_rank": 112,
-     "p2_rank": 34,
-     "rank_change": 78,
+     "p2_rank": 29,
+     "rank_change": 83,
      "p1_share": 0.52,
-     "p2_share": 3.44
+     "p2_share": 3.89
+    },
+    {
+     "name": "AI (generic tag)",
+     "p1_rank": 100,
+     "p2_rank": 18,
+     "rank_change": 82,
+     "p1_share": 0.6,
+     "p2_share": 6.77
     },
     {
      "name": "FastAPI",
@@ -2882,23 +2850,23 @@
      "p2_rank": 13,
      "rank_change": 77,
      "p1_share": 0.67,
-     "p2_share": 10.71
+     "p2_share": 9.73
     },
     {
      "name": "OpenAI",
      "p1_rank": 94,
-     "p2_rank": 18,
-     "rank_change": 76,
+     "p2_rank": 19,
+     "rank_change": 75,
      "p1_share": 0.62,
-     "p2_share": 7.46
+     "p2_share": 6.77
     },
     {
      "name": "Expo",
      "p1_rank": 104,
-     "p2_rank": 36,
-     "rank_change": 68,
+     "p2_rank": 39,
+     "rank_change": 65,
      "p1_share": 0.57,
-     "p2_share": 3.06
+     "p2_share": 2.87
     },
     {
      "name": "REST API",
@@ -2906,49 +2874,49 @@
      "p2_rank": 22,
      "rank_change": 64,
      "p1_share": 0.7,
-     "p2_share": 5.74
+     "p2_share": 5.19
     },
     {
      "name": "Vercel",
      "p1_rank": 66,
-     "p2_rank": 16,
-     "rank_change": 50,
+     "p2_rank": 15,
+     "rank_change": 51,
      "p1_share": 1.07,
-     "p2_share": 9.18
+     "p2_share": 8.99
     },
     {
      "name": "Streamlit",
      "p1_rank": 95,
-     "p2_rank": 52,
-     "rank_change": 43,
+     "p2_rank": 51,
+     "rank_change": 44,
      "p1_share": 0.62,
-     "p2_share": 2.49
+     "p2_share": 2.22
     },
     {
-     "name": "Docker",
-     "p1_rank": 58,
-     "p2_rank": 23,
-     "rank_change": 35,
-     "p1_share": 1.25,
-     "p2_share": 5.16
+     "name": "Google APIs (other)",
+     "p1_rank": 78,
+     "p2_rank": 41,
+     "rank_change": 37,
+     "p1_share": 0.83,
+     "p2_share": 2.6
     },
     {
      "name": "SQLite",
      "p1_rank": 63,
-     "p2_rank": 29,
-     "rank_change": 34,
+     "p2_rank": 28,
+     "rank_change": 35,
      "p1_share": 1.09,
-     "p2_share": 3.82
+     "p2_share": 3.99
     }
    ],
    "fallers": [
     {
      "name": "Rust",
      "p1_rank": 31,
-     "p2_rank": 114,
-     "rank_change": -83,
+     "p2_rank": 115,
+     "rank_change": -84,
      "p1_share": 2.03,
-     "p2_share": 0.96
+     "p2_share": 0.93
     },
     {
      "name": "TensorFlow",
@@ -2956,81 +2924,81 @@
      "p2_rank": 116,
      "rank_change": -83,
      "p1_share": 2.01,
-     "p2_share": 0.96
+     "p2_share": 0.93
     },
     {
-     "name": "Java",
-     "p1_rank": 13,
-     "p2_rank": 71,
-     "rank_change": -58,
-     "p1_share": 4.88,
-     "p2_share": 1.72
+     "name": "Google Cloud",
+     "p1_rank": 19,
+     "p2_rank": 83,
+     "rank_change": -64,
+     "p1_share": 2.94,
+     "p2_share": 1.3
     },
     {
      "name": "Dart",
      "p1_rank": 32,
-     "p2_rank": 79,
-     "rank_change": -47,
+     "p2_rank": 94,
+     "rank_change": -62,
      "p1_share": 2.01,
-     "p2_share": 1.53
-    },
-    {
-     "name": "Machine learning (tag)",
-     "p1_rank": 37,
-     "p2_rank": 80,
-     "rank_change": -43,
-     "p1_share": 1.82,
-     "p2_share": 1.53
-    },
-    {
-     "name": "Firebase",
-     "p1_rank": 10,
-     "p2_rank": 49,
-     "rank_change": -39,
-     "p1_share": 6.22,
-     "p2_share": 2.49
-    },
-    {
-     "name": "Unity",
-     "p1_rank": 24,
-     "p2_rank": 59,
-     "rank_change": -35,
-     "p1_share": 2.79,
-     "p2_share": 2.1
+     "p2_share": 1.11
     },
     {
      "name": "Canva",
      "p1_rank": 53,
-     "p2_rank": 86,
-     "rank_change": -33,
+     "p2_rank": 109,
+     "rank_change": -56,
      "p1_share": 1.28,
-     "p2_share": 1.34
+     "p2_share": 0.93
+    },
+    {
+     "name": "Android",
+     "p1_rank": 61,
+     "p2_rank": 117,
+     "rank_change": -56,
+     "p1_share": 1.11,
+     "p2_share": 0.83
+    },
+    {
+     "name": "Java",
+     "p1_rank": 13,
+     "p2_rank": 61,
+     "rank_change": -48,
+     "p1_share": 4.88,
+     "p2_share": 1.76
     },
     {
      "name": "Flutter",
      "p1_rank": 18,
-     "p2_rank": 50,
-     "rank_change": -32,
+     "p2_rank": 64,
+     "rank_change": -46,
      "p1_share": 3.68,
-     "p2_share": 2.49
+     "p2_share": 1.67
     },
     {
-     "name": "Flask",
-     "p1_rank": 9,
-     "p2_rank": 37,
-     "rank_change": -28,
-     "p1_share": 6.39,
-     "p2_share": 3.06
+     "name": "C",
+     "p1_rank": 82,
+     "p2_rank": 118,
+     "rank_change": -36,
+     "p1_share": 0.78,
+     "p2_share": 0.83
+    },
+    {
+     "name": "Machine learning (tag)",
+     "p1_rank": 37,
+     "p2_rank": 72,
+     "rank_change": -35,
+     "p1_share": 1.82,
+     "p2_share": 1.58
     }
    ],
    "new": [
     {
      "name": "Gemini",
-     "p1_rank": 3090,
-     "p2_rank": 7,
-     "rank_change": 3083,
-     "p1_share": 0.0,
-     "p2_share": 18.74
+     "p1_rank": 2023,
+     "p2_rank": 8,
+     "rank_change": 2015,
+     "p1_share": 0.01,
+     "p2_share": 17.79
     },
     {
      "name": "Vite",
@@ -3038,15 +3006,15 @@
      "p2_rank": 11,
      "rank_change": 140,
      "p1_share": 0.34,
-     "p2_share": 15.68
+     "p2_share": 14.46
     },
     {
      "name": "Claude",
      "p1_rank": null,
-     "p2_rank": 15,
+     "p2_rank": 16,
      "rank_change": null,
      "p1_share": 0.0,
-     "p2_share": 9.37
+     "p2_share": 8.9
     },
     {
      "name": "Supabase",
@@ -3054,95 +3022,87 @@
      "p2_rank": 17,
      "rank_change": 191,
      "p1_share": 0.2,
-     "p2_share": 8.6
+     "p2_share": 8.06
     },
     {
      "name": "ElevenLabs",
      "p1_rank": null,
-     "p2_rank": 24,
+     "p2_rank": 21,
      "rank_change": null,
      "p1_share": 0.0,
-     "p2_share": 5.16
+     "p2_share": 5.28
     },
     {
      "name": "Devvit (Reddit)",
      "p1_rank": null,
-     "p2_rank": 30,
+     "p2_rank": 32,
      "rank_change": null,
      "p1_share": 0.0,
-     "p2_share": 3.63
+     "p2_share": 3.43
     },
     {
      "name": "Redis",
      "p1_rank": 135,
-     "p2_rank": 33,
-     "rank_change": 102,
+     "p2_rank": 35,
+     "rank_change": 100,
      "p1_share": 0.38,
-     "p2_share": 3.44
-    },
-    {
-     "name": "OpenStreetMap",
-     "p1_rank": 257,
-     "p2_rank": 38,
-     "rank_change": 219,
-     "p1_share": 0.14,
-     "p2_share": 3.06
-    },
-    {
-     "name": "Vitest",
-     "p1_rank": 3098,
-     "p2_rank": 40,
-     "rank_change": 3058,
-     "p1_share": 0.0,
-     "p2_share": 3.06
+     "p2_share": 3.15
     },
     {
      "name": "WebSockets",
      "p1_rank": 175,
-     "p2_rank": 41,
-     "rank_change": 134,
-     "p1_share": 0.26,
-     "p2_share": 3.06
-    },
-    {
-     "name": "Zod",
-     "p1_rank": 3099,
      "p2_rank": 42,
-     "rank_change": 3057,
-     "p1_share": 0.0,
-     "p2_share": 3.06
+     "rank_change": 133,
+     "p1_share": 0.26,
+     "p2_share": 2.6
     },
     {
      "name": "Framer Motion",
-     "p1_rank": 322,
-     "p2_rank": 46,
-     "rank_change": 276,
+     "p1_rank": 324,
+     "p2_rank": 44,
+     "rank_change": 280,
      "p1_share": 0.11,
-     "p2_share": 2.68
-    },
-    {
-     "name": "Lucide",
-     "p1_rank": null,
-     "p2_rank": 47,
-     "rank_change": null,
-     "p1_share": 0.0,
-     "p2_share": 2.68
+     "p2_share": 2.41
     },
     {
      "name": "Hono",
      "p1_rank": null,
-     "p2_rank": 51,
+     "p2_rank": 46,
      "rank_change": null,
      "p1_share": 0.0,
-     "p2_share": 2.49
+     "p2_share": 2.32
     },
     {
-     "name": "OpenAI Codex",
-     "p1_rank": 1548,
+     "name": "Lucide",
+     "p1_rank": null,
+     "p2_rank": 49,
+     "rank_change": null,
+     "p1_share": 0.0,
+     "p2_share": 2.22
+    },
+    {
+     "name": "OpenStreetMap",
+     "p1_rank": 258,
+     "p2_rank": 50,
+     "rank_change": 208,
+     "p1_share": 0.14,
+     "p2_share": 2.22
+    },
+    {
+     "name": "Vitest",
+     "p1_rank": 3091,
+     "p2_rank": 53,
+     "rank_change": 3038,
+     "p1_share": 0.0,
+     "p2_share": 2.13
+    },
+    {
+     "name": "Leaflet",
+     "p1_rank": 194,
      "p2_rank": 54,
-     "rank_change": 1494,
-     "p1_share": 0.01,
-     "p2_share": 2.29
+     "rank_change": 140,
+     "p1_share": 0.22,
+     "p2_share": 2.04
     },
     {
      "name": "Groq",
@@ -3150,127 +3110,127 @@
      "p2_rank": 55,
      "rank_change": null,
      "p1_share": 0.0,
-     "p2_share": 2.1
+     "p2_share": 1.95
     },
     {
-     "name": "JWT",
-     "p1_rank": 229,
+     "name": "WebGL",
+     "p1_rank": 218,
      "p2_rank": 56,
-     "rank_change": 173,
-     "p1_share": 0.17,
-     "p2_share": 2.1
+     "rank_change": 162,
+     "p1_share": 0.19,
+     "p2_share": 1.95
     },
     {
-     "name": "Pydantic",
-     "p1_rank": null,
+     "name": "Zod",
+     "p1_rank": 3092,
      "p2_rank": 57,
-     "rank_change": null,
+     "rank_change": 3035,
      "p1_share": 0.0,
-     "p2_share": 2.1
+     "p2_share": 1.95
     },
     {
-     "name": "Recharts",
+     "name": "Render",
      "p1_rank": 643,
      "p2_rank": 58,
      "rank_change": 585,
      "p1_share": 0.04,
-     "p2_share": 2.1
-    },
-    {
-     "name": "Zustand",
-     "p1_rank": 1077,
-     "p2_rank": 60,
-     "rank_change": 1017,
-     "p1_share": 0.02,
-     "p2_share": 2.1
-    },
-    {
-     "name": "Leaflet",
-     "p1_rank": 194,
-     "p2_rank": 61,
-     "rank_change": 133,
-     "p1_share": 0.22,
-     "p2_share": 1.91
-    },
-    {
-     "name": "Phaser",
-     "p1_rank": 234,
-     "p2_rank": 63,
-     "rank_change": 171,
-     "p1_share": 0.17,
-     "p2_share": 1.91
-    },
-    {
-     "name": "SQLAlchemy",
-     "p1_rank": 167,
-     "p2_rank": 66,
-     "rank_change": 101,
-     "p1_share": 0.29,
-     "p2_share": 1.91
-    },
-    {
-     "name": "Uvicorn",
-     "p1_rank": 940,
-     "p2_rank": 67,
-     "rank_change": 873,
-     "p1_share": 0.02,
-     "p2_share": 1.91
-    },
-    {
-     "name": "Web (tag)",
-     "p1_rank": 164,
-     "p2_rank": 68,
-     "rank_change": 96,
-     "p1_share": 0.29,
-     "p2_share": 1.91
+     "p2_share": 1.85
     },
     {
      "name": "reddit",
      "p1_rank": 902,
-     "p2_rank": 69,
-     "rank_change": 833,
+     "p2_rank": 60,
+     "rank_change": 842,
      "p1_share": 0.03,
-     "p2_share": 1.91
+     "p2_share": 1.85
+    },
+    {
+     "name": "Phaser",
+     "p1_rank": 234,
+     "p2_rank": 62,
+     "rank_change": 172,
+     "p1_share": 0.17,
+     "p2_share": 1.76
+    },
+    {
+     "name": "Web (tag)",
+     "p1_rank": 164,
+     "p2_rank": 63,
+     "rank_change": 101,
+     "p1_share": 0.29,
+     "p2_share": 1.76
+    },
+    {
+     "name": "MediaPipe",
+     "p1_rank": 132,
+     "p2_rank": 65,
+     "rank_change": 67,
+     "p1_share": 0.39,
+     "p2_share": 1.67
+    },
+    {
+     "name": "Pydantic",
+     "p1_rank": null,
+     "p2_rank": 67,
+     "rank_change": null,
+     "p1_share": 0.0,
+     "p2_share": 1.67
+    },
+    {
+     "name": "Recharts",
+     "p1_rank": 642,
+     "p2_rank": 68,
+     "rank_change": 574,
+     "p1_share": 0.04,
+     "p2_share": 1.67
+    },
+    {
+     "name": "Uvicorn",
+     "p1_rank": 940,
+     "p2_rank": 69,
+     "rank_change": 871,
+     "p1_share": 0.02,
+     "p2_share": 1.67
+    },
+    {
+     "name": "Cloudflare",
+     "p1_rank": 178,
+     "p2_rank": 70,
+     "rank_change": 108,
+     "p1_share": 0.25,
+     "p2_share": 1.58
+    },
+    {
+     "name": "ESP32",
+     "p1_rank": 165,
+     "p2_rank": 71,
+     "rank_change": 94,
+     "p1_share": 0.29,
+     "p2_share": 1.58
+    },
+    {
+     "name": "OpenAI Codex",
+     "p1_rank": 1547,
+     "p2_rank": 73,
+     "rank_change": 1474,
+     "p1_share": 0.01,
+     "p2_share": 1.58
+    },
+    {
+     "name": "Zustand",
+     "p1_rank": 1076,
+     "p2_rank": 75,
+     "rank_change": 1001,
+     "p1_share": 0.02,
+     "p2_share": 1.58
     },
     {
      "name": "shadcn/ui",
      "p1_rank": null,
-     "p2_rank": 70,
+     "p2_rank": 76,
      "rank_change": null,
      "p1_share": 0.0,
-     "p2_share": 1.91
-    },
-    {
-     "name": "LLM (generic tag)",
-     "p1_rank": 3092,
-     "p2_rank": 72,
-     "rank_change": 3020,
-     "p1_share": 0.0,
-     "p2_share": 1.72
-    },
-    {
-     "name": "Railway",
-     "p1_rank": 571,
-     "p2_rank": 73,
-     "rank_change": 498,
-     "p1_share": 0.04,
-     "p2_share": 1.72
-    },
-    {
-     "name": "gsap",
-     "p1_rank": 718,
-     "p2_rank": 75,
-     "rank_change": 643,
-     "p1_share": 0.03,
-     "p2_share": 1.72
-    },
-    {
-     "name": "npm",
-     "p1_rank": 139,
-     "p2_rank": 76,
-     "rank_change": 63,
-     "p1_share": 0.36,
-     "p2_share": 1.72
+     "p2_share": 1.58
     },
     {
      "name": "Cursor",
@@ -3278,71 +3238,79 @@
      "p2_rank": 78,
      "rank_change": null,
      "p1_share": 0.0,
-     "p2_share": 1.53
+     "p2_share": 1.48
     },
     {
-     "name": "MapLibre",
-     "p1_rank": 3093,
-     "p2_rank": 81,
-     "rank_change": 3012,
-     "p1_share": 0.0,
-     "p2_share": 1.53
+     "name": "JWT",
+     "p1_rank": 229,
+     "p2_rank": 79,
+     "rank_change": 150,
+     "p1_share": 0.17,
+     "p2_share": 1.48
     },
     {
-     "name": "MediaPipe",
-     "p1_rank": 132,
-     "p2_rank": 82,
-     "rank_change": 50,
-     "p1_share": 0.39,
-     "p2_share": 1.53
-    },
-    {
-     "name": "react-router",
-     "p1_rank": 355,
-     "p2_rank": 83,
-     "rank_change": 272,
-     "p1_share": 0.09,
-     "p2_share": 1.53
-    },
-    {
-     "name": "xAI Grok",
-     "p1_rank": null,
-     "p2_rank": 85,
-     "rank_change": null,
-     "p1_share": 0.0,
-     "p2_share": 1.53
-    },
-    {
-     "name": "Cloudflare",
-     "p1_rank": 178,
-     "p2_rank": 87,
-     "rank_change": 91,
-     "p1_share": 0.25,
-     "p2_share": 1.34
-    },
-    {
-     "name": "ESP32",
-     "p1_rank": 165,
-     "p2_rank": 88,
-     "rank_change": 77,
-     "p1_share": 0.29,
-     "p2_share": 1.34
-    },
-    {
-     "name": "Render",
-     "p1_rank": 644,
-     "p2_rank": 89,
-     "rank_change": 555,
-     "p1_share": 0.04,
-     "p2_share": 1.34
+     "name": "Playwright",
+     "p1_rank": 2027,
+     "p2_rank": 80,
+     "rank_change": 1947,
+     "p1_share": 0.01,
+     "p2_share": 1.48
     },
     {
      "name": "RevenueCat",
      "p1_rank": null,
+     "p2_rank": 81,
+     "rank_change": null,
+     "p1_share": 0.0,
+     "p2_share": 1.48
+    },
+    {
+     "name": "Godot",
+     "p1_rank": 198,
+     "p2_rank": 82,
+     "rank_change": 116,
+     "p1_share": 0.21,
+     "p2_share": 1.39
+    },
+    {
+     "name": "LLM (generic tag)",
+     "p1_rank": 3085,
+     "p2_rank": 84,
+     "rank_change": 3001,
+     "p1_share": 0.0,
+     "p2_share": 1.3
+    },
+    {
+     "name": "Prisma",
+     "p1_rank": 155,
+     "p2_rank": 85,
+     "rank_change": 70,
+     "p1_share": 0.33,
+     "p2_share": 1.3
+    },
+    {
+     "name": "SQLAlchemy",
+     "p1_rank": 167,
+     "p2_rank": 87,
+     "rank_change": 80,
+     "p1_share": 0.29,
+     "p2_share": 1.3
+    },
+    {
+     "name": "Whisper",
+     "p1_rank": 754,
+     "p2_rank": 88,
+     "rank_change": 666,
+     "p1_share": 0.03,
+     "p2_share": 1.3
+    },
+    {
+     "name": "Ollama",
+     "p1_rank": null,
      "p2_rank": 90,
      "rank_change": null,
      "p1_share": 0.0,
-     "p2_share": 1.34
+     "p2_share": 1.2
     },
     {
      "name": "Solana",
@@ -3350,289 +3318,257 @@
      "p2_rank": 91,
      "rank_change": 55,
      "p1_share": 0.35,
-     "p2_share": 1.34
+     "p2_share": 1.2
     },
     {
-     "name": "Whisper",
-     "p1_rank": 755,
+     "name": "npm",
+     "p1_rank": 139,
      "p2_rank": 92,
-     "rank_change": 663,
-     "p1_share": 0.03,
-     "p2_share": 1.34
+     "rank_change": 47,
+     "p1_share": 0.36,
+     "p2_share": 1.2
     },
     {
-     "name": "figmamake",
+     "name": "xAI Grok",
      "p1_rank": null,
      "p2_rank": 93,
      "rank_change": null,
      "p1_share": 0.0,
-     "p2_share": 1.34
+     "p2_share": 1.2
     },
     {
-     "name": "pnpm",
-     "p1_rank": 1879,
-     "p2_rank": 94,
-     "rank_change": 1785,
-     "p1_share": 0.01,
-     "p2_share": 1.34
-    },
-    {
-     "name": "tiger-data",
-     "p1_rank": null,
+     "name": "Railway",
+     "p1_rank": 570,
      "p2_rank": 95,
-     "rank_change": null,
-     "p1_share": 0.0,
-     "p2_share": 1.34
-    },
-    {
-     "name": "Auth0",
-     "p1_rank": 142,
-     "p2_rank": 96,
-     "rank_change": 46,
-     "p1_share": 0.36,
-     "p2_share": 1.15
-    },
-    {
-     "name": "Claude Code",
-     "p1_rank": null,
-     "p2_rank": 97,
-     "rank_change": null,
-     "p1_share": 0.0,
-     "p2_share": 1.15
-    },
-    {
-     "name": "Electron",
-     "p1_rank": 291,
-     "p2_rank": 98,
-     "rank_change": 193,
-     "p1_share": 0.12,
-     "p2_share": 1.15
-    },
-    {
-     "name": "Lovable",
-     "p1_rank": null,
-     "p2_rank": 99,
-     "rank_change": null,
-     "p1_share": 0.0,
-     "p2_share": 1.15
-    },
-    {
-     "name": "Playwright",
-     "p1_rank": 2025,
-     "p2_rank": 100,
-     "rank_change": 1925,
-     "p1_share": 0.01,
-     "p2_share": 1.15
-    },
-    {
-     "name": "Plotly",
-     "p1_rank": 188,
-     "p2_rank": 101,
-     "rank_change": 87,
-     "p1_share": 0.23,
-     "p2_share": 1.15
-    },
-    {
-     "name": "Prisma",
-     "p1_rank": 155,
-     "p2_rank": 102,
-     "rank_change": 53,
-     "p1_share": 0.33,
-     "p2_share": 1.15
-    },
-    {
-     "name": "Spring Boot",
-     "p1_rank": 130,
-     "p2_rank": 104,
-     "rank_change": 26,
-     "p1_share": 0.4,
-     "p2_share": 1.15
-    },
-    {
-     "name": "WebGL",
-     "p1_rank": 218,
-     "p2_rank": 105,
-     "rank_change": 113,
-     "p1_share": 0.19,
-     "p2_share": 1.15
-    },
-    {
-     "name": "compact",
-     "p1_rank": null,
-     "p2_rank": 106,
-     "rank_change": null,
-     "p1_share": 0.0,
-     "p2_share": 1.15
-    },
-    {
-     "name": "midnight",
-     "p1_rank": null,
-     "p2_rank": 107,
-     "rank_change": null,
-     "p1_share": 0.0,
-     "p2_share": 1.15
-    },
-    {
-     "name": "Drizzle ORM",
-     "p1_rank": 3088,
-     "p2_rank": 109,
-     "rank_change": 2979,
-     "p1_share": 0.0,
-     "p2_share": 0.96
-    },
-    {
-     "name": "Godot",
-     "p1_rank": 198,
-     "p2_rank": 110,
-     "rank_change": 88,
-     "p1_share": 0.21,
-     "p2_share": 0.96
-    },
-    {
-     "name": "Ollama",
-     "p1_rank": null,
-     "p2_rank": 112,
-     "rank_change": null,
-     "p1_share": 0.0,
-     "p2_share": 0.96
-    },
-    {
-     "name": "PostCSS",
-     "p1_rank": 823,
-     "p2_rank": 113,
-     "rank_change": 710,
-     "p1_share": 0.03,
-     "p2_share": 0.96
+     "rank_change": 475,
+     "p1_share": 0.04,
+     "p2_share": 1.11
     },
     {
      "name": "SwiftUI",
      "p1_rank": 141,
-     "p2_rank": 115,
-     "rank_change": 26,
+     "p2_rank": 96,
+     "rank_change": 45,
      "p1_share": 0.36,
-     "p2_share": 0.96
+     "p2_share": 1.11
     },
     {
-     "name": "authentication",
-     "p1_rank": 1286,
-     "p2_rank": 117,
-     "rank_change": 1169,
-     "p1_share": 0.01,
-     "p2_share": 0.96
+     "name": "YOLO",
+     "p1_rank": 338,
+     "p2_rank": 97,
+     "rank_change": 241,
+     "p1_share": 0.1,
+     "p2_share": 1.11
+    },
+    {
+     "name": "tigerdata",
+     "p1_rank": null,
+     "p2_rank": 99,
+     "rank_change": null,
+     "p1_share": 0.0,
+     "p2_share": 1.11
+    },
+    {
+     "name": "AI agents (tag)",
+     "p1_rank": null,
+     "p2_rank": 100,
+     "rank_change": null,
+     "p1_share": 0.0,
+     "p2_share": 1.02
+    },
+    {
+     "name": "Amazon Bedrock",
+     "p1_rank": null,
+     "p2_rank": 101,
+     "rank_change": null,
+     "p1_share": 0.0,
+     "p2_share": 1.02
+    },
+    {
+     "name": "Drizzle ORM",
+     "p1_rank": 3082,
+     "p2_rank": 102,
+     "rank_change": 2980,
+     "p1_share": 0.0,
+     "p2_share": 1.02
+    },
+    {
+     "name": "Figma Make",
+     "p1_rank": null,
+     "p2_rank": 103,
+     "rank_change": null,
+     "p1_share": 0.0,
+     "p2_share": 1.02
+    },
+    {
+     "name": "GSAP",
+     "p1_rank": 641,
+     "p2_rank": 104,
+     "rank_change": 537,
+     "p1_share": 0.04,
+     "p2_share": 1.02
+    },
+    {
+     "name": "MapLibre",
+     "p1_rank": 3086,
+     "p2_rank": 105,
+     "rank_change": 2981,
+     "p1_share": 0.0,
+     "p2_share": 1.02
+    },
+    {
+     "name": "Plotly",
+     "p1_rank": 188,
+     "p2_rank": 106,
+     "rank_change": 82,
+     "p1_share": 0.23,
+     "p2_share": 1.02
     },
     {
      "name": "localstorage",
-     "p1_rank": 785,
-     "p2_rank": 119,
-     "rank_change": 666,
+     "p1_rank": 783,
+     "p2_rank": 107,
+     "rank_change": 676,
      "p1_share": 0.03,
-     "p2_share": 0.96
+     "p2_share": 1.02
     },
     {
-     "name": "sdk",
-     "p1_rank": 415,
+     "name": "Auth0",
+     "p1_rank": 142,
+     "p2_rank": 108,
+     "rank_change": 34,
+     "p1_share": 0.36,
+     "p2_share": 0.93
+    },
+    {
+     "name": "Cloud (tag)",
+     "p1_rank": 134,
+     "p2_rank": 110,
+     "rank_change": 24,
+     "p1_share": 0.38,
+     "p2_share": 0.93
+    },
+    {
+     "name": "Lovable",
+     "p1_rank": null,
+     "p2_rank": 112,
+     "rank_change": null,
+     "p1_share": 0.0,
+     "p2_share": 0.93
+    },
+    {
+     "name": "React Router",
+     "p1_rank": 243,
+     "p2_rank": 114,
+     "rank_change": 129,
+     "p1_share": 0.16,
+     "p2_share": 0.93
+    },
+    {
+     "name": "ESLint",
+     "p1_rank": 568,
+     "p2_rank": 119,
+     "rank_change": 449,
+     "p1_share": 0.04,
+     "p2_share": 0.83
+    },
+    {
+     "name": "FFmpeg",
+     "p1_rank": 404,
      "p2_rank": 120,
-     "rank_change": 295,
+     "rank_change": 284,
      "p1_share": 0.07,
-     "p2_share": 0.96
+     "p2_share": 0.83
     }
    ],
    "dropped": [
     {
      "name": "Solidity",
      "p1_rank": 7,
-     "p2_rank": null,
-     "rank_change": null,
+     "p2_rank": 170,
+     "rank_change": -163,
      "p1_share": 9.01,
-     "p2_share": 0.0
+     "p2_share": 0.56
     },
     {
      "name": "Bootstrap",
      "p1_rank": 16,
-     "p2_rank": 204,
-     "rank_change": -188,
+     "p2_rank": 267,
+     "rank_change": -251,
      "p1_share": 4.28,
-     "p2_share": 0.38
-    },
-    {
-     "name": "Google Cloud",
-     "p1_rank": 19,
-     "p2_rank": 128,
-     "rank_change": -109,
-     "p1_share": 2.94,
-     "p2_share": 0.76
+     "p2_share": 0.28
     },
     {
      "name": "IPFS",
      "p1_rank": 20,
-     "p2_rank": null,
-     "rank_change": null,
+     "p2_rank": 571,
+     "rank_change": -551,
      "p1_share": 2.94,
-     "p2_share": 0.0
+     "p2_share": 0.09
     },
     {
      "name": "Twilio",
      "p1_rank": 21,
-     "p2_rank": 137,
-     "rank_change": -116,
+     "p2_rank": 154,
+     "rank_change": -133,
      "p1_share": 2.91,
-     "p2_share": 0.76
+     "p2_share": 0.65
     },
     {
      "name": "Hardhat",
      "p1_rank": 29,
-     "p2_rank": null,
-     "rank_change": null,
+     "p2_rank": 274,
+     "rank_change": -245,
      "p1_share": 2.22,
-     "p2_share": 0.0
+     "p2_share": 0.28
     },
     {
      "name": "Django",
      "p1_rank": 30,
-     "p2_rank": 208,
-     "rank_change": -178,
+     "p2_rank": 223,
+     "rank_change": -193,
      "p1_share": 2.09,
-     "p2_share": 0.38
+     "p2_share": 0.37
     },
     {
      "name": "MySQL",
      "p1_rank": 34,
-     "p2_rank": 165,
-     "rank_change": -131,
+     "p2_rank": 192,
+     "rank_change": -158,
      "p1_share": 1.87,
-     "p2_share": 0.57
+     "p2_share": 0.46
     },
     {
      "name": "Google Maps",
      "p1_rank": 35,
-     "p2_rank": 129,
-     "rank_change": -94,
+     "p2_rank": 122,
+     "rank_change": -87,
      "p1_share": 1.85,
-     "p2_share": 0.76
+     "p2_share": 0.83
     },
     {
      "name": "Android Studio",
      "p1_rank": 36,
-     "p2_rank": 200,
-     "rank_change": -164,
+     "p2_rank": 159,
+     "rank_change": -123,
      "p1_share": 1.83,
-     "p2_share": 0.38
+     "p2_share": 0.56
     },
     {
      "name": "Polygon",
      "p1_rank": 38,
-     "p2_rank": 367,
-     "rank_change": -329,
+     "p2_rank": 583,
+     "rank_change": -545,
      "p1_share": 1.77,
-     "p2_share": 0.19
+     "p2_share": 0.09
     },
     {
      "name": "Heroku",
      "p1_rank": 39,
-     "p2_rank": null,
-     "rank_change": null,
+     "p2_rank": 570,
+     "rank_change": -531,
      "p1_share": 1.76,
-     "p2_share": 0.0
+     "p2_share": 0.09
     },
     {
      "name": "Chainlink",
@@ -3645,82 +3581,74 @@
     {
      "name": "Replit",
      "p1_rank": 45,
-     "p2_rank": 372,
-     "rank_change": -327,
+     "p2_rank": 283,
+     "rank_change": -238,
      "p1_share": 1.52,
-     "p2_share": 0.19
+     "p2_share": 0.28
     },
     {
      "name": "Vue.js",
      "p1_rank": 46,
-     "p2_rank": 386,
-     "rank_change": -340,
+     "p2_rank": 384,
+     "rank_change": -338,
      "p1_share": 1.5,
      "p2_share": 0.19
     },
     {
      "name": "ethers.js",
      "p1_rank": 48,
-     "p2_rank": null,
-     "rank_change": null,
+     "p2_rank": 247,
+     "rank_change": -199,
      "p1_share": 1.46,
-     "p2_share": 0.0
+     "p2_share": 0.37
     },
     {
      "name": "PHP",
      "p1_rank": 50,
-     "p2_rank": 366,
-     "rank_change": -316,
+     "p2_rank": 368,
+     "rank_change": -318,
      "p1_share": 1.35,
      "p2_share": 0.19
     },
     {
      "name": "Blockchain (tag)",
      "p1_rank": 51,
-     "p2_rank": 147,
-     "rank_change": -96,
+     "p2_rank": 131,
+     "rank_change": -80,
      "p1_share": 1.34,
-     "p2_share": 0.57
+     "p2_share": 0.74
     },
     {
      "name": "Web3 (tag)",
      "p1_rank": 56,
-     "p2_rank": null,
-     "rank_change": null,
+     "p2_rank": 385,
+     "rank_change": -329,
      "p1_share": 1.27,
-     "p2_share": 0.0
+     "p2_share": 0.19
     },
     {
      "name": "Visual Studio",
      "p1_rank": 59,
-     "p2_rank": 385,
-     "rank_change": -326,
+     "p2_rank": 236,
+     "rank_change": -177,
      "p1_share": 1.22,
-     "p2_share": 0.19
+     "p2_share": 0.37
     },
     {
      "name": "Azure",
      "p1_rank": 60,
-     "p2_rank": 202,
-     "rank_change": -142,
+     "p2_rank": 219,
+     "rank_change": -159,
      "p1_share": 1.13,
-     "p2_share": 0.38
-    },
-    {
-     "name": "Android",
-     "p1_rank": 61,
-     "p2_rank": 146,
-     "rank_change": -85,
-     "p1_share": 1.11,
-     "p2_share": 0.57
+     "p2_share": 0.37
     },
     {
      "name": "Go",
      "p1_rank": 62,
-     "p2_rank": 157,
-     "rank_change": -95,
+     "p2_rank": 164,
+     "rank_change": -102,
      "p1_share": 1.1,
-     "p2_share": 0.57
+     "p2_share": 0.56
     },
     {
      "name": "NEAR",
@@ -3733,10 +3661,10 @@
     {
      "name": "Pygame",
      "p1_rank": 65,
-     "p2_rank": 135,
-     "rank_change": -70,
+     "p2_rank": 194,
+     "rank_change": -129,
      "p1_share": 1.08,
-     "p2_share": 0.76
+     "p2_share": 0.46
     },
     {
      "name": "jQuery",
@@ -3749,26 +3677,26 @@
     {
      "name": "Material UI",
      "p1_rank": 68,
-     "p2_rank": 163,
-     "rank_change": -95,
+     "p2_rank": 276,
+     "rank_change": -208,
      "p1_share": 1.02,
-     "p2_share": 0.57
+     "p2_share": 0.28
     },
     {
      "name": "Angular",
      "p1_rank": 69,
-     "p2_rank": null,
-     "rank_change": null,
+     "p2_rank": 347,
+     "rank_change": -278,
      "p1_share": 0.97,
-     "p2_share": 0.0
+     "p2_share": 0.19
     },
     {
      "name": "Adobe Photoshop",
      "p1_rank": 70,
-     "p2_rank": 328,
-     "rank_change": -258,
+     "p2_rank": 264,
+     "rank_change": -194,
      "p1_share": 0.97,
-     "p2_share": 0.19
+     "p2_share": 0.28
     },
     {
      "name": "Moralis",
@@ -3781,18 +3709,18 @@
     {
      "name": "Discord",
      "p1_rank": 73,
-     "p2_rank": 151,
-     "rank_change": -78,
+     "p2_rank": 187,
+     "rank_change": -114,
      "p1_share": 0.91,
-     "p2_share": 0.57
+     "p2_share": 0.46
     },
     {
      "name": "Lens Studio",
      "p1_rank": 74,
-     "p2_rank": 356,
-     "rank_change": -282,
+     "p2_rank": 151,
+     "rank_change": -77,
      "p1_share": 0.88,
-     "p2_share": 0.19
+     "p2_share": 0.65
     },
     {
      "name": "Wix",
@@ -3805,18 +3733,18 @@
     {
      "name": "NLP (tag)",
      "p1_rank": 79,
-     "p2_rank": 133,
-     "rank_change": -54,
+     "p2_rank": 125,
+     "rank_change": -46,
      "p1_share": 0.8,
-     "p2_share": 0.76
+     "p2_share": 0.83
     },
     {
      "name": "MetaMask",
      "p1_rank": 80,
-     "p2_rank": null,
-     "rank_change": null,
+     "p2_rank": 576,
+     "rank_change": -496,
      "p1_share": 0.79,
-     "p2_share": 0.0
+     "p2_share": 0.09
     },
     {
      "name": "Sass",
@@ -3837,18 +3765,18 @@
     {
      "name": "Tkinter",
      "p1_rank": 84,
-     "p2_rank": null,
-     "rank_change": null,
+     "p2_rank": 597,
+     "rank_change": -513,
      "p1_share": 0.7,
-     "p2_share": 0.0
+     "p2_share": 0.09
     },
     {
      "name": "Ethereum",
      "p1_rank": 85,
-     "p2_rank": 209,
-     "rank_change": -124,
+     "p2_rank": 188,
+     "rank_change": -103,
      "p1_share": 0.7,
-     "p2_share": 0.38
+     "p2_share": 0.46
     },
     {
      "name": "Truffle",
@@ -3861,10 +3789,10 @@
     {
      "name": "GraphQL",
      "p1_rank": 88,
-     "p2_rank": null,
-     "rank_change": null,
+     "p2_rank": 358,
+     "rank_change": -270,
      "p1_share": 0.68,
-     "p2_share": 0.0
+     "p2_share": 0.19
     },
     {
      "name": "Filecoin",
@@ -3875,56 +3803,48 @@
      "p2_share": 0.0
     },
     {
+     "name": "Socket.IO",
+     "p1_rank": 91,
+     "p2_rank": 140,
+     "rank_change": -49,
+     "p1_share": 0.66,
+     "p2_share": 0.74
+    },
+    {
      "name": "Adobe Illustrator",
      "p1_rank": 93,
-     "p2_rank": 199,
-     "rank_change": -106,
-     "p1_share": 0.64,
-     "p2_share": 0.38
-    },
-    {
-     "name": "Netlify",
-     "p1_rank": 96,
      "p2_rank": 217,
-     "rank_change": -121,
-     "p1_share": 0.62,
-     "p2_share": 0.38
-    },
-    {
-     "name": "Raspberry Pi",
-     "p1_rank": 97,
-     "p2_rank": 136,
-     "rank_change": -39,
-     "p1_share": 0.61,
-     "p2_share": 0.76
+     "rank_change": -124,
+     "p1_share": 0.64,
+     "p2_share": 0.37
     },
     {
      "name": "Firestore",
      "p1_rank": 98,
-     "p2_rank": 153,
-     "rank_change": -55,
+     "p2_rank": 136,
+     "rank_change": -38,
      "p1_share": 0.61,
-     "p2_share": 0.57
+     "p2_share": 0.74
     },
     {
      "name": "Jupyter",
      "p1_rank": 99,
-     "p2_rank": null,
-     "rank_change": null,
+     "p2_rank": 362,
+     "rank_change": -263,
      "p1_share": 0.6,
-     "p2_share": 0.0
+     "p2_share": 0.19
     },
     {
      "name": "Beautiful Soup",
-     "p1_rank": 100,
-     "p2_rank": 335,
-     "rank_change": -235,
+     "p1_rank": 101,
+     "p2_rank": 349,
+     "rank_change": -248,
      "p1_share": 0.59,
      "p2_share": 0.19
     },
     {
      "name": "Motoko",
-     "p1_rank": 101,
+     "p1_rank": 102,
      "p2_rank": null,
      "rank_change": null,
      "p1_share": 0.59,
@@ -3932,7 +3852,7 @@
     },
     {
      "name": "Chakra UI",
-     "p1_rank": 102,
+     "p1_rank": 103,
      "p2_rank": null,
      "rank_change": null,
      "p1_share": 0.58,
@@ -3941,26 +3861,26 @@
     {
      "name": "Axios",
      "p1_rank": 105,
-     "p2_rank": 201,
-     "rank_change": -96,
+     "p2_rank": 160,
+     "rank_change": -55,
      "p1_share": 0.56,
-     "p2_share": 0.38
+     "p2_share": 0.56
     },
     {
      "name": "XML",
      "p1_rank": 106,
-     "p2_rank": null,
-     "rank_change": null,
+     "p2_rank": 605,
+     "rank_change": -499,
      "p1_share": 0.56,
-     "p2_share": 0.0
+     "p2_share": 0.09
     },
     {
      "name": "Xcode",
      "p1_rank": 107,
-     "p2_rank": 172,
-     "rank_change": -65,
+     "p2_rank": 155,
+     "rank_change": -48,
      "p1_share": 0.55,
-     "p2_share": 0.57
+     "p2_share": 0.65
     },
     {
      "name": "Alchemy",
@@ -3973,26 +3893,26 @@
     {
      "name": "Cohere",
      "p1_rank": 109,
-     "p2_rank": null,
-     "rank_change": null,
-     "p1_share": 0.54,
-     "p2_share": 0.0
-    },
-    {
-     "name": "Matplotlib",
-     "p1_rank": 110,
-     "p2_rank": 360,
-     "rank_change": -250,
+     "p2_rank": 351,
+     "rank_change": -242,
      "p1_share": 0.54,
      "p2_share": 0.19
     },
     {
+     "name": "Matplotlib",
+     "p1_rank": 110,
+     "p2_rank": 227,
+     "rank_change": -117,
+     "p1_share": 0.54,
+     "p2_share": 0.37
+    },
+    {
      "name": "Keras",
      "p1_rank": 111,
-     "p2_rank": null,
-     "rank_change": null,
+     "p2_rank": 572,
+     "rank_change": -461,
      "p1_share": 0.52,
-     "p2_share": 0.0
+     "p2_share": 0.09
     },
     {
      "name": "Velo by Wix",
@@ -4013,34 +3933,34 @@
     {
      "name": "web3.js",
      "p1_rank": 116,
-     "p2_rank": 1088,
-     "rank_change": -972,
+     "p2_rank": 1939,
+     "rank_change": -1823,
      "p1_share": 0.49,
-     "p2_share": 0.19
+     "p2_share": 0.09
     },
     {
      "name": "Chrome",
      "p1_rank": 117,
-     "p2_rank": 149,
-     "rank_change": -32,
+     "p2_rank": 132,
+     "rank_change": -15,
      "p1_share": 0.48,
-     "p2_share": 0.57
+     "p2_share": 0.74
     },
     {
      "name": "Mongoose",
      "p1_rank": 118,
-     "p2_rank": 164,
-     "rank_change": -46,
+     "p2_rank": 229,
+     "rank_change": -111,
      "p1_share": 0.47,
-     "p2_share": 0.57
+     "p2_share": 0.37
     },
     {
      "name": "NFT (tag)",
      "p1_rank": 119,
-     "p2_rank": null,
-     "rank_change": null,
+     "p2_rank": 578,
+     "rank_change": -459,
      "p1_share": 0.45,
-     "p2_share": 0.0
+     "p2_share": 0.09
     },
     {
      "name": "Domain.com",
@@ -4058,71 +3978,71 @@
      "p2_rank": 1,
      "rank_change": 4,
      "p1_share": 20.7,
-     "p2_share": 34.61
+     "p2_share": 33.55
     },
     {
      "name": "Python",
      "p1_rank": 2,
      "p2_rank": 2,
      "rank_change": 0,
-     "p1_share": 28.49,
-     "p2_share": 33.46
+     "p1_share": 28.48,
+     "p2_share": 33.18
     },
     {
      "name": "TypeScript",
      "p1_rank": 11,
      "p2_rank": 3,
      "rank_change": 8,
-     "p1_share": 5.92,
-     "p2_share": 31.55
+     "p1_share": 5.93,
+     "p2_share": 30.77
     },
     {
      "name": "JavaScript",
      "p1_rank": 1,
      "p2_rank": 4,
      "rank_change": -3,
-     "p1_share": 32.31,
-     "p2_share": 30.02
-    },
-    {
-     "name": "HTML",
-     "p1_rank": 3,
-     "p2_rank": 5,
-     "rank_change": -2,
-     "p1_share": 26.19,
-     "p2_share": 25.43
+     "p1_share": 32.3,
+     "p2_share": 30.58
     },
     {
      "name": "CSS",
      "p1_rank": 4,
-     "p2_rank": 6,
-     "rank_change": -2,
+     "p2_rank": 5,
+     "rank_change": -1,
      "p1_share": 24.15,
-     "p2_share": 25.24
+     "p2_share": 26.14
     },
     {
-     "name": "Gemini",
-     "p1_rank": 3090,
-     "p2_rank": 7,
-     "rank_change": 3083,
-     "p1_share": 0.0,
-     "p2_share": 18.74
+     "name": "HTML",
+     "p1_rank": 3,
+     "p2_rank": 6,
+     "rank_change": -3,
+     "p1_share": 26.18,
+     "p2_share": 25.12
     },
     {
      "name": "Tailwind CSS",
      "p1_rank": 25,
-     "p2_rank": 8,
-     "rank_change": 17,
+     "p2_rank": 7,
+     "rank_change": 18,
      "p1_share": 2.75,
-     "p2_share": 18.36
+     "p2_share": 18.26
+    },
+    {
+     "name": "Gemini",
+     "p1_rank": 2023,
+     "p2_rank": 8,
+     "rank_change": 2015,
+     "p1_share": 0.01,
+     "p2_share": 17.79
     },
     {
      "name": "Node.js",
      "p1_rank": 6,
      "p2_rank": 9,
      "rank_change": -3,
-     "p1_share": 11.39,
-     "p2_share": 17.78
+     "p1_share": 11.4,
+     "p2_share": 17.7
     },
     {
      "name": "Next.js",
@@ -4130,37 +4050,36 @@
      "p2_rank": 10,
      "rank_change": 5,
      "p1_share": 4.37,
-     "p2_share": 15.68
+     "p2_share": 14.55
     }
    ],
-   "universe": 184,
-   "n_new": 64,
-   "n_dropped": 64
+   "universe": 181,
+   "n_new": 61,
+   "n_dropped": 61
   }
  },
  "bias": {
   "hackathons_with_projects": {
-   "P2": 699,
-   "P1": 894
+   "P2": 979,
+   "P1": 897
   },
   "ai_mentioned_hackathons": {
-   "P2": 423,
+   "P2": 569,
    "P1": 138
   },
   "ai_mentioned_hackathons_pct": {
-   "P2": 60.52,
-   "P1": 15.44
+   "P2": 58.12,
+   "P1": 15.38
   },
   "tagged_projects_in_ai_hackathons_pct": {
-   "P2": 74.25,
+   "P2": 74.98,
    "P1": 13.47
   },
-  "spearman_p2_rank_all_vs_no_ai": 0.88,
-  "common_tags": 156,
-  "status_changed": 17,
+  "spearman_p2_rank_all_vs_no_ai": 0.917,
+  "common_tags": 160,
+  "status_changed": 15,
   "risers_in_both_top10": [
    "AI (generic tag)",
-   "Docker",
    "Expo",
    "FastAPI",
    "OpenAI",
@@ -4169,10 +4088,1749 @@
    "Three.js",
    "Vercel"
   ],
-  "llm_api_pct_P2_all": 48.4,
-  "llm_api_pct_P2_no_ai": 35.76,
-  "llm_api_pct_P1_all": 3.15,
-  "llm_api_pct_P1_no_ai": 2.48
+  "llm_api_pct_P2_all": 49.29,
+  "llm_api_pct_P2_no_ai": 36.24,
+  "llm_api_pct_P1_all": 3.16,
+  "llm_api_pct_P1_no_ai": 2.49
+ },
+ "extras": {
+  "stack": {
+   "tagged_projects": {
+    "P1": 31808,
+    "P2": 4313
+   },
+   "mean_technologies": {
+    "P1": 4.4827,
+    "P2": 9.7183
+   },
+   "buckets": [
+    {
+     "bucket": "AI models & APIs",
+     "p1_mean": 0.034,
+     "p2_mean": 0.6953,
+     "change": 0.6614
+    },
+    {
+     "bucket": "Agent frameworks & vector DBs",
+     "p1_mean": 0.0003,
+     "p2_mean": 0.1565,
+     "change": 0.1563
+    },
+    {
+     "bucket": "AI coding tools",
+     "p1_mean": 0.0003,
+     "p2_mean": 0.1247,
+     "change": 0.1245
+    },
+    {
+     "bucket": "Generic AI tags",
+     "p1_mean": 0.0434,
+     "p2_mean": 0.2047,
+     "change": 0.1613
+    },
+    {
+     "bucket": "Dev tooling",
+     "p1_mean": 0.1165,
+     "p2_mean": 0.5502,
+     "change": 0.4337
+    },
+    {
+     "bucket": "Languages",
+     "p1_mean": 0.992,
+     "p2_mean": 1.2031,
+     "change": 0.2111
+    },
+    {
+     "bucket": "Frontend",
+     "p1_mean": 1.0013,
+     "p2_mean": 1.5119,
+     "change": 0.5106
+    },
+    {
+     "bucket": "Backend",
+     "p1_mean": 0.3016,
+     "p2_mean": 0.626,
+     "change": 0.3244
+    },
+    {
+     "bucket": "Databases",
+     "p1_mean": 0.1632,
+     "p2_mean": 0.4419,
+     "change": 0.2787
+    },
+    {
+     "bucket": "Cloud & hosting",
+     "p1_mean": 0.2266,
+     "p2_mean": 0.4572,
+     "change": 0.2306
+    },
+    {
+     "bucket": "Hardware",
+     "p1_mean": 0.0321,
+     "p2_mean": 0.0489,
+     "change": 0.0168
+    },
+    {
+     "bucket": "Design tools",
+     "p1_mean": 0.1289,
+     "p2_mean": 0.0709,
+     "change": -0.0579
+    },
+    {
+     "bucket": "Other mapped",
+     "p1_mean": 0.6485,
+     "p2_mean": 0.7259,
+     "change": 0.0774
+    },
+    {
+     "bucket": "Unmapped tags",
+     "p1_mean": 0.7939,
+     "p2_mean": 2.9008,
+     "change": 2.1069
+    }
+   ],
+   "template_stack": [
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Vite"
+   ],
+   "template_stack_pct": {
+    "P1": 0.0,
+    "P2": 3.87
+   },
+   "p2_ai_coding_tool": {
+    "projects": 513,
+    "median_tags_raw_with": 10.0,
+    "median_tags_raw_without": 8.0
+   }
+  },
+  "winners": {
+   "population": {
+    "P1": {
+     "projects": 26876,
+     "winners": 7207,
+     "hackathons": 791
+    },
+    "P2": {
+     "projects": 1685,
+     "winners": 435,
+     "hackathons": 307
+    }
+   },
+   "median_tags_raw": {
+    "P1": {
+     "winners": 5.0,
+     "others": 4.0
+    },
+    "P2": {
+     "winners": 8.0,
+     "others": 9.0
+    }
+   },
+   "min_projects": 40,
+   "min_expected": 5.0,
+   "tag_bands": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     7,
+     9
+    ],
+    [
+     10,
+     14
+    ],
+    [
+     15,
+     1000000
+    ]
+   ],
+   "rows": [
+    {
+     "canonical": "Claude",
+     "p1_projects": 0,
+     "p1_winners": 0,
+     "p1_expected": 0.0,
+     "p1_expected_hackathon_only": 0.0,
+     "p1_lift": null,
+     "p1_lift_hackathon_only": null,
+     "p1_ci95": null,
+     "p1_named_prize_wins": null,
+     "p2_projects": 175,
+     "p2_winners": 50,
+     "p2_expected": 46.8711,
+     "p2_expected_hackathon_only": 45.4976,
+     "p2_lift": 1.0668,
+     "p2_lift_hackathon_only": 1.099,
+     "p2_ci95": [
+      0.7917,
+      1.4064
+     ],
+     "p2_named_prize_wins": 1
+    },
+    {
+     "canonical": "FastAPI",
+     "p1_projects": 223,
+     "p1_winners": 78,
+     "p1_expected": 68.9318,
+     "p1_expected_hackathon_only": 55.1569,
+     "p1_lift": 1.1316,
+     "p1_lift_hackathon_only": 1.4141,
+     "p1_ci95": [
+      0.8944,
+      1.4123
+     ],
+     "p1_named_prize_wins": 0,
+     "p2_projects": 258,
+     "p2_winners": 75,
+     "p2_expected": 71.7003,
+     "p2_expected_hackathon_only": 65.1489,
+     "p2_lift": 1.046,
+     "p2_lift_hackathon_only": 1.1512,
+     "p2_ci95": [
+      0.8227,
+      1.3112
+     ],
+     "p2_named_prize_wins": 0
+    },
+    {
+     "canonical": "Next.js",
+     "p1_projects": 1269,
+     "p1_winners": 418,
+     "p1_expected": 370.7701,
+     "p1_expected_hackathon_only": 318.6718,
+     "p1_lift": 1.1274,
+     "p1_lift_hackathon_only": 1.3117,
+     "p1_ci95": [
+      1.0219,
+      1.2408
+     ],
+     "p1_named_prize_wins": 4,
+     "p2_projects": 299,
+     "p2_winners": 86,
+     "p2_expected": 83.2513,
+     "p2_expected_hackathon_only": 77.5882,
+     "p2_lift": 1.033,
+     "p2_lift_hackathon_only": 1.1084,
+     "p2_ci95": [
+      0.8263,
+      1.2758
+     ],
+     "p2_named_prize_wins": 0
+    },
+    {
+     "canonical": "TypeScript",
+     "p1_projects": 1751,
+     "p1_winners": 571,
+     "p1_expected": 496.7558,
+     "p1_expected_hackathon_only": 432.9154,
+     "p1_lift": 1.1495,
+     "p1_lift_hackathon_only": 1.319,
+     "p1_ci95": [
+      1.0571,
+      1.2477
+     ],
+     "p1_named_prize_wins": 0,
+     "p2_projects": 622,
+     "p2_winners": 160,
+     "p2_expected": 156.9226,
+     "p2_expected_hackathon_only": 146.7542,
+     "p2_lift": 1.0196,
+     "p2_lift_hackathon_only": 1.0903,
+     "p2_ci95": [
+      0.8677,
+      1.1904
+     ],
+     "p2_named_prize_wins": 0
+    },
+    {
+     "canonical": "React Native",
+     "p1_projects": 688,
+     "p1_winners": 208,
+     "p1_expected": 180.8934,
+     "p1_expected_hackathon_only": 169.0718,
+     "p1_lift": 1.1498,
+     "p1_lift_hackathon_only": 1.2302,
+     "p1_ci95": [
+      0.9989,
+      1.3172
+     ],
+     "p1_named_prize_wins": 0,
+     "p2_projects": 95,
+     "p2_winners": 17,
+     "p2_expected": 16.7093,
+     "p2_expected_hackathon_only": 16.0987,
+     "p2_lift": 1.0174,
+     "p2_lift_hackathon_only": 1.056,
+     "p2_ci95": [
+      0.5923,
+      1.6291
+     ],
+     "p2_named_prize_wins": 0
+    },
+    {
+     "canonical": "Gemini",
+     "p1_projects": 2,
+     "p1_winners": 1,
+     "p1_expected": 0.5064,
+     "p1_expected_hackathon_only": 0.3441,
+     "p1_lift": null,
+     "p1_lift_hackathon_only": null,
+     "p1_ci95": null,
+     "p1_named_prize_wins": null,
+     "p2_projects": 321,
+     "p2_winners": 116,
+     "p2_expected": 115.8088,
+     "p2_expected_hackathon_only": 112.0681,
+     "p2_lift": 1.0017,
+     "p2_lift_hackathon_only": 1.0351,
+     "p2_ci95": [
+      0.8277,
+      1.2014
+     ],
+     "p2_named_prize_wins": 17
+    },
+    {
+     "canonical": "Python",
+     "p1_projects": 7928,
+     "p1_winners": 2285,
+     "p1_expected": 2266.1651,
+     "p1_expected_hackathon_only": 2142.4111,
+     "p1_lift": 1.0083,
+     "p1_lift_hackathon_only": 1.0666,
+     "p1_ci95": [
+      0.9674,
+      1.0505
+     ],
+     "p1_named_prize_wins": 1,
+     "p2_projects": 647,
+     "p2_winners": 180,
+     "p2_expected": 184.6175,
+     "p2_expected_hackathon_only": 180.4686,
+     "p2_lift": 0.975,
+     "p2_lift_hackathon_only": 0.9974,
+     "p2_ci95": [
+      0.8377,
+      1.1283
+     ],
+     "p2_named_prize_wins": 0
+    },
+    {
+     "canonical": "Vite",
+     "p1_projects": 94,
+     "p1_winners": 33,
+     "p1_expected": 27.6689,
+     "p1_expected_hackathon_only": 22.3583,
+     "p1_lift": 1.1927,
+     "p1_lift_hackathon_only": 1.476,
+     "p1_ci95": [
+      0.8208,
+      1.675
+     ],
+     "p1_named_prize_wins": 0,
+     "p2_projects": 213,
+     "p2_winners": 68,
+     "p2_expected": 69.748,
+     "p2_expected_hackathon_only": 62.5969,
+     "p2_lift": 0.9749,
+     "p2_lift_hackathon_only": 1.0863,
+     "p2_ci95": [
+      0.757,
+      1.236
+     ],
+     "p2_named_prize_wins": 0
+    },
+    {
+     "canonical": "Vercel",
+     "p1_projects": 300,
+     "p1_winners": 103,
+     "p1_expected": 97.8081,
+     "p1_expected_hackathon_only": 75.0258,
+     "p1_lift": 1.0531,
+     "p1_lift_hackathon_only": 1.3729,
+     "p1_ci95": [
+      0.8595,
+      1.2772
+     ],
+     "p1_named_prize_wins": 0,
+     "p2_projects": 173,
+     "p2_winners": 42,
+     "p2_expected": 43.5565,
+     "p2_expected_hackathon_only": 38.8884,
+     "p2_lift": 0.9643,
+     "p2_lift_hackathon_only": 1.08,
+     "p2_ci95": [
+      0.6949,
+      1.3034
+     ],
+     "p2_named_prize_wins": 0
+    },
+    {
+     "canonical": "JavaScript",
+     "p1_projects": 8805,
+     "p1_winners": 2516,
+     "p1_expected": 2653.1583,
+     "p1_expected_hackathon_only": 2370.3299,
+     "p1_lift": 0.9483,
+     "p1_lift_hackathon_only": 1.0615,
+     "p1_ci95": [
+      0.9116,
+      0.9861
+     ],
+     "p1_named_prize_wins": 0,
+     "p2_projects": 460,
+     "p2_winners": 141,
+     "p2_expected": 147.7938,
+     "p2_expected_hackathon_only": 143.7826,
+     "p2_lift": 0.954,
+     "p2_lift_hackathon_only": 0.9806,
+     "p2_ci95": [
+      0.8031,
+      1.1251
+     ],
+     "p2_named_prize_wins": 0
+    },
+    {
+     "canonical": "React",
+     "p1_projects": 6059,
+     "p1_winners": 1830,
+     "p1_expected": 1722.8926,
+     "p1_expected_hackathon_only": 1548.2066,
+     "p1_lift": 1.0622,
+     "p1_lift_hackathon_only": 1.182,
+     "p1_ci95": [
+      1.0141,
+      1.112
+     ],
+     "p1_named_prize_wins": 4,
+     "p2_projects": 611,
+     "p2_winners": 166,
+     "p2_expected": 176.0504,
+     "p2_expected_hackathon_only": 164.89,
+     "p2_lift": 0.9429,
+     "p2_lift_hackathon_only": 1.0067,
+     "p2_ci95": [
+      0.8049,
+      1.0978
+     ],
+     "p2_named_prize_wins": 0
+    },
+    {
+     "canonical": "PostgreSQL",
+     "p1_projects": 496,
+     "p1_winners": 173,
+     "p1_expected": 150.9283,
+     "p1_expected_hackathon_only": 120.3867,
+     "p1_lift": 1.1462,
+     "p1_lift_hackathon_only": 1.437,
+     "p1_ci95": [
+      0.9818,
+      1.3304
+     ],
+     "p1_named_prize_wins": 0,
+     "p2_projects": 194,
+     "p2_winners": 43,
+     "p2_expected": 45.9702,
+     "p2_expected_hackathon_only": 41.5579,
+     "p2_lift": 0.9354,
+     "p2_lift_hackathon_only": 1.0347,
+     "p2_ci95": [
+      0.6769,
+      1.26
+     ],
+     "p2_named_prize_wins": 0
+    },
+    {
+     "canonical": "SQLite",
+     "p1_projects": 326,
+     "p1_winners": 99,
+     "p1_expected": 109.0259,
+     "p1_expected_hackathon_only": 90.5406,
+     "p1_lift": 0.908,
+     "p1_lift_hackathon_only": 1.0934,
+     "p1_ci95": [
+      0.738,
+      1.1055
+     ],
+     "p1_named_prize_wins": 0,
+     "p2_projects": 124,
+     "p2_winners": 32,
+     "p2_expected": 34.4133,
+     "p2_expected_hackathon_only": 31.3054,
+     "p2_lift": 0.9299,
+     "p2_lift_hackathon_only": 1.0222,
+     "p2_ci95": [
+      0.6359,
+      1.3128
+     ],
+     "p2_named_prize_wins": 0
+    },
+    {
+     "canonical": "Tailwind CSS",
+     "p1_projects": 812,
+     "p1_winners": 292,
+     "p1_expected": 268.6333,
+     "p1_expected_hackathon_only": 221.4306,
+     "p1_lift": 1.087,
+     "p1_lift_hackathon_only": 1.3187,
+     "p1_ci95": [
+      0.9659,
+      1.2191
+     ],
+     "p1_named_prize_wins": 0,
+     "p2_projects": 294,
+     "p2_winners": 96,
+     "p2_expected": 104.2213,
+     "p2_expected_hackathon_only": 92.0388,
+     "p2_lift": 0.9211,
+     "p2_lift_hackathon_only": 1.043,
+     "p2_ci95": [
+      0.7461,
+      1.1249
+     ],
+     "p2_named_prize_wins": 0
+    },
+    {
+     "canonical": "Supabase",
+     "p1_projects": 56,
+     "p1_winners": 19,
+     "p1_expected": 12.7251,
+     "p1_expected_hackathon_only": 11.1512,
+     "p1_lift": 1.4931,
+     "p1_lift_hackathon_only": 1.7038,
+     "p1_ci95": [
+      0.8985,
+      2.3318
+     ],
+     "p1_named_prize_wins": 0,
+     "p2_projects": 146,
+     "p2_winners": 31,
+     "p2_expected": 33.7241,
+     "p2_expected_hackathon_only": 32.5572,
+     "p2_lift": 0.9192,
+     "p2_lift_hackathon_only": 0.9522,
+     "p2_ci95": [
+      0.6244,
+      1.3048
+     ],
+     "p2_named_prize_wins": 0
+    },
+    {
+     "canonical": "Node.js",
+     "p1_projects": 3328,
+     "p1_winners": 1017,
+     "p1_expected": 1009.5451,
+     "p1_expected_hackathon_only": 860.5783,
+     "p1_lift": 1.0074,
+     "p1_lift_hackathon_only": 1.1818,
+     "p1_ci95": [
+      0.9464,
+      1.0713
+     ],
+     "p1_named_prize_wins": 0,
+     "p2_projects": 333,
+     "p2_winners": 80,
+     "p2_expected": 87.5073,
+     "p2_expected_hackathon_only": 80.4642,
+     "p2_lift": 0.9142,
+     "p2_lift_hackathon_only": 0.9942,
+     "p2_ci95": [
+      0.7249,
+      1.1378
+     ],
+     "p2_named_prize_wins": 0
+    },
+    {
+     "canonical": "CSS",
+     "p1_projects": 6582,
+     "p1_winners": 1862,
+     "p1_expected": 2147.7635,
+     "p1_expected_hackathon_only": 1896.3565,
+     "p1_lift": 0.8669,
+     "p1_lift_hackathon_only": 0.9819,
+     "p1_ci95": [
+      0.828,
+      0.9072
+     ],
+     "p1_named_prize_wins": 0,
+     "p2_projects": 375,
+     "p2_winners": 110,
+     "p2_expected": 120.7033,
+     "p2_expected_hackathon_only": 117.7209,
+     "p2_lift": 0.9113,
+     "p2_lift_hackathon_only": 0.9344,
+     "p2_ci95": [
+      0.749,
+      1.0984
+     ],
+     "p2_named_prize_wins": 0
+    },
+    {
+     "canonical": "Docker",
+     "p1_projects": 396,
+     "p1_winners": 158,
+     "p1_expected": 135.4266,
+     "p1_expected_hackathon_only": 104.2028,
+     "p1_lift": 1.1667,
+     "p1_lift_hackathon_only": 1.5163,
+     "p1_ci95": [
+      0.9918,
+      1.3635
+     ],
+     "p1_named_prize_wins": 0,
+     "p2_projects": 107,
+     "p2_winners": 20,
+     "p2_expected": 22.4805,
+     "p2_expected_hackathon_only": 19.7979,
+     "p2_lift": 0.8897,
+     "p2_lift_hackathon_only": 1.0102,
+     "p2_ci95": [
+      0.5432,
+      1.3741
+     ],
+     "p2_named_prize_wins": 0
+    },
+    {
+     "canonical": "HTML",
+     "p1_projects": 7120,
+     "p1_winners": 1998,
+     "p1_expected": 2307.9442,
+     "p1_expected_hackathon_only": 2065.7477,
+     "p1_lift": 0.8657,
+     "p1_lift_hackathon_only": 0.9672,
+     "p1_ci95": [
+      0.8282,
+      0.9045
+     ],
+     "p1_named_prize_wins": 0,
+     "p2_projects": 332,
+     "p2_winners": 87,
+     "p2_expected": 98.6756,
+     "p2_expected_hackathon_only": 97.8964,
+     "p2_lift": 0.8817,
+     "p2_lift_hackathon_only": 0.8887,
+     "p2_ci95": [
+      0.7062,
+      1.0876
+     ],
+     "p2_named_prize_wins": 0
+    },
+    {
+     "canonical": "Express.js",
+     "p1_projects": 1348,
+     "p1_winners": 440,
+     "p1_expected": 431.0105,
+     "p1_expected_hackathon_only": 351.2884,
+     "p1_lift": 1.0209,
+     "p1_lift_hackathon_only": 1.2525,
+     "p1_ci95": [
+      0.9277,
+      1.1209
+     ],
+     "p1_named_prize_wins": 0,
+     "p2_projects": 106,
+     "p2_winners": 32,
+     "p2_expected": 37.075,
+     "p2_expected_hackathon_only": 33.8211,
+     "p2_lift": 0.8631,
+     "p2_lift_hackathon_only": 0.9462,
+     "p2_ci95": [
+      0.5903,
+      1.2185
+     ],
+     "p2_named_prize_wins": 0
+    },
+    {
+     "canonical": "API (tag)",
+     "p1_projects": 825,
+     "p1_winners": 188,
+     "p1_expected": 249.6208,
+     "p1_expected_hackathon_only": 215.5277,
+     "p1_lift": 0.7531,
+     "p1_lift_hackathon_only": 0.8723,
+     "p1_ci95": [
+      0.6493,
+      0.8688
+     ],
+     "p1_named_prize_wins": 4,
+     "p2_projects": 106,
+     "p2_winners": 22,
+     "p2_expected": 25.6454,
+     "p2_expected_hackathon_only": 23.0879,
+     "p2_lift": 0.8579,
+     "p2_lift_hackathon_only": 0.9529,
+     "p2_ci95": [
+      0.5374,
+      1.2989
+     ],
+     "p2_named_prize_wins": 1
+    },
+    {
+     "canonical": "GitHub",
+     "p1_projects": 1557,
+     "p1_winners": 533,
+     "p1_expected": 558.8715,
+     "p1_expected_hackathon_only": 456.4002,
+     "p1_lift": 0.9537,
+     "p1_lift_hackathon_only": 1.1678,
+     "p1_ci95": [
+      0.8744,
+      1.0382
+     ],
+     "p1_named_prize_wins": 38,
+     "p2_projects": 179,
+     "p2_winners": 42,
+     "p2_expected": 49.2946,
+     "p2_expected_hackathon_only": 45.8842,
+     "p2_lift": 0.852,
+     "p2_lift_hackathon_only": 0.9153,
+     "p2_ci95": [
+      0.614,
+      1.1517
+     ],
+     "p2_named_prize_wins": 0
+    },
+    {
+     "canonical": "AI (generic tag)",
+     "p1_projects": 216,
+     "p1_winners": 71,
+     "p1_expected": 72.454,
+     "p1_expected_hackathon_only": 56.8982,
+     "p1_lift": 0.9799,
+     "p1_lift_hackathon_only": 1.2478,
+     "p1_ci95": [
+      0.7653,
+      1.2361
+     ],
+     "p1_named_prize_wins": 1,
+     "p2_projects": 144,
+     "p2_winners": 33,
+     "p2_expected": 38.7589,
+     "p2_expected_hackathon_only": 35.531,
+     "p2_lift": 0.8514,
+     "p2_lift_hackathon_only": 0.9288,
+     "p2_ci95": [
+      0.586,
+      1.1958
+     ],
+     "p2_named_prize_wins": 0
+    },
+    {
+     "canonical": "OpenAI",
+     "p1_projects": 212,
+     "p1_winners": 81,
+     "p1_expected": 65.0285,
+     "p1_expected_hackathon_only": 53.7234,
+     "p1_lift": 1.2456,
+     "p1_lift_hackathon_only": 1.5077,
+     "p1_ci95": [
+      0.9892,
+      1.5482
+     ],
+     "p1_named_prize_wins": 1,
+     "p2_projects": 280,
+     "p2_winners": 25,
+     "p2_expected": 32.5079,
+     "p2_expected_hackathon_only": 30.7967,
+     "p2_lift": 0.769,
+     "p2_lift_hackathon_only": 0.8118,
+     "p2_ci95": [
+      0.4975,
+      1.1353
+     ],
+     "p2_named_prize_wins": 0
+    },
+    {
+     "canonical": "OpenAI Codex",
+     "p1_projects": 5,
+     "p1_winners": 5,
+     "p1_expected": 1.4414,
+     "p1_expected_hackathon_only": 1.1496,
+     "p1_lift": null,
+     "p1_lift_hackathon_only": null,
+     "p1_ci95": null,
+     "p1_named_prize_wins": null,
+     "p2_projects": 205,
+     "p2_winners": 5,
+     "p2_expected": 6.8912,
+     "p2_expected_hackathon_only": 7.0242,
+     "p2_lift": 0.7256,
+     "p2_lift_hackathon_only": 0.7118,
+     "p2_ci95": [
+      0.2338,
+      1.6932
+     ],
+     "p2_named_prize_wins": 0
+    }
+   ]
+  },
+  "topics": {
+   "rules": {
+    "min_hits": 2,
+    "min_words": 30,
+    "lead_words": 200
+   },
+   "types": [
+    "AI agent or assistant"
+   ],
+   "cuts": {
+    "all": {
+     "P1": {
+      "writeups": 28202,
+      "median_words": 305.0,
+      "topics": {
+       "Health & medicine": {
+        "projects": 2221,
+        "pct": 7.88,
+        "ci95": [
+         7.57,
+         8.2
+        ]
+       },
+       "Mental health": {
+        "projects": 746,
+        "pct": 2.65,
+        "ci95": [
+         2.46,
+         2.84
+        ]
+       },
+       "Education & learning": {
+        "projects": 2710,
+        "pct": 9.61,
+        "ci95": [
+         9.27,
+         9.96
+        ]
+       },
+       "Climate & sustainability": {
+        "projects": 1684,
+        "pct": 5.97,
+        "ci95": [
+         5.7,
+         6.25
+        ]
+       },
+       "Finance & money": {
+        "projects": 2210,
+        "pct": 7.84,
+        "ci95": [
+         7.53,
+         8.16
+        ]
+       },
+       "Web3 & crypto": {
+        "projects": 4432,
+        "pct": 15.72,
+        "ci95": [
+         15.3,
+         16.14
+        ]
+       },
+       "Accessibility": {
+        "projects": 450,
+        "pct": 1.6,
+        "ci95": [
+         1.46,
+         1.75
+        ]
+       },
+       "Productivity & work": {
+        "projects": 910,
+        "pct": 3.23,
+        "ci95": [
+         3.03,
+         3.44
+        ]
+       },
+       "Developer tools": {
+        "projects": 353,
+        "pct": 1.25,
+        "ci95": [
+         1.13,
+         1.39
+        ]
+       },
+       "Games & entertainment": {
+        "projects": 3817,
+        "pct": 13.53,
+        "ci95": [
+         13.14,
+         13.94
+        ]
+       },
+       "Social & community": {
+        "projects": 1186,
+        "pct": 4.21,
+        "ci95": [
+         3.98,
+         4.45
+        ]
+       },
+       "Safety & security": {
+        "projects": 831,
+        "pct": 2.95,
+        "ci95": [
+         2.76,
+         3.15
+        ]
+       },
+       "Food & agriculture": {
+        "projects": 1300,
+        "pct": 4.61,
+        "ci95": [
+         4.37,
+         4.86
+        ]
+       },
+       "AI agent or assistant": {
+        "projects": 331,
+        "pct": 1.17,
+        "ci95": [
+         1.05,
+         1.31
+        ]
+       }
+      }
+     },
+     "P2": {
+      "writeups": 4235,
+      "median_words": 613.0,
+      "topics": {
+       "Health & medicine": {
+        "projects": 439,
+        "pct": 10.37,
+        "ci95": [
+         9.48,
+         11.32
+        ]
+       },
+       "Mental health": {
+        "projects": 79,
+        "pct": 1.87,
+        "ci95": [
+         1.5,
+         2.32
+        ]
+       },
+       "Education & learning": {
+        "projects": 477,
+        "pct": 11.26,
+        "ci95": [
+         10.35,
+         12.25
+        ]
+       },
+       "Climate & sustainability": {
+        "projects": 175,
+        "pct": 4.13,
+        "ci95": [
+         3.57,
+         4.77
+        ]
+       },
+       "Finance & money": {
+        "projects": 494,
+        "pct": 11.66,
+        "ci95": [
+         10.73,
+         12.67
+        ]
+       },
+       "Web3 & crypto": {
+        "projects": 88,
+        "pct": 2.08,
+        "ci95": [
+         1.69,
+         2.55
+        ]
+       },
+       "Accessibility": {
+        "projects": 114,
+        "pct": 2.69,
+        "ci95": [
+         2.25,
+         3.22
+        ]
+       },
+       "Productivity & work": {
+        "projects": 346,
+        "pct": 8.17,
+        "ci95": [
+         7.38,
+         9.03
+        ]
+       },
+       "Developer tools": {
+        "projects": 121,
+        "pct": 2.86,
+        "ci95": [
+         2.4,
+         3.4
+        ]
+       },
+       "Games & entertainment": {
+        "projects": 358,
+        "pct": 8.45,
+        "ci95": [
+         7.65,
+         9.33
+        ]
+       },
+       "Social & community": {
+        "projects": 144,
+        "pct": 3.4,
+        "ci95": [
+         2.9,
+         3.99
+        ]
+       },
+       "Safety & security": {
+        "projects": 369,
+        "pct": 8.71,
+        "ci95": [
+         7.9,
+         9.6
+        ]
+       },
+       "Food & agriculture": {
+        "projects": 195,
+        "pct": 4.6,
+        "ci95": [
+         4.01,
+         5.28
+        ]
+       },
+       "AI agent or assistant": {
+        "projects": 973,
+        "pct": 22.98,
+        "ci95": [
+         21.73,
+         24.27
+        ]
+       }
+      }
+     }
+    },
+    "winners": {
+     "P1": {
+      "writeups": 6989,
+      "median_words": 392.0,
+      "topics": {
+       "Health & medicine": {
+        "projects": 632,
+        "pct": 9.04,
+        "ci95": [
+         8.39,
+         9.74
+        ]
+       },
+       "Mental health": {
+        "projects": 209,
+        "pct": 2.99,
+        "ci95": [
+         2.62,
+         3.42
+        ]
+       },
+       "Education & learning": {
+        "projects": 776,
+        "pct": 11.1,
+        "ci95": [
+         10.39,
+         11.86
+        ]
+       },
+       "Climate & sustainability": {
+        "projects": 504,
+        "pct": 7.21,
+        "ci95": [
+         6.63,
+         7.84
+        ]
+       },
+       "Finance & money": {
+        "projects": 588,
+        "pct": 8.41,
+        "ci95": [
+         7.79,
+         9.09
+        ]
+       },
+       "Web3 & crypto": {
+        "projects": 1244,
+        "pct": 17.8,
+        "ci95": [
+         16.92,
+         18.71
+        ]
+       },
+       "Accessibility": {
+        "projects": 177,
+        "pct": 2.53,
+        "ci95": [
+         2.19,
+         2.93
+        ]
+       },
+       "Productivity & work": {
+        "projects": 263,
+        "pct": 3.76,
+        "ci95": [
+         3.34,
+         4.24
+        ]
+       },
+       "Developer tools": {
+        "projects": 116,
+        "pct": 1.66,
+        "ci95": [
+         1.39,
+         1.99
+        ]
+       },
+       "Games & entertainment": {
+        "projects": 974,
+        "pct": 13.94,
+        "ci95": [
+         13.14,
+         14.77
+        ]
+       },
+       "Social & community": {
+        "projects": 366,
+        "pct": 5.24,
+        "ci95": [
+         4.74,
+         5.78
+        ]
+       },
+       "Safety & security": {
+        "projects": 260,
+        "pct": 3.72,
+        "ci95": [
+         3.3,
+         4.19
+        ]
+       },
+       "Food & agriculture": {
+        "projects": 339,
+        "pct": 4.85,
+        "ci95": [
+         4.37,
+         5.38
+        ]
+       },
+       "AI agent or assistant": {
+        "projects": 105,
+        "pct": 1.5,
+        "ci95": [
+         1.24,
+         1.82
+        ]
+       }
+      }
+     },
+     "P2": {
+      "writeups": 429,
+      "median_words": 630.0,
+      "topics": {
+       "Health & medicine": {
+        "projects": 60,
+        "pct": 13.99,
+        "ci95": [
+         11.02,
+         17.59
+        ]
+       },
+       "Mental health": {
+        "projects": 11,
+        "pct": 2.56,
+        "ci95": [
+         1.44,
+         4.53
+        ]
+       },
+       "Education & learning": {
+        "projects": 59,
+        "pct": 13.75,
+        "ci95": [
+         10.81,
+         17.34
+        ]
+       },
+       "Climate & sustainability": {
+        "projects": 26,
+        "pct": 6.06,
+        "ci95": [
+         4.17,
+         8.73
+        ]
+       },
+       "Finance & money": {
+        "projects": 40,
+        "pct": 9.32,
+        "ci95": [
+         6.92,
+         12.45
+        ]
+       },
+       "Web3 & crypto": {
+        "projects": 17,
+        "pct": 3.96,
+        "ci95": [
+         2.49,
+         6.25
+        ]
+       },
+       "Accessibility": {
+        "projects": 18,
+        "pct": 4.2,
+        "ci95": [
+         2.67,
+         6.53
+        ]
+       },
+       "Productivity & work": {
+        "projects": 38,
+        "pct": 8.86,
+        "ci95": [
+         6.52,
+         11.92
+        ]
+       },
+       "Developer tools": {
+        "projects": 5,
+        "pct": 1.17,
+        "ci95": [
+         0.5,
+         2.7
+        ]
+       },
+       "Games & entertainment": {
+        "projects": 36,
+        "pct": 8.39,
+        "ci95": [
+         6.12,
+         11.4
+        ]
+       },
+       "Social & community": {
+        "projects": 16,
+        "pct": 3.73,
+        "ci95": [
+         2.31,
+         5.97
+        ]
+       },
+       "Safety & security": {
+        "projects": 39,
+        "pct": 9.09,
+        "ci95": [
+         6.72,
+         12.19
+        ]
+       },
+       "Food & agriculture": {
+        "projects": 20,
+        "pct": 4.66,
+        "ci95": [
+         3.04,
+         7.09
+        ]
+       },
+       "AI agent or assistant": {
+        "projects": 71,
+        "pct": 16.55,
+        "ci95": [
+         13.33,
+         20.36
+        ]
+       }
+      }
+     }
+    },
+    "no_ai_sponsor": {
+     "P1": {
+      "writeups": 24293,
+      "median_words": 302.0,
+      "topics": {
+       "Health & medicine": {
+        "projects": 1701,
+        "pct": 7.0,
+        "ci95": [
+         6.69,
+         7.33
+        ]
+       },
+       "Mental health": {
+        "projects": 605,
+        "pct": 2.49,
+        "ci95": [
+         2.3,
+         2.69
+        ]
+       },
+       "Education & learning": {
+        "projects": 2353,
+        "pct": 9.69,
+        "ci95": [
+         9.32,
+         10.06
+        ]
+       },
+       "Climate & sustainability": {
+        "projects": 1396,
+        "pct": 5.75,
+        "ci95": [
+         5.46,
+         6.05
+        ]
+       },
+       "Finance & money": {
+        "projects": 2000,
+        "pct": 8.23,
+        "ci95": [
+         7.89,
+         8.59
+        ]
+       },
+       "Web3 & crypto": {
+        "projects": 4302,
+        "pct": 17.71,
+        "ci95": [
+         17.23,
+         18.19
+        ]
+       },
+       "Accessibility": {
+        "projects": 368,
+        "pct": 1.51,
+        "ci95": [
+         1.37,
+         1.68
+        ]
+       },
+       "Productivity & work": {
+        "projects": 786,
+        "pct": 3.24,
+        "ci95": [
+         3.02,
+         3.47
+        ]
+       },
+       "Developer tools": {
+        "projects": 309,
+        "pct": 1.27,
+        "ci95": [
+         1.14,
+         1.42
+        ]
+       },
+       "Games & entertainment": {
+        "projects": 3483,
+        "pct": 14.34,
+        "ci95": [
+         13.9,
+         14.78
+        ]
+       },
+       "Social & community": {
+        "projects": 1081,
+        "pct": 4.45,
+        "ci95": [
+         4.2,
+         4.72
+        ]
+       },
+       "Safety & security": {
+        "projects": 693,
+        "pct": 2.85,
+        "ci95": [
+         2.65,
+         3.07
+        ]
+       },
+       "Food & agriculture": {
+        "projects": 1131,
+        "pct": 4.66,
+        "ci95": [
+         4.4,
+         4.93
+        ]
+       },
+       "AI agent or assistant": {
+        "projects": 249,
+        "pct": 1.02,
+        "ci95": [
+         0.91,
+         1.16
+        ]
+       }
+      }
+     },
+     "P2": {
+      "writeups": 1051,
+      "median_words": 515.0,
+      "topics": {
+       "Health & medicine": {
+        "projects": 98,
+        "pct": 9.32,
+        "ci95": [
+         7.71,
+         11.23
+        ]
+       },
+       "Mental health": {
+        "projects": 27,
+        "pct": 2.57,
+        "ci95": [
+         1.77,
+         3.71
+        ]
+       },
+       "Education & learning": {
+        "projects": 130,
+        "pct": 12.37,
+        "ci95": [
+         10.51,
+         14.5
+        ]
+       },
+       "Climate & sustainability": {
+        "projects": 60,
+        "pct": 5.71,
+        "ci95": [
+         4.46,
+         7.28
+        ]
+       },
+       "Finance & money": {
+        "projects": 93,
+        "pct": 8.85,
+        "ci95": [
+         7.28,
+         10.72
+        ]
+       },
+       "Web3 & crypto": {
+        "projects": 34,
+        "pct": 3.24,
+        "ci95": [
+         2.32,
+         4.49
+        ]
+       },
+       "Accessibility": {
+        "projects": 29,
+        "pct": 2.76,
+        "ci95": [
+         1.93,
+         3.93
+        ]
+       },
+       "Productivity & work": {
+        "projects": 61,
+        "pct": 5.8,
+        "ci95": [
+         4.54,
+         7.39
+        ]
+       },
+       "Developer tools": {
+        "projects": 13,
+        "pct": 1.24,
+        "ci95": [
+         0.72,
+         2.1
+        ]
+       },
+       "Games & entertainment": {
+        "projects": 157,
+        "pct": 14.94,
+        "ci95": [
+         12.91,
+         17.22
+        ]
+       },
+       "Social & community": {
+        "projects": 60,
+        "pct": 5.71,
+        "ci95": [
+         4.46,
+         7.28
+        ]
+       },
+       "Safety & security": {
+        "projects": 99,
+        "pct": 9.42,
+        "ci95": [
+         7.8,
+         11.34
+        ]
+       },
+       "Food & agriculture": {
+        "projects": 60,
+        "pct": 5.71,
+        "ci95": [
+         4.46,
+         7.28
+        ]
+       },
+       "AI agent or assistant": {
+        "projects": 66,
+        "pct": 6.28,
+        "ci95": [
+         4.97,
+         7.91
+        ]
+       }
+      }
+     }
+    }
+   }
+  },
+  "challenges": {
+   "sections": {
+    "P1": 10907,
+    "P2": 2676
+   },
+   "min_words": 40,
+   "min_docs": 30,
+   "alpha0": 500.0,
+   "terms_scored": 1570,
+   "rising": [
+    {
+     "term": "ai",
+     "p1_docs": 158,
+     "p2_docs": 474,
+     "p1_pct": 1.45,
+     "p2_pct": 17.71,
+     "log_odds": 2.442,
+     "z": 28.146
+    },
+    {
+     "term": "real",
+     "p1_docs": 202,
+     "p2_docs": 372,
+     "p1_pct": 1.85,
+     "p2_pct": 13.9,
+     "log_odds": 1.9574,
+     "z": 23.3528
+    },
+    {
+     "term": "biggest",
+     "p1_docs": 739,
+     "p2_docs": 509,
+     "p1_pct": 6.78,
+     "p2_pct": 19.02,
+     "log_odds": 1.0526,
+     "z": 18.979
+    },
+    {
+     "term": "hardest",
+     "p1_docs": 91,
+     "p2_docs": 230,
+     "p1_pct": 0.83,
+     "p2_pct": 8.59,
+     "log_odds": 2.204,
+     "z": 18.7199
+    },
+    {
+     "term": "designing",
+     "p1_docs": 171,
+     "p2_docs": 235,
+     "p1_pct": 1.57,
+     "p2_pct": 8.78,
+     "log_odds": 1.6399,
+     "z": 16.9337
+    },
+    {
+     "term": "keeping",
+     "p1_docs": 54,
+     "p2_docs": 180,
+     "p1_pct": 0.5,
+     "p2_pct": 6.73,
+     "log_odds": 2.437,
+     "z": 16.709
+    },
+    {
+     "term": "ensuring",
+     "p1_docs": 43,
+     "p2_docs": 152,
+     "p1_pct": 0.39,
+     "p2_pct": 5.68,
+     "log_odds": 2.4801,
+     "z": 15.3186
+    },
+    {
+     "term": "required",
+     "p1_docs": 216,
+     "p2_docs": 230,
+     "p1_pct": 1.98,
+     "p2_pct": 8.59,
+     "log_odds": 1.3973,
+     "z": 15.2812
+    },
+    {
+     "term": "balancing",
+     "p1_docs": 15,
+     "p2_docs": 151,
+     "p1_pct": 0.14,
+     "p2_pct": 5.64,
+     "log_odds": 3.3347,
+     "z": 14.3855
+    },
+    {
+     "term": "agent",
+     "p1_docs": 4,
+     "p2_docs": 208,
+     "p1_pct": 0.04,
+     "p2_pct": 7.77,
+     "log_odds": 4.2539,
+     "z": 14.2309
+    },
+    {
+     "term": "handling",
+     "p1_docs": 63,
+     "p2_docs": 140,
+     "p1_pct": 0.58,
+     "p2_pct": 5.23,
+     "log_odds": 2.0584,
+     "z": 14.214
+    },
+    {
+     "term": "feel",
+     "p1_docs": 35,
+     "p2_docs": 112,
+     "p1_pct": 0.32,
+     "p2_pct": 4.19,
+     "log_odds": 2.3793,
+     "z": 13.0458
+    }
+   ],
+   "falling": [
+    {
+     "term": "time",
+     "p1_docs": 2769,
+     "p2_docs": 319,
+     "p1_pct": 25.39,
+     "p2_pct": 11.92,
+     "log_odds": -0.7627,
+     "z": -14.7941
+    },
+    {
+     "term": "learning",
+     "p1_docs": 913,
+     "p2_docs": 66,
+     "p1_pct": 8.37,
+     "p2_pct": 2.47,
+     "log_odds": -1.0057,
+     "z": -9.6533
+    },
+    {
+     "term": "difficult",
+     "p1_docs": 977,
+     "p2_docs": 79,
+     "p1_pct": 8.96,
+     "p2_pct": 2.95,
+     "log_odds": -0.9308,
+     "z": -9.5654
+    },
+    {
+     "term": "faced",
+     "p1_docs": 929,
+     "p2_docs": 80,
+     "p1_pct": 8.52,
+     "p2_pct": 2.99,
+     "log_odds": -0.8822,
+     "z": -9.0176
+    },
+    {
+     "term": "challenging",
+     "p1_docs": 599,
+     "p2_docs": 31,
+     "p1_pct": 5.49,
+     "p2_pct": 1.16,
+     "log_odds": -1.201,
+     "z": -8.4796
+    },
+    {
+     "term": "wanted",
+     "p1_docs": 692,
+     "p2_docs": 49,
+     "p1_pct": 6.34,
+     "p2_pct": 1.83,
+     "log_odds": -1.0061,
+     "z": -8.355
+    },
+    {
+     "term": "website",
+     "p1_docs": 491,
+     "p2_docs": 16,
+     "p1_pct": 4.5,
+     "p2_pct": 0.6,
+     "log_odds": -1.4442,
+     "z": -8.2276
+    },
+    {
+     "term": "learn",
+     "p1_docs": 489,
+     "p2_docs": 16,
+     "p1_pct": 4.48,
+     "p2_pct": 0.6,
+     "log_odds": -1.4421,
+     "z": -8.2063
+    },
+    {
+     "term": "working",
+     "p1_docs": 818,
+     "p2_docs": 76,
+     "p1_pct": 7.5,
+     "p2_pct": 2.84,
+     "log_odds": -0.8198,
+     "z": -8.0556
+    },
+    {
+     "term": "create",
+     "p1_docs": 537,
+     "p2_docs": 29,
+     "p1_pct": 4.92,
+     "p2_pct": 1.08,
+     "log_odds": -1.1711,
+     "z": -7.9208
+    },
+    {
+     "term": "due",
+     "p1_docs": 568,
+     "p2_docs": 35,
+     "p1_pct": 5.21,
+     "p2_pct": 1.31,
+     "log_odds": -1.0903,
+     "z": -7.8732
+    },
+    {
+     "term": "front end",
+     "p1_docs": 340,
+     "p2_docs": 3,
+     "p1_pct": 3.12,
+     "p2_pct": 0.11,
+     "log_odds": -1.8643,
+     "z": -7.2116
+    }
+   ]
+  }
  },
  "data": {
   "p1_coverage": {
@@ -4186,25 +5844,25 @@
    "gallery_urls": 135467,
    "gallery_stated_total": 145879,
    "gallery_listed_urls": 145013,
-   "not_fetched_yet": 133424,
-   "parsed": 2043
+   "not_fetched_yet": 131128,
+   "parsed": 4339
   },
   "projects_by_source": {
    "P1_hf": 31805,
-   "P1_scrape": 7,
-   "P2_scrape": 2036
+   "P1_scrape": 10,
+   "P2_scrape": 4329
   },
   "hackathons_listed": {
    "P1": 1184,
    "P2": 2402
   },
-  "p2_winners_announced_pct": 87.84,
+  "p2_winners_announced_pct": 86.21,
   "hf_prize_attribution": {
    "hf": 31416,
    "page": 392,
    "hf_unattributed": 2
   },
   "cross_window_duplicates": 5,
-  "unmapped_tag_rows_pct": 19.42
+  "unmapped_tag_rows_pct": 20.31
  }
 }

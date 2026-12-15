@@ -1,0 +1,43 @@
+cut,topic,kind,p1_projects,p1_pct,p2_projects,p2_pct,change_pp
+all,Health & medicine,topic,2221,7.88,439,10.37,2.49
+all,Mental health,topic,746,2.65,79,1.87,-0.78
+all,Education & learning,topic,2710,9.61,477,11.26,1.65
+all,Climate & sustainability,topic,1684,5.97,175,4.13,-1.84
+all,Finance & money,topic,2210,7.84,494,11.66,3.82
+all,Web3 & crypto,topic,4432,15.72,88,2.08,-13.64
+all,Accessibility,topic,450,1.6,114,2.69,1.09
+all,Productivity & work,topic,910,3.23,346,8.17,4.94
+all,Developer tools,topic,353,1.25,121,2.86,1.61
+all,Games & entertainment,topic,3817,13.53,358,8.45,-5.08
+all,Social & community,topic,1186,4.21,144,3.4,-0.81
+all,Safety & security,topic,831,2.95,369,8.71,5.76
+all,Food & agriculture,topic,1300,4.61,195,4.6,-0.01
+all,AI agent or assistant,type,331,1.17,973,22.98,21.81
+winners,Health & medicine,topic,632,9.04,60,13.99,4.95
+winners,Mental health,topic,209,2.99,11,2.56,-0.43
+winners,Education & learning,topic,776,11.1,59,13.75,2.65
+winners,Climate & sustainability,topic,504,7.21,26,6.06,-1.15
+winners,Finance & money,topic,588,8.41,40,9.32,0.91
+winners,Web3 & crypto,topic,1244,17.8,17,3.96,-13.84
+winners,Accessibility,topic,177,2.53,18,4.2,1.67
+winners,Productivity & work,topic,263,3.76,38,8.86,5.1
+winners,Developer tools,topic,116,1.66,5,1.17,-0.49
+winners,Games & entertainment,topic,974,13.94,36,8.39,-5.55
+winners,Social & community,topic,366,5.24,16,3.73,-1.51
+winners,Safety & security,topic,260,3.72,39,9.09,5.37
+winners,Food & agriculture,topic,339,4.85,20,4.66,-0.19
+winners,AI agent or assistant,type,105,1.5,71,16.55,15.05
+no_ai_sponsor,Health & medicine,topic,1701,7.0,98,9.32,2.32
+no_ai_sponsor,Mental health,topic,605,2.49,27,2.57,0.08
+no_ai_sponsor,Education & learning,topic,2353,9.69,130,12.37,2.68
+no_ai_sponsor,Climate & sustainability,topic,1396,5.75,60,5.71,-0.04
+no_ai_sponsor,Finance & money,topic,2000,8.23,93,8.85,0.62
+no_ai_sponsor,Web3 & crypto,topic,4302,17.71,34,3.24,-14.47
+no_ai_sponsor,Accessibility,topic,368,1.51,29,2.76,1.25
+no_ai_sponsor,Productivity & work,topic,786,3.24,61,5.8,2.56
+no_ai_sponsor,Developer tools,topic,309,1.27,13,1.24,-0.03
+no_ai_sponsor,Games & entertainment,topic,3483,14.34,157,14.94,0.6
+no_ai_sponsor,Social & community,topic,1081,4.45,60,5.71,1.26
+no_ai_sponsor,Safety & security,topic,693,2.85,99,9.42,6.57
+no_ai_sponsor,Food & agriculture,topic,1131,4.66,60,5.71,1.05
+no_ai_sponsor,AI agent or assistant,type,249,1.02,66,6.28,5.26
