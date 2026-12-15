@@ -1,0 +1,99 @@
+{
+ "rows": [
+  {
+   "row": "Dec 2021 to Nov 2022",
+   "from": 0,
+   "to": 4.4827
+  },
+  {
+   "row": "Long tail (unmapped tags)",
+   "from": 4.4827,
+   "to": 6.5896,
+   "change": 2.1069
+  },
+  {
+   "row": "AI models & APIs",
+   "from": 6.5896,
+   "to": 7.251,
+   "change": 0.6614
+  },
+  {
+   "row": "Frontend",
+   "from": 7.251,
+   "to": 7.7616,
+   "change": 0.5106
+  },
+  {
+   "row": "Dev tooling",
+   "from": 7.7616,
+   "to": 8.1953,
+   "change": 0.4337
+  },
+  {
+   "row": "Backend",
+   "from": 8.1953,
+   "to": 8.5197,
+   "change": 0.3244
+  },
+  {
+   "row": "Databases",
+   "from": 8.5197,
+   "to": 8.7984,
+   "change": 0.2787
+  },
+  {
+   "row": "Cloud & hosting",
+   "from": 8.7984,
+   "to": 9.029,
+   "change": 0.2306
+  },
+  {
+   "row": "Languages",
+   "from": 9.029,
+   "to": 9.2401,
+   "change": 0.2111
+  },
+  {
+   "row": "Generic AI tags",
+   "from": 9.2401,
+   "to": 9.4014,
+   "change": 0.1613
+  },
+  {
+   "row": "Agent frameworks & vector DBs",
+   "from": 9.4014,
+   "to": 9.5577,
+   "change": 0.1563
+  },
+  {
+   "row": "AI coding tools",
+   "from": 9.5577,
+   "to": 9.6822,
+   "change": 0.1245
+  },
+  {
+   "row": "Other mapped",
+   "from": 9.6822,
+   "to": 9.7596,
+   "change": 0.0774
+  },
+  {
+   "row": "Design tools",
+   "from": 9.7596,
+   "to": 9.7017,
+   "change": -0.0579
+  },
+  {
+   "row": "Everything else",
+   "from": 9.7017,
+   "to": 9.7185,
+   "change": 0.0168
+  },
+  {
+   "row": "Dec 2025 to Nov 2026",
+   "from": 0,
+   "to": 9.7183
+  }
+ ],
+ "end_matches_p2": true
+}

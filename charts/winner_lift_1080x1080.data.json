@@ -1,0 +1,202 @@
+{
+ "rows": [
+  {
+   "name": "Claude",
+   "p2_lift": 1.0668,
+   "p2_ci95": [
+    0.7917,
+    1.4064
+   ],
+   "p1_lift": null,
+   "colour": "#1F1D1A",
+   "named": "1 of 50"
+  },
+  {
+   "name": "FastAPI",
+   "p2_lift": 1.046,
+   "p2_ci95": [
+    0.8227,
+    1.3112
+   ],
+   "p1_lift": 1.1316,
+   "colour": "#1F1D1A",
+   "named": "0 of 75"
+  },
+  {
+   "name": "Next.js",
+   "p2_lift": 1.033,
+   "p2_ci95": [
+    0.8263,
+    1.2758
+   ],
+   "p1_lift": 1.1274,
+   "colour": "#1F1D1A",
+   "named": "0 of 86"
+  },
+  {
+   "name": "TypeScript",
+   "p2_lift": 1.0196,
+   "p2_ci95": [
+    0.8677,
+    1.1904
+   ],
+   "p1_lift": 1.1495,
+   "colour": "#1F1D1A",
+   "named": "0 of 160"
+  },
+  {
+   "name": "Gemini",
+   "p2_lift": 1.0017,
+   "p2_ci95": [
+    0.8277,
+    1.2014
+   ],
+   "p1_lift": null,
+   "colour": "#1F1D1A",
+   "named": "17 of 116"
+  },
+  {
+   "name": "Python",
+   "p2_lift": 0.975,
+   "p2_ci95": [
+    0.8377,
+    1.1283
+   ],
+   "p1_lift": 1.0083,
+   "colour": "#1F1D1A",
+   "named": "0 of 180"
+  },
+  {
+   "name": "Vite",
+   "p2_lift": 0.9749,
+   "p2_ci95": [
+    0.757,
+    1.236
+   ],
+   "p1_lift": 1.1927,
+   "colour": "#1F1D1A",
+   "named": "0 of 68"
+  },
+  {
+   "name": "Vercel",
+   "p2_lift": 0.9643,
+   "p2_ci95": [
+    0.6949,
+    1.3034
+   ],
+   "p1_lift": 1.0531,
+   "colour": "#1F1D1A",
+   "named": "0 of 42"
+  },
+  {
+   "name": "JavaScript",
+   "p2_lift": 0.954,
+   "p2_ci95": [
+    0.8031,
+    1.1251
+   ],
+   "p1_lift": 0.9483,
+   "colour": "#1F1D1A",
+   "named": "0 of 141"
+  },
+  {
+   "name": "React",
+   "p2_lift": 0.9429,
+   "p2_ci95": [
+    0.8049,
+    1.0978
+   ],
+   "p1_lift": 1.0622,
+   "colour": "#1F1D1A",
+   "named": "0 of 166"
+  },
+  {
+   "name": "PostgreSQL",
+   "p2_lift": 0.9354,
+   "p2_ci95": [
+    0.6769,
+    1.26
+   ],
+   "p1_lift": 1.1462,
+   "colour": "#1F1D1A",
+   "named": "0 of 43"
+  },
+  {
+   "name": "Tailwind CSS",
+   "p2_lift": 0.9211,
+   "p2_ci95": [
+    0.7461,
+    1.1249
+   ],
+   "p1_lift": 1.087,
+   "colour": "#1F1D1A",
+   "named": "0 of 96"
+  },
+  {
+   "name": "Node.js",
+   "p2_lift": 0.9142,
+   "p2_ci95": [
+    0.7249,
+    1.1378
+   ],
+   "p1_lift": 1.0074,
+   "colour": "#1F1D1A",
+   "named": "0 of 80"
+  },
+  {
+   "name": "CSS",
+   "p2_lift": 0.9113,
+   "p2_ci95": [
+    0.749,
+    1.0984
+   ],
+   "p1_lift": 0.8669,
+   "colour": "#1F1D1A",
+   "named": "0 of 110"
+  },
+  {
+   "name": "HTML",
+   "p2_lift": 0.8817,
+   "p2_ci95": [
+    0.7062,
+    1.0876
+   ],
+   "p1_lift": 0.8657,
+   "colour": "#1F1D1A",
+   "named": "0 of 87"
+  },
+  {
+   "name": "GitHub",
+   "p2_lift": 0.852,
+   "p2_ci95": [
+    0.614,
+    1.1517
+   ],
+   "p1_lift": 0.9537,
+   "colour": "#1F1D1A",
+   "named": "0 of 42"
+  },
+  {
+   "name": "OpenAI",
+   "p2_lift": 0.769,
+   "p2_ci95": [
+    0.4975,
+    1.1353
+   ],
+   "p1_lift": 1.2456,
+   "colour": "#1F1D1A",
+   "named": "0 of 25"
+  },
+  {
+   "name": "OpenAI Codex",
+   "p2_lift": 0.7256,
+   "p2_ci95": [
+    0.2338,
+    1.6932
+   ],
+   "p1_lift": null,
+   "colour": "#1F1D1A",
+   "named": "0 of 5"
+  }
+ ]
+}

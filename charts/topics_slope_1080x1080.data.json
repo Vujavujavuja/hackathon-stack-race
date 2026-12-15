@@ -1,0 +1,88 @@
+{
+ "rows": [
+  {
+   "topic": "AI agent or assistant",
+   "p1_pct": 1.17,
+   "p2_pct": 22.98,
+   "colour": "#1E9E4A"
+  },
+  {
+   "topic": "Accessibility",
+   "p1_pct": 1.6,
+   "p2_pct": 2.69,
+   "colour": "#1E9E4A"
+  },
+  {
+   "topic": "Climate & sustainability",
+   "p1_pct": 5.97,
+   "p2_pct": 4.13,
+   "colour": "#D93A2F"
+  },
+  {
+   "topic": "Developer tools",
+   "p1_pct": 1.25,
+   "p2_pct": 2.86,
+   "colour": "#1E9E4A"
+  },
+  {
+   "topic": "Education & learning",
+   "p1_pct": 9.61,
+   "p2_pct": 11.26,
+   "colour": "#1E9E4A"
+  },
+  {
+   "topic": "Finance & money",
+   "p1_pct": 7.84,
+   "p2_pct": 11.66,
+   "colour": "#1E9E4A"
+  },
+  {
+   "topic": "Food & agriculture",
+   "p1_pct": 4.61,
+   "p2_pct": 4.6,
+   "colour": "#BDB7AB"
+  },
+  {
+   "topic": "Games & entertainment",
+   "p1_pct": 13.53,
+   "p2_pct": 8.45,
+   "colour": "#D93A2F"
+  },
+  {
+   "topic": "Health & medicine",
+   "p1_pct": 7.88,
+   "p2_pct": 10.37,
+   "colour": "#1E9E4A"
+  },
+  {
+   "topic": "Mental health",
+   "p1_pct": 2.65,
+   "p2_pct": 1.87,
+   "colour": "#D93A2F"
+  },
+  {
+   "topic": "Productivity & work",
+   "p1_pct": 3.23,
+   "p2_pct": 8.17,
+   "colour": "#1E9E4A"
+  },
+  {
+   "topic": "Safety & security",
+   "p1_pct": 2.95,
+   "p2_pct": 8.71,
+   "colour": "#1E9E4A"
+  },
+  {
+   "topic": "Social & community",
+   "p1_pct": 4.21,
+   "p2_pct": 3.4,
+   "colour": "#BDB7AB"
+  },
+  {
+   "topic": "Web3 & crypto",
+   "p1_pct": 15.72,
+   "p2_pct": 2.08,
+   "colour": "#D93A2F"
+  }
+ ]
+}

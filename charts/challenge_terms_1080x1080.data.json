@@ -1,0 +1,94 @@
+{
+ "rows": [
+  {
+   "term": "ai",
+   "p1_pct": 1.45,
+   "p2_pct": 17.71
+  },
+  {
+   "term": "real",
+   "p1_pct": 1.85,
+   "p2_pct": 13.9
+  },
+  {
+   "term": "biggest",
+   "p1_pct": 6.78,
+   "p2_pct": 19.02
+  },
+  {
+   "term": "hardest",
+   "p1_pct": 0.83,
+   "p2_pct": 8.59
+  },
+  {
+   "term": "designing",
+   "p1_pct": 1.57,
+   "p2_pct": 8.78
+  },
+  {
+   "term": "keeping",
+   "p1_pct": 0.5,
+   "p2_pct": 6.73
+  },
+  {
+   "term": "ensuring",
+   "p1_pct": 0.39,
+   "p2_pct": 5.68
+  },
+  {
+   "term": "required",
+   "p1_pct": 1.98,
+   "p2_pct": 8.59
+  },
+  {
+   "term": "balancing",
+   "p1_pct": 0.14,
+   "p2_pct": 5.64
+  },
+  {
+   "term": "time",
+   "p1_pct": 25.39,
+   "p2_pct": 11.92
+  },
+  {
+   "term": "learning",
+   "p1_pct": 8.37,
+   "p2_pct": 2.47
+  },
+  {
+   "term": "difficult",
+   "p1_pct": 8.96,
+   "p2_pct": 2.95
+  },
+  {
+   "term": "faced",
+   "p1_pct": 8.52,
+   "p2_pct": 2.99
+  },
+  {
+   "term": "challenging",
+   "p1_pct": 5.49,
+   "p2_pct": 1.16
+  },
+  {
+   "term": "wanted",
+   "p1_pct": 6.34,
+   "p2_pct": 1.83
+  },
+  {
+   "term": "website",
+   "p1_pct": 4.5,
+   "p2_pct": 0.6
+  },
+  {
+   "term": "learn",
+   "p1_pct": 4.48,
+   "p2_pct": 0.6
+  },
+  {
+   "term": "working",
+   "p1_pct": 7.5,
+   "p2_pct": 2.84
+  }
+ ]
+}
