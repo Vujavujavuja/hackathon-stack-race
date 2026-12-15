@@ -19,14 +19,14 @@
 canonical:
   # ------------------------------------------------------------------ LLM / model APIs
   OpenAI: {category: LLM/model API, logo: openai, aliases: [gpt-5.2, gpt-5.3, gpt-5.4, gpt-5.5, gpt-5.6, gpt-5.6-mini, gpt-5-nano, gpt-realtime, openai-realtime-api, openai-responses-api, openai, openai-api, openaiapi, open-ai, gpt, gpt-3, gpt3, gpt-3.5, gpt-3.5-turbo, gpt3.5, gpt-4, gpt4, gpt-4o, gpt4o, gpt-4o-mini, gpt-4.1, gpt-4-turbo, gpt-4-vision, gpt-5, gpt5, gpt-5-mini, gpt-5.1, gpt-oss, chatgpt, chat-gpt, chatgpt-api, dall-e, dalle, dall-e-3, dalle-3, openai-gpt, openai-gpt-4, gpt-image-1, o1, o3, o3-mini, o4-mini, openai-realtime-api, sora, openai-whisper-api, chatgpt-4]}
-  Gemini: {category: LLM/model API, logo: googlegemini, aliases: [google-genai-sdk, google-genai, genai-sdk, gemini, google-gemini, gemini-api, geminiapi, gemini-ai, gemini-pro, gemini-1.5, gemini-1.5-pro, gemini-1.5-flash, gemini-2.0, gemini-2.0-flash, gemini-2.5, gemini-2.5-pro, gemini-2.5-flash, gemini-3, gemini-3-pro, gemini-3-flash, gemini-flash, gemini-live-api, gemini-live, google-ai-studio, ai-studio, googleaistudio, google-gemini-api, gemini-nano, nano-banana, gemini-2.5-flash-image, gemini-3-pro-image, gemini-vision, bard, google-bard, palm, palm2, palm-api]}
-  Claude: {category: LLM/model API, logo: claude, aliases: [claude, anthropic, claude-api, anthropic-api, anthropic-claude, claude-ai, claude-3, claude-3.5, claude-3.5-sonnet, claude-3-opus, claude-sonnet, claude-sonnet-4, claude-sonnet-4.5, claude-opus, claude-opus-4, claude-haiku, claude-4, claude-3.7-sonnet, sonnet]}
+  Gemini: {category: LLM/model API, logo: googlegemini, aliases: [gemini-3.5-flash, gemini-3.5-pro, gemini-3-flash, gemini-3-pro, gemini-3, gemini-3.5, google-ai, google-search-grounding, google-genai-sdk, google-genai, genai-sdk, gemini, google-gemini, gemini-api, geminiapi, gemini-ai, gemini-pro, gemini-1.5, gemini-1.5-pro, gemini-1.5-flash, gemini-2.0, gemini-2.0-flash, gemini-2.5, gemini-2.5-pro, gemini-2.5-flash, gemini-3, gemini-3-pro, gemini-3-flash, gemini-flash, gemini-live-api, gemini-live, google-ai-studio, ai-studio, googleaistudio, google-gemini-api, gemini-nano, nano-banana, gemini-2.5-flash-image, gemini-3-pro-image, gemini-vision, bard, google-bard, palm, palm2, palm-api]}
+  Claude: {category: LLM/model API, logo: claude, aliases: [anthropic-claude-api, anthropic-claude, claude-opus, claude-sonnet, claude-haiku, claude, anthropic, claude-api, anthropic-api, anthropic-claude, claude-ai, claude-3, claude-3.5, claude-3.5-sonnet, claude-3-opus, claude-sonnet, claude-sonnet-4, claude-sonnet-4.5, claude-opus, claude-opus-4, claude-haiku, claude-4, claude-3.7-sonnet, sonnet]}
   Llama: {category: LLM/model API, logo: meta, aliases: [llama, llama2, llama-2, llama3, llama-3, llama-3.1, llama3.1, llama-3.2, llama3.2, llama-3.3, llama-4, llama4, meta-llama, metallama, llama-api, code-llama]}
   Ollama: {category: LLM/model API, logo: ollama, aliases: [ollama]}
   Groq: {category: LLM/model API, aliases: [groq, groq-api, groqcloud, groq-cloud]}
   Mistral: {category: LLM/model API, logo: mistralai, aliases: [mistral, mistral-ai, mistralai, mistral-api, mixtral, codestral, mistral-7b]}
   Cohere: {category: LLM/model API, aliases: [cohere, co:here, cohere-api]}
-  Hugging Face: {category: LLM/model API, logo: huggingface, aliases: [huggingface, hugging-face, huggingface-api, huggingface-transformers, hf, huggingface-hub, huggingface-spaces]}
+  Hugging Face: {category: LLM/model API, logo: huggingface, aliases: [sentence-transformers, huggingface, hugging-face, huggingface-api, huggingface-transformers, hf, huggingface-hub, huggingface-spaces]}
   Transformers (HF library): {category: LLM/model API, logo: huggingface, aliases: [transformers, transformer]}
   Replicate: {category: LLM/model API, logo: replicate, aliases: [replicate, replicate-api]}
   Perplexity: {category: LLM/model API, logo: perplexity, aliases: [perplexity, perplexity-api, perplexity-ai]}
@@ -44,7 +44,7 @@ canonical:
   Together AI: {category: LLM/model API, aliases: [together-ai, togetherai, together.ai]}
   Fireworks AI: {category: LLM/model API, aliases: [fireworks, fireworks-ai, fireworks.ai]}
   NVIDIA NIM: {category: LLM/model API, logo: nvidia, aliases: [nvidia-nim, nemotron, nvidia-nemotron]}
-  ElevenLabs: {category: LLM/model API, logo: elevenlabs, aliases: [elevenlabs, eleven-labs, elevenlabs-api, 11labs]}
+  ElevenLabs: {category: LLM/model API, logo: elevenlabs, aliases: [elevenlab, eleven-labs, elevenlabs, eleven-labs, elevenlabs-api, 11labs]}
   Whisper: {category: LLM/model API, aliases: [whisper, openai-whisper, whisper-api, faster-whisper]}
   Deepgram: {category: LLM/model API, aliases: [deepgram, deepgram-api]}
   AssemblyAI: {category: LLM/model API, aliases: [assemblyai, assembly-ai, assembly.ai, assemblyai-api]}
@@ -65,7 +65,7 @@ canonical:
   LlamaIndex: {category: agent framework, aliases: [llamaindex, llama-index, llama_index, gpt-index]}
   CrewAI: {category: agent framework, logo: crewai, aliases: [crewai, crew-ai, crew.ai]}
   AutoGen: {category: agent framework, aliases: [autogen, microsoft-autogen, ag2]}
-  MCP: {category: agent framework, logo: modelcontextprotocol, aliases: [webmcp, mcp, model-context-protocol, modelcontextprotocol, mcp-server, mcp-servers, mcp-protocol]}
+  MCP: {category: agent framework, logo: modelcontextprotocol, aliases: [model-context-protocol-(mcp, model-context-protocol-(mcp), fastmcp, mcp-server, mcp-servers, webmcp, mcp, model-context-protocol, modelcontextprotocol, mcp-server, mcp-servers, mcp-protocol]}
   Google ADK: {category: agent framework, aliases: [adk, google-adk, agent-development-kit, google-agent-development-kit]}
   OpenAI Agents SDK: {category: agent framework, logo: openai, aliases: [openai-agents-sdk, openai-agents, agents-sdk, openai-agent-sdk]}
   Vercel AI SDK: {category: agent framework, logo: vercel, aliases: [vercel-ai-sdk, ai-sdk, aisdk]}
@@ -94,7 +94,7 @@ canonical:
   # ------------------------------------------------------------------ frontend
   React: {category: frontend, logo: react, aliases: [react, reactjs, react.js, react-js, react18, react-19, react19]}
   React Native: {category: frontend, logo: react, aliases: [react-native, reactnative, react-native-expo]}
-  Next.js: {category: frontend, logo: nextdotjs, aliases: [next.js, nextjs, next-js, next, nextjs14, next.js-14, next.js-15, nextjs-15]}
+  Next.js: {category: frontend, logo: nextdotjs, aliases: [next.js-16, nextjs-16, next.js-15, next.js, nextjs, next-js, next, nextjs14, next.js-14, next.js-15, nextjs-15]}
   Vue.js: {category: frontend, logo: vuedotjs, aliases: [vue, vue.js, vuejs, vue3, vue-3, vue.js-3]}
   Nuxt: {category: frontend, logo: nuxt, aliases: [nuxt, nuxt.js, nuxtjs, nuxt3]}
   Angular: {category: frontend, logo: angular, aliases: [angular, angular.js, angularjs]}
@@ -111,7 +111,7 @@ canonical:
   DaisyUI: {category: frontend, logo: daisyui, aliases: [daisyui, daisy-ui]}
   jQuery: {category: frontend, logo: jquery, aliases: [jquery]}
   Redux: {category: frontend, logo: redux, aliases: [redux, redux-toolkit]}
-  Vite: {category: frontend, logo: vite, aliases: [vite, vitejs, vite.js]}
+  Vite: {category: frontend, group: dev tooling, logo: vite, aliases: [vite, vitejs, vite.js]}
   Three.js: {category: frontend, logo: threedotjs, aliases: [three.js, threejs, three, react-three-fiber]}
   Framer Motion: {category: frontend, logo: framer, aliases: [framer-motion, motion]}
   Chart.js: {category: frontend, logo: chartdotjs, aliases: [chart.js, chartjs]}
@@ -195,7 +195,7 @@ canonical:
   AWS Amplify: {category: cloud/hosting, logo: awsamplify, aliases: [amplify, aws-amplify]}
   Google Cloud: {category: cloud/hosting, logo: googlecloud, aliases: [google-cloud, gcp, google-cloud-platform, googlecloud, google-cloud-services, gcloud]}
   Google Cloud Run: {category: cloud/hosting, logo: googlecloud, aliases: [google-cloud-run, cloud-run, cloudrun, gcp-cloud-run]}
-  Firebase: {category: cloud/hosting, logo: firebase, aliases: [firebase, google-firebase, firebase-auth, firebase-authentication, firebase-hosting]}
+  Firebase: {category: cloud/hosting, logo: firebase, aliases: [firebase-app-check, firebase-remote-config, firebase-cloud-messaging, fcm, firebase, google-firebase, firebase-auth, firebase-authentication, firebase-hosting]}
   Azure: {category: cloud/hosting, aliases: [azure, microsoft-azure, azure-cloud]}
   Vercel: {category: cloud/hosting, logo: vercel, aliases: [vercel]}
   Netlify: {category: cloud/hosting, logo: netlify, aliases: [netlify]}
@@ -291,7 +291,7 @@ canonical:
   Jules: {category: other, group: AI coding tool, aliases: [jules, google-jules]}
 
   # ------------------------------------------------------------------ generic AI concept tags (category other)
-  AI (generic tag): {category: other, group: generic AI concept, aliases: [ai, artificial-intelligence, a.i, ai/ml, ai-ml, genai, gen-ai, generative-ai, generativeai]}
+  AI (generic tag): {category: other, group: generic AI concept, aliases: [artificial, intelligence, generative, multimodal-ai, multimodal, prompt-engineering, edge-ai, ai, artificial-intelligence, a.i, ai/ml, ai-ml, genai, gen-ai, generative-ai, generativeai]}
   LLM (generic tag): {category: other, group: generic AI concept, aliases: [llm, llms, large-language-models, large-language-model]}
   Machine learning (tag): {category: other, group: generic AI concept, aliases: [machine-learning, ml, machinelearning]}
   Deep learning (tag): {category: other, group: generic AI concept, aliases: [deep-learning, deeplearning]}
@@ -322,18 +322,18 @@ canonical:
   Kaggle: {category: other, logo: kaggle, aliases: [kaggle]}
   Pillow: {category: other, aliases: [pillow, pil]}
   Beautiful Soup: {category: other, aliases: [beautiful-soup, beautifulsoup, beautifulsoup4, bs4]}
-  Selenium: {category: other, logo: selenium, aliases: [selenium]}
+  Selenium: {category: other, group: dev tooling, logo: selenium, aliases: [selenium]}
   Teachable Machine: {category: other, aliases: [teachable-machine]}
   Tesseract: {category: other, aliases: [tesseract, pytesseract, tesseract-ocr]}
   CUDA: {category: other, logo: nvidia, aliases: [cuda]}
 
   # ------------------------------------------------------------------ dev tools, platforms, APIs (category other)
-  GitHub: {category: other, logo: github, aliases: [github, github-api, githubapi]}
-  GitHub Actions: {category: other, logo: githubactions, aliases: [github-actions]}
-  Git: {category: other, logo: git, aliases: [git]}
-  GitLab: {category: other, logo: gitlab, aliases: [gitlab]}
-  VS Code: {category: other, aliases: [vscode, visual-studio-code, visualstudiocode, vs-code]}
-  Visual Studio: {category: other, aliases: [visual-studio, visualstudio]}
+  GitHub: {category: other, group: dev tooling, logo: github, aliases: [github, github-api, githubapi]}
+  GitHub Actions: {category: other, group: dev tooling, logo: githubactions, aliases: [github-actions]}
+  Git: {category: other, group: dev tooling, logo: git, aliases: [git]}
+  GitLab: {category: other, group: dev tooling, logo: gitlab, aliases: [gitlab]}
+  VS Code: {category: other, group: dev tooling, aliases: [vscode, visual-studio-code, visualstudiocode, vs-code]}
+  Visual Studio: {category: other, group: dev tooling, aliases: [visual-studio, visualstudio]}
   Android Studio: {category: other, logo: androidstudio, aliases: [android-studio, androidstudio]}
   Xcode: {category: other, logo: xcode, aliases: [xcode]}
   IntelliJ IDEA: {category: other, logo: intellijidea, aliases: [intellij-idea, intellij]}
@@ -350,8 +350,8 @@ canonical:
   Clerk: {category: other, logo: clerk, aliases: [clerk, clerk-auth]}
   RevenueCat: {category: other, aliases: [revenuecat]}
   PropelAuth: {category: other, aliases: [propelauth]}
-  Postman: {category: other, logo: postman, aliases: [postman]}
-  npm: {category: other, logo: npm, aliases: [npm]}
+  Postman: {category: other, group: dev tooling, logo: postman, aliases: [postman]}
+  npm: {category: other, group: dev tooling, logo: npm, aliases: [npm]}
   PyPI: {category: other, logo: pypi, aliases: [python-package-index, pypi, pip]}
   Google Maps: {category: other, logo: googlemaps, aliases: [google-maps, googlemaps, google-maps-api, google-maps-platform, google-maps-javascript-api, maps-javascript-api]}
   Google Places: {category: other, logo: googlemaps, aliases: [google-places, google-places-api]}
@@ -394,19 +394,51 @@ canonical:
   Mapbox GL: {category: other, logo: mapbox, aliases: [mapbox-gl, mapbox-gl-js]}
 
   # ------------------------------------------------------------------ added after the first P2 sample
+  Webpack: {category: other, group: dev tooling, logo: webpack, aliases: [webpack]}
+  Babel: {category: other, group: dev tooling, logo: babel, aliases: [babel, babeljs]}
+  Prettier: {category: other, group: dev tooling, logo: prettier, aliases: [prettier]}
+  Cypress: {category: other, group: dev tooling, logo: cypress, aliases: [cypress, cypress.io]}
+  Yarn: {category: other, group: dev tooling, logo: yarn, aliases: [yarn]}
+  pnpm: {category: other, group: dev tooling, logo: pnpm, aliases: [pnpm]}
+  Swagger / OpenAPI: {category: other, group: dev tooling, logo: swagger, aliases: [swagger, openapi, swagger-ui, openapi-spec]}
+  Turborepo: {category: other, group: dev tooling, logo: turborepo, aliases: [turborepo, turbo-repo]}
+  Storybook: {category: other, group: dev tooling, logo: storybook, aliases: [storybook]}
+  Puppeteer: {category: other, group: dev tooling, logo: puppeteer, aliases: [puppeteer]}
+  Mocha: {category: other, group: dev tooling, logo: mocha, aliases: [mocha, mochajs]}
+  Amazon Nova: {category: LLM/model API, logo: amazonwebservices, aliases: [amazon-nova, nova, amazon-nova-2-lite, nova-act]}
+  Chrome built-in AI: {category: LLM/model API, logo: googlechrome, aliases: [chrome-built-in-ai, chrome-ai]}
+  Featherless AI: {category: LLM/model API, aliases: [featherless.ai, featherless]}
+  ONNX: {category: other, logo: onnx, aliases: [onnx, onnx-runtime, onnxruntime]}
+  GitLab Duo: {category: other, group: AI coding tool, logo: gitlab, aliases: [gitlab-duo-agent-platform, gitlab-duo]}
+  Base44: {category: other, group: AI coding tool, aliases: [base44]}
+  Figma Make: {category: other, group: AI coding tool, logo: figma, aliases: [figmamake, figma-make]}
+  TanStack Query: {category: frontend, aliases: [tanstack-query, react-query, tanstack]}
+  React Router: {category: frontend, logo: reactrouter, aliases: [react-router, react-router-dom]}
+  GSAP: {category: frontend, logo: greensock, aliases: [gsap, greensock]}
+  Tauri: {category: frontend, logo: tauri, aliases: [tauri]}
+  Capacitor: {category: frontend, logo: capacitor, aliases: [capacitor, capacitorjs]}
+  Astro: {category: frontend, logo: astro, aliases: [astro]}
+  LiveKit: {category: backend framework, aliases: [livekit]}
+  Celery: {category: backend framework, logo: celery, aliases: [celery]}
+  PostHog: {category: other, logo: posthog, aliases: [posthog]}
+  Resend: {category: other, logo: resend, aliases: [resend]}
+  Upstash: {category: database, logo: upstash, aliases: [upstash]}
+  ClickHouse: {category: database, logo: clickhouse, aliases: [clickhouse]}
+  Alembic: {category: database, aliases: [alembic]}
+  HTTPX: {category: other, aliases: [httpx]}
   Firebase AI Logic: {category: LLM/model API, logo: firebase, aliases: [firebase-ai-logic, vertex-ai-in-firebase]}
   Nebius AI: {category: LLM/model API, aliases: [nebius, nebius-token-factory, nebius-ai-studio, nebius-ai]}
   llama.cpp: {category: LLM/model API, aliases: [llama.cpp, llamacpp]}
   Tavily: {category: agent framework, aliases: [tavily, tavily-api]}
   Strands Agents: {category: agent framework, aliases: [strands-agents-sdk, strands-agents, strands, aws-strands]}
-  Vitest: {category: other, logo: vitest, aliases: [vitest]}
-  Jest: {category: other, logo: jest, aliases: [jest]}
-  Pytest: {category: other, logo: pytest, aliases: [pytest]}
-  Playwright: {category: other, aliases: [playwright]}
-  ESLint: {category: other, logo: eslint, aliases: [eslint]}
-  PostCSS: {category: frontend, logo: postcss, aliases: [postcss]}
-  Zod: {category: other, logo: zod, aliases: [zod]}
-  Pydantic: {category: other, logo: pydantic, aliases: [pydantic]}
+  Vitest: {category: other, group: dev tooling, logo: vitest, aliases: [vitest]}
+  Jest: {category: other, group: dev tooling, logo: jest, aliases: [jest]}
+  Pytest: {category: other, group: dev tooling, logo: pytest, aliases: [pytest]}
+  Playwright: {category: other, group: dev tooling, aliases: [playwright]}
+  ESLint: {category: other, group: dev tooling, logo: eslint, aliases: [eslint]}
+  PostCSS: {category: frontend, group: dev tooling, logo: postcss, aliases: [postcss]}
+  Zod: {category: other, group: dev tooling, logo: zod, aliases: [zod]}
+  Pydantic: {category: other, group: dev tooling, logo: pydantic, aliases: [pydantic]}
   Uvicorn: {category: backend framework, aliases: [uvicorn]}
   Gunicorn: {category: backend framework, logo: gunicorn, aliases: [gunicorn]}
   Fastify: {category: backend framework, logo: fastify, aliases: [fastify]}
@@ -419,7 +451,7 @@ canonical:
   Lucide: {category: design tool, logo: lucide, aliases: [lucide, lucide-react, lucide-icons]}
   Sentry: {category: cloud/hosting, logo: sentry, aliases: [sentry]}
   OpenTelemetry: {category: other, logo: opentelemetry, aliases: [opentelemetry, otel]}
-  PayPal: {category: other, logo: paypal, aliases: [paypal, paypal-api]}
+  PayPal: {category: other, logo: paypal, aliases: [paypal-webhooks, paypal-orders-api, paypal-sandbox, paypal-orders-v2, paypal-agent-toolkit, paypal-payouts, paypal-rest-api, paypal-invoicing-api, paypal-js-sdk, paypal, paypal-api]}
   Devvit (Reddit): {category: other, logo: reddit, aliases: [devvit, reddit-devvit]}
 
   # ------------------------------------------------------------------ generic non-AI tags (category other)
@@ -478,6 +510,9 @@ canonical:
 # Pairs flagged by verify's near-duplicate check among the top 150 canonical tags, reviewed
 # by hand and confirmed to be different technologies (kept apart on purpose).
 not_duplicates:
+  - [Google Cloud, Google Cloud Run]
+  - [Cloud (tag), Google Cloud Run]
+  - [Vite, Vitest]
   - [JavaScript, Java]
   - [React, React Native]
   - [Google Cloud, Cloud (tag)]
