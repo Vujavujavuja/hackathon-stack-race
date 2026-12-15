@@ -36,6 +36,108 @@ def _items(rows, kind: str) -> str:
     return "\n".join(out) + "\n"
 
 
+def _f2(x) -> str:
+    return "n/a" if x is None else f"{x:.2f}"
+
+
+def _lift_ci(c) -> str:
+    return "n/a" if c is None else f"{c[0]:.2f} to {c[1]:.2f}"
+
+
+def render_extras(e: dict, w: dict) -> list[str]:
+    L = []
+    a = L.append
+    s = e["stack"]
+    m = s["mean_technologies"]
+    inc = m["P2"] - m["P1"]
+    a("## Stack size: where the extra technologies come from\n")
+    a(f"Mean distinct technologies (canonical tags, after alias mapping) per tagged project: {m['P1']:.2f} in P1, "
+      f"{m['P2']:.2f} in P2 (+{inc:.2f}). Each technology is counted in one bucket: its `group` in `aliases.yaml` "
+      "if it has one (AI coding tool, generic AI concept, dev tooling), otherwise its category. Unmapped tags have "
+      "no entry in `aliases.yaml`. Table: `data/stack_buckets.csv`; chart: `charts/stack_waterfall_*`.\n")
+    a("| Bucket | P1 mean per project | P2 mean per project | Change | Share of the increase |")
+    a("|---|---:|---:|---:|---:|")
+    for b in s["buckets"]:
+        a(f"| {b['bucket']} | {b['p1_mean']:.2f} | {b['p2_mean']:.2f} | {b['change']:+.2f} | "
+          f"{100 * b['change'] / inc if inc else 0:.1f}% |")
+    a("")
+    t = s["template_stack_pct"]
+    ct = s["p2_ai_coding_tool"]
+    a(f"- Projects tagging all of {', '.join(s['template_stack'])}: {_pct(t['P1'])} in P1, {_pct(t['P2'])} in P2.")
+    a(f"- P2 projects tagging an AI coding tool: {_n(ct['projects'])}; median raw tags {ct['median_tags_raw_with']} "
+      f"for them and {ct['median_tags_raw_without']} for other P2 projects.\n")
+
+    x = e["winners"]
+    a("## What wins: technologies among winners, within the same hackathons\n")
+    a("Population: tagged projects from hackathons with at least one winning project in the data. For each "
+      "technology, `lift = winners using it / expected winners`. Expected winners come from a multiplicative "
+      "model, hackathon x number of tags (bands " + ", ".join(f"{lo}-{hi}" if hi < 10 ** 5 else f"{lo}+" for lo, hi in x["tag_bands"])
+      + "), fitted by iterative proportional fitting in each window: a technology is compared with projects in "
+      "the same hackathons that list a similar number of tags. Lift 1 = wins as often as expected. "
+      "`hackathon only` uses each hackathon's win rate without the tag-count adjustment. 95% CI: Byar's "
+      f"approximation to the exact Poisson interval. Shown: the {len(x['rows'])} technologies used by most P2 projects among those "
+      f"with at least {x['min_projects']} projects and {x['min_expected']:.0f} expected wins. `Named prize` = winning "
+      "projects whose prize name contains the technology's name or an alias (for example \"Best Use of Gemini\"). "
+      "Table: `data/winner_lift.csv`; chart: `charts/winner_lift_*`.\n")
+    a("| | P1 | P2 |\n|---|---:|---:|")
+    pop = x["population"]
+    a(f"| Projects | {_n(pop['P1']['projects'])} | {_n(pop['P2']['projects'])} |")
+    a(f"| Winning projects | {_n(pop['P1']['winners'])} | {_n(pop['P2']['winners'])} |")
+    a(f"| Hackathons | {_n(pop['P1']['hackathons'])} | {_n(pop['P2']['hackathons'])} |")
+    md = x["median_tags_raw"]
+    a(f"| Median raw tags, winners / other projects | {md['P1']['winners']} / {md['P1']['others']} | "
+      f"{md['P2']['winners']} / {md['P2']['others']} |\n")
+    a("| Technology | P2 projects | P2 wins | P2 expected | P2 lift | 95% CI | P2 lift, hackathon only | "
+      "P2 wins from a named prize | P1 lift | P1 lift, hackathon only |")
+    a("|---|---:|---:|---:|---:|---|---:|---:|---:|---:|")
+    for r in x["rows"]:
+        a(f"| {r['canonical']} | {_n(r['p2_projects'])} | {_n(r['p2_winners'])} | {r['p2_expected']:.1f} | "
+          f"{_f2(r['p2_lift'])} | {_lift_ci(r['p2_ci95'])} | {_f2(r['p2_lift_hackathon_only'])} | "
+          f"{_n(r['p2_named_prize_wins'])} | {_f2(r['p1_lift'])} | {_f2(r['p1_lift_hackathon_only'])} |")
+    a("")
+
+    tp = e["topics"]
+    rl = tp["rules"]
+    tc = tp["cuts"]
+    names = list(tc["all"]["P1"]["topics"])
+    a("## What projects are about: topics in write-ups\n")
+    a(f"Keyword rules in `topics.yaml`: a project gets a topic when its title plus the first {rl['lead_words']} words "
+      f"of its write-up (template headings removed) contain at least {rl['min_hits']} matches of the topic's patterns. "
+      f"Only the opening is used because P2 write-ups are longer: median {tc['all']['P2']['median_words']:.0f} words "
+      f"against {tc['all']['P1']['median_words']:.0f} in P1. Write-ups under {rl['min_words']} words are excluded. "
+      "A project can have several topics. Table: `data/topics.csv`; chart: `charts/topics_slope_*`.\n")
+    a("| Topic | P1 all | P2 all | Change (pp) | P1 winners | P2 winners | P1 AI-mentioning excluded | P2 AI-mentioning excluded |")
+    a("|---|---:|---:|---:|---:|---:|---:|---:|")
+    for n_ in names:
+        v = {(c, p): tc[c][p]["topics"][n_]["pct"] for c in tc for p in ("P1", "P2")}
+        label = f"{n_} (project type)" if n_ in tp["types"] else n_
+        a(f"| {label} | {_pct(v[('all', 'P1')])} | {_pct(v[('all', 'P2')])} | "
+          f"{v[('all', 'P2')] - v[('all', 'P1')]:+.1f} | {_pct(v[('winners', 'P1')])} | {_pct(v[('winners', 'P2')])} | "
+          f"{_pct(v[('no_ai_sponsor', 'P1')])} | {_pct(v[('no_ai_sponsor', 'P2')])} |")
+    a("")
+    a("| Write-ups counted | " + " | ".join(f"{CUT_TITLES[c]} {p}: {_n(tc[c][p]['writeups'])}"
+                                        for c in tc for p in ("P1", "P2")) + " |")
+    a("|" + "---|" * (1 + 2 * len(tc)) + "\n")
+
+    ch = e["challenges"]
+    a("## \"Challenges we ran into\": words that rose and fell\n")
+    a(f"Sections under the template heading \"Challenges we ran into\" with at least {ch['min_words']} words: "
+      f"{_n(ch['sections']['P1'])} in P1, {_n(ch['sections']['P2'])} in P2. Only the first {ch['min_words']} words "
+      "of each are used, so sections are the same length in both windows. Terms are words and two-word terms "
+      f"without stopwords (`topics.yaml`) in at least {ch['min_docs']} sections; {_n(ch['terms_scored'])} were scored. "
+      "Ranking: weighted log-odds ratio with an informative Dirichlet prior (Monroe, Colaresi and Quinn 2008; "
+      f"prior strength {ch['alpha0']:.0f}), on the share of sections containing the term. A word is shown as a "
+      "two-word term when that term accounts for at least half its uses. Table: `data/challenge_terms.csv`; "
+      "chart: `charts/challenge_terms_*`.\n")
+    for kind, title in (("rising", "More frequent in P2"), ("falling", "Less frequent in P2")):
+        a(f"### {title}\n")
+        a("| Term | P1 share of sections | P2 share of sections | z |\n|---|---:|---:|---:|")
+        for r in ch[kind]:
+            a(f"| {r['term']} | {r['p1_pct']:.2f}% | {r['p2_pct']:.2f}% | {r['z']:+.1f} |")
+        a("")
+    return L
+
+
 def render(f: dict) -> str:
     w = f["windows"]
     d = f["data"]
@@ -130,6 +232,8 @@ def render(f: dict) -> str:
     a(f"- Technologies whose status (up / down / same / NEW / DROPPED) differs between the two cuts: {b['status_changed']}.")
     a(f"- Risers in both top-10 riser lists: {', '.join(b['risers_in_both_top10']) or 'none'}.\n")
 
+    L.extend(render_extras(f["extras"], w))
+
     a("## Context (external, not derived from this dataset)\n")
     a("Devpost's AI Trends Report 2026 (https://info.devpost.com/guides/ai-trends-report) reports that 1 in 4 "
       "community hackathon submissions and 1 in 10 enterprise submissions are now agents, and that enterprise "
@@ -152,6 +256,9 @@ def render(f: dict) -> str:
     a(f"- {_pct(d['unmapped_tag_rows_pct'])} of tag rows have no entry in `aliases.yaml` and are grouped only by "
       "punctuation-insensitive spelling; the top 300 are listed in `unmapped_tags.csv`.")
     a(f"- Projects whose URL appears in both windows are counted once, in P2 ({_n(d['cross_window_duplicates'])} such URLs).")
+    a("- Topics come from keyword rules (`topics.yaml`), not from reading each write-up. They favour precision: "
+      "a project whose opening does not name its subject at least twice gets no topic.")
+    a("- Winner lift in P2 rests on the winners in the crawled sample; most P2 technologies have wide intervals.")
     a("- Devpost's Terms of Service (Section 4) prohibit automated scraping of the site; the P2 data was scraped at "
       "the repository owner's direction (see README).")
     return "\n".join(L) + "\n"
