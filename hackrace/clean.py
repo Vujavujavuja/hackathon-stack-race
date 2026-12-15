@@ -21,13 +21,14 @@ import re
 import duckdb
 import pandas as pd
 
-from .config import DB_PATH, ROOT, window_of
+from .config import DB_PATH, ROOT, WRITEUPS_DB, window_of
 from .fetch import HF_PARQUET, hf_hackathons
 from .http import Fetcher
 from .parse import (host_slug, parse_hackathon_page, parse_listing_item, parse_period_end,
                     parse_project)
 from .scrape import _load
 from .tags import compact, norm, resolve
+from .text import challenge_terms, lead, n_words, rules, split_writeup, topics_of
 
 log = logging.getLogger("hackrace.clean")
 
@@ -115,7 +116,7 @@ def build_hf_projects(f: Fetcher, hacks: dict[int, dict]) -> list[dict]:
     con.executemany("INSERT INTO w VALUES (?)", [(i,) for i in p1_ids])
     df = con.sql(f"""
         WITH n AS (SELECT project_link, count(DISTINCT hackathon_id) n_hacks FROM '{HF_PARQUET}' GROUP BY 1)
-        SELECT p.hackathon_id, p.project_link, p.title, p.team_members, p.prize, p.tags, n.n_hacks
+        SELECT p.hackathon_id, p.project_link, p.title, p.team_members, p.prize, p.tags, p.full_desc, n.n_hacks
         FROM '{HF_PARQUET}' p JOIN w ON p.hackathon_id = w.id JOIN n USING (project_link)""").df()
     out = []
     for url, g in df.groupby("project_link", sort=False):
@@ -141,7 +142,7 @@ def build_hf_projects(f: Fetcher, hacks: dict[int, dict]) -> list[dict]:
             "team_size": len(_lit(first["team_members"])) or None,
             "tags_raw": _lit(first["tags"]), "prize_raw": prizes, "is_winner": bool(prizes),
             "prize_source": prize_source, "source": "hf",
-            "submissions": [h for h, _ in subs],
+            "submissions": [h for h, _ in subs], "writeup": first["full_desc"] or "",
         })
     return out
 
@@ -185,7 +186,7 @@ def build_scraped_projects(f: Fetcher, hacks: dict[int, dict]) -> tuple[list[dic
             "project_url": url, "title": p["title"], "hackathon_id": hid,
             "team_size": p["team_size"] or None, "tags_raw": p["tags"], "prize_raw": prizes,
             "is_winner": bool(prizes), "prize_source": "page", "source": "scrape",
-            "submissions": hids,
+            "submissions": hids, "writeup": p["writeup"],
         })
     return out, dict(stats)
 
@@ -256,6 +257,8 @@ def run() -> None:
     con.execute("""CREATE TABLE tags AS SELECT project_url, period, source, tag_raw, tag_norm,
         canonical, category, mapped FROM tdf""")
 
+    build_text_tables(con, projects)
+
     cov = _load("p1_coverage.json", {})
     progress = _load("gallery_progress.json", {})
     meta = {
@@ -271,6 +274,43 @@ def run() -> None:
     write_unmapped(tag_rows)
     log.info("wrote %s: %s", DB_PATH, {k: len(v) for k, v in
              {"hackathons": hacks, "projects": projects, "tags": tag_rows}.items()})
+
+
+def build_text_tables(con, projects: list[dict]) -> None:
+    """Write-ups: full text to WRITEUPS_DB (not committed); per-project features and
+    challenge-term document counts to the main database."""
+    r = rules()
+    text_rows, feat_rows = [], []
+    term_docs: dict[tuple[str, str], int] = collections.Counter()
+    for p in projects:
+        body, chal = split_writeup(p.get("writeup"))
+        nw, nc = n_words(body), n_words(chal)
+        text_rows.append((p["project_url"], p["period"], p["title"], body, chal))
+        feat_rows.append({"project_url": p["project_url"], "period": p["period"], "n_words": nw,
+                          "n_challenge_words": nc, "topics": topics_of(p["title"], body)})
+        if nc >= r["challenge_min_words"]:
+            for t in challenge_terms(lead(chal, r["challenge_lead_words"])):
+                term_docs[(p["period"], t)] += 1
+    WRITEUPS_DB.unlink(missing_ok=True)
+    wc = duckdb.connect(str(WRITEUPS_DB))
+    wc.execute("CREATE TABLE writeups(project_url VARCHAR PRIMARY KEY, period VARCHAR, title VARCHAR, "
+               "body VARCHAR, challenges VARCHAR)")
+    wc.register("wdf", pd.DataFrame(text_rows, columns=["project_url", "period", "title", "body", "challenges"]))
+    wc.execute("INSERT INTO writeups SELECT * FROM wdf")
+    wc.close()
+    fdf = pd.DataFrame(feat_rows)
+    con.register("fdf", fdf)
+    con.execute("""CREATE TABLE project_text AS SELECT project_url, period, n_words::INTEGER AS n_words,
+        n_challenge_words::INTEGER AS n_challenge_words, topics::VARCHAR[] AS topics FROM fdf ORDER BY project_url""")
+    total = collections.Counter()
+    for (_, t), v in term_docs.items():
+        total[t] += v
+    # keep every period's count for terms in at least 10 challenge sections overall
+    tdf = pd.DataFrame([{"period": k[0], "term": k[1], "docs": v} for k, v in term_docs.items() if total[k[1]] >= 10])
+    con.register("ctdf", tdf)
+    con.execute("CREATE TABLE challenge_terms AS SELECT period, term, docs::INTEGER AS docs FROM ctdf ORDER BY 1, 2")
+    log.info("write-ups: %d projects, %d with topics, %d challenge terms",
+             len(feat_rows), sum(bool(f["topics"]) for f in feat_rows), len(tdf))
 
 
 def write_unmapped(tag_rows: list[dict], top: int = 300) -> None:
