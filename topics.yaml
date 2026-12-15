@@ -1,0 +1,48 @@
+# Topic rules for project write-ups (title + write-up body, Devpost template headings removed).
+# A project is assigned a topic when its title plus the first `lead_words` words of its write-up contain at least `min_hits` matches of that
+# topic's patterns, counted case-insensitively at word boundaries. Patterns are RE2/Python
+# regex fragments without capturing groups (both engines evaluate them: analyze in Python,
+# verify in DuckDB). A project can have several topics or none.
+min_hits: 2
+min_words: 30          # write-ups shorter than this are excluded from topic shares
+lead_words: 200        # only the title and the first 200 words are matched (length-neutral)
+
+topics:
+  Health & medicine: ['health', 'healthcare', 'medical', 'medicine', 'patients?', 'doctors?', 'hospitals?', 'clinics?', 'clinical', 'symptoms?', 'diagnos\w*', 'diseases?', 'nurses?', 'medications?', 'prescriptions?', 'wellness', 'fitness', 'nutrition']
+  Mental health: ['mental health', 'anxiety', 'depression', 'stress', 'therapy', 'therapists?', 'mindfulness', 'loneliness', 'burnout', 'emotional wellbeing', 'wellbeing', 'well-being']
+  Education & learning: ['students?', 'teachers?', 'education\w*', 'classrooms?', 'tutor\w*', 'quiz\w*', 'lessons?', 'curriculum', 'homework', 'exams?', 'flashcards?', 'studying', 'learners?']
+  Climate & sustainability: ['climate', 'sustainab\w*', 'carbon', 'emissions?', 'recycl\w*', 'waste', 'renewable', 'solar', 'environmental', 'pollution', 'eco-friendly', 'footprint']
+  Finance & money: ['financ\w*', 'budget\w*', 'invest\w*', 'banks?', 'banking', 'money', 'expenses?', 'savings', 'loans?', 'payments?', 'taxes']
+  Web3 & crypto: ['blockchain', 'crypto\w*', 'nfts?', 'smart contracts?', 'defi', 'ethereum', 'solana', 'web3', 'dao', 'decentralized', 'wallets?']
+  Accessibility: ['accessib\w*', 'blind', 'visually impaired', 'deaf', 'disabilit\w*', 'sign language', 'screen readers?', 'wheelchairs?', 'dyslexi\w*', 'neurodivergent']
+  Productivity & work: ['productivity', 'workflows?', 'calendars?', 'meetings?', 'to-do', 'todo', 'deadlines?', 'emails?', 'scheduling', 'task management']
+  Developer tools: ['developers?', 'codebases?', 'code review', 'pull requests?', 'devops', 'ci/cd', 'code generation', 'unit tests?', 'linters?']
+  Games & entertainment: ['games?', 'gameplay', 'players?', 'multiplayer', 'arcade', 'music', 'songs?', 'movies?', 'anime']
+  Social & community: ['community', 'communities', 'volunteer\w*', 'nonprofits?', 'non-profits?', 'social good', 'neighbou?rs?', 'local businesses']
+  Safety & security: ['security', 'cybersecurity', 'safety', 'fraud', 'scams?', 'phishing', 'privacy', 'emergency', 'emergencies', 'disasters?', 'crime']
+  Food & agriculture: ['food', 'recipes?', 'meals?', 'cooking', 'farm\w*', 'agricultur\w*', 'crops?', 'grocer\w*']
+
+# Project type, reported separately from topics.
+types:
+  AI agent or assistant: ['agents?', 'agentic', 'chatbots?', 'assistants?', 'copilots?', 'autonomous', 'multi-agent']
+
+# "Challenges we ran into" terms: words and two-word terms in the first 40 words of sections with at least
+# 40 words; stopwords below are left out (tokens are [a-z][a-z0-9]+ after lowercasing).
+challenge_min_words: 40   # sections shorter than this are left out of term counts
+challenge_lead_words: 40  # and only the first 40 words of each are used (equal length in both windows)
+stopwords: [
+  'a', 'about', 'after', 'again', 'all', 'also', 'an', 'and', 'any', 'are', 'as', 'at', 'be', 'because',
+  'been', 'before', 'being', 'between', 'both', 'but', 'by', 'can', 'could', 'did', 'do', 'does', 'doing',
+  'during', 'each', 'even', 'every', 'few', 'for', 'from', 'further', 'get', 'got', 'had', 'has', 'have',
+  'having', 'he', 'her', 'here', 'him', 'his', 'how', 'however', 'i', 'if', 'in', 'into', 'is', 'it', 'its',
+  'itself', 'just', 'lot', 'lots', 'made', 'make', 'making', 'many', 'me', 'more', 'most', 'much', 'my',
+  'myself', 'new', 'no', 'nor', 'not', 'of', 'off', 'on', 'once', 'one', 'only', 'or', 'other', 'our',
+  'ours', 'ourselves', 'out', 'over', 'own', 'quite', 'really', 'same', 'she', 'should', 'so', 'some',
+  'such', 'than', 'that', 'the', 'their', 'them', 'then', 'there', 'these', 'they', 'this', 'those',
+  'through', 'to', 'too', 'two', 'under', 'up', 'us', 'use', 'used', 'using', 'very', 'was', 'way', 'we',
+  'well', 'were', 'what', 'when', 'where', 'which', 'while', 'who', 'why', 'will', 'with', 'would', 'you',
+  'your', 're', 've', 'll', 'don', 'didn', 'wasn', 'weren', 'couldn', 'wouldn', 'isn', 'aren', 'doesn',
+  'hadn', 'hasn', 'haven', 'won', 'shouldn', 'also', 'since', 'still', 'like', 'able', 'first',
+  'team', 'project', 'challenge', 'challenges', 'ran', 'into', 'some', 'sure', 'things', 'thing', 'which',
+  'try', 'tried', 'trying', 'take', 'took', 'way', 'ways', 'ensure', 'especially', 'various', 'overall',
+  'within', 'without', 'across', 'around', 'along', 'another', 'us', 'its', 'etc', 'eg', 'ie']

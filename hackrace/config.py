@@ -10,6 +10,7 @@ HF_DIR = RAW / "hf"
 CACHE = RAW / "cache"          # raw HTTP responses, gzip, one file per URL
 LOGS = ROOT / "logs"
 DB_PATH = DATA / "hackrace.duckdb"
+WRITEUPS_DB = DATA / "writeups.duckdb"   # full write-up text; rebuilt by clean, not committed
 CHARTS = ROOT / "charts"
 ASSETS = ROOT / "assets"
 ALIASES = ROOT / "aliases.yaml"
