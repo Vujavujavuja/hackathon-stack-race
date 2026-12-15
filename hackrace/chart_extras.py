@@ -357,3 +357,41 @@ def run() -> None:
         for W, H in SIZES:
             fig, data = fn(e, W, H)
             save(fig, CHARTS / f"{name}_{W}x{H}", data)
+    topics_paper(e)
+
+
+# --------------------------------------------------------------------------- plain figure
+def topics_paper(e) -> dict:
+    """Plain matplotlib figure of the topic shares: paired dots with 95% Wilson CIs, no house
+    style, headline or footer. Written as PNG (300 dpi), SVG and PDF."""
+    c = e["topics"]["cuts"]["all"]
+    types = set(e["topics"]["types"])
+    names = sorted(c["P2"]["topics"], key=lambda n: c["P2"]["topics"][n]["pct"])
+    with plt.rc_context({"font.family": "serif", "font.serif": ["DejaVu Serif"], "font.size": 9,
+                         "axes.spines.top": False, "axes.spines.right": False, "svg.fonttype": "none"}):
+        fig, ax = plt.subplots(figsize=(6.5, 4.6))
+        y = list(range(len(names)))
+        for per, off, kw in (("P1", -0.15, dict(color="0.55", marker="o", mfc="white", label=f"{P1_LABEL} (n = {c['P1']['writeups']:,})")),
+                             ("P2", 0.15, dict(color="black", marker="o", label=f"{P2_LABEL} (n = {c['P2']['writeups']:,})"))):
+            t = c[per]["topics"]
+            pct = [t[n]["pct"] for n in names]
+            err = [[p - t[n]["ci95"][0] for n, p in zip(names, pct)], [t[n]["ci95"][1] - p for n, p in zip(names, pct)]]
+            ax.errorbar(pct, [v + off for v in y], xerr=err, ls="none", ms=4.5, capsize=2, elinewidth=0.8, **kw)
+        for i, n in enumerate(names):
+            ax.plot([c["P1"]["topics"][n]["pct"], c["P2"]["topics"][n]["pct"]], [i - 0.15, i + 0.15],
+                    color="0.8", lw=0.6, zorder=0)
+        ax.set_yticks(y, [n + (" (project type)" if n in types else "") for n in names])
+        ax.set_xlabel("Share of project write-ups (%)")
+        ax.set_xlim(0, None)
+        ax.grid(axis="x", color="0.92", lw=0.6)
+        ax.set_axisbelow(True)
+        ax.legend(frameon=False, loc="lower right", fontsize=8)
+        fig.tight_layout()
+        stem = CHARTS / "topics_paper"
+        for ext, kw in ((".png", {"dpi": 300}), (".svg", {}), (".pdf", {})):
+            fig.savefig(stem.with_suffix(ext), **kw)
+        plt.close(fig)
+    data = {"rows": [{"topic": n, "p1_pct": c["P1"]["topics"][n]["pct"], "p2_pct": c["P2"]["topics"][n]["pct"]}
+                     for n in names]}
+    stem.with_suffix(".data.json").write_text(json.dumps(data, indent=1))
+    return data

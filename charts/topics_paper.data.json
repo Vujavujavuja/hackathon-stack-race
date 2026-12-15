@@ -1,0 +1,74 @@
+{
+ "rows": [
+  {
+   "topic": "Mental health",
+   "p1_pct": 2.65,
+   "p2_pct": 1.87
+  },
+  {
+   "topic": "Web3 & crypto",
+   "p1_pct": 15.72,
+   "p2_pct": 2.08
+  },
+  {
+   "topic": "Accessibility",
+   "p1_pct": 1.6,
+   "p2_pct": 2.69
+  },
+  {
+   "topic": "Developer tools",
+   "p1_pct": 1.25,
+   "p2_pct": 2.86
+  },
+  {
+   "topic": "Social & community",
+   "p1_pct": 4.21,
+   "p2_pct": 3.4
+  },
+  {
+   "topic": "Climate & sustainability",
+   "p1_pct": 5.97,
+   "p2_pct": 4.13
+  },
+  {
+   "topic": "Food & agriculture",
+   "p1_pct": 4.61,
+   "p2_pct": 4.6
+  },
+  {
+   "topic": "Productivity & work",
+   "p1_pct": 3.23,
+   "p2_pct": 8.17
+  },
+  {
+   "topic": "Games & entertainment",
+   "p1_pct": 13.53,
+   "p2_pct": 8.45
+  },
+  {
+   "topic": "Safety & security",
+   "p1_pct": 2.95,
+   "p2_pct": 8.71
+  },
+  {
+   "topic": "Health & medicine",
+   "p1_pct": 7.88,
+   "p2_pct": 10.37
+  },
+  {
+   "topic": "Education & learning",
+   "p1_pct": 9.61,
+   "p2_pct": 11.26
+  },
+  {
+   "topic": "Finance & money",
+   "p1_pct": 7.84,
+   "p2_pct": 11.66
+  },
+  {
+   "topic": "AI agent or assistant",
+   "p1_pct": 1.17,
+   "p2_pct": 22.98
+  }
+ ]
+}
