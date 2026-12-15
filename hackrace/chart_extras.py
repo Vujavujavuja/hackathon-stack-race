@@ -391,7 +391,7 @@ def topics_paper(e) -> dict:
             ax.text(1.04, yb, f"{b:.1f}  {label}", ha="left", va="center", fontsize=8, color="black" if col != "0.65" else "0.45")
         ax.set_xlim(-0.75, 1.75)
         ax.set_ylim(min(la + lb + [0]) - gap, ytop * 1.03)
-        ax.set_xticks([0, 1], [f"{P1_LABEL}\n(n = {c['P1']['writeups']:,})", f"{P2_LABEL}\n(n = {c['P2']['writeups']:,})"])
+        ax.set_xticks([0, 1], [P1_LABEL, P2_LABEL])
         ax.spines["bottom"].set_bounds(0, 1)
         ax.spines["left"].set_visible(False)
         ax.set_yticks([])
