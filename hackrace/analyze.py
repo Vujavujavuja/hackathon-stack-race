@@ -200,6 +200,10 @@ def compute(con) -> tuple[dict, dict[str, pd.DataFrame]]:
         "llm_api_pct_P1_all": figs["cuts"]["all"]["P1"]["llm_api_pct"],
         "llm_api_pct_P1_no_ai": figs["cuts"]["no_ai_sponsor"]["P1"]["llm_api_pct"],
     }
+    from . import extras
+    top_names = tables["all"].dropna(subset=["p2_rank"]).sort_values("p2_rank").canonical.head(60).tolist()
+    figs["extras"], extra_tables = extras.compute(con, CUT_FILTER, top_names)
+    tables |= extra_tables
     meta = dict(con.execute("SELECT key, value FROM meta").fetchall())
     figs["data"] = {
         "p1_coverage": json.loads(meta["p1_coverage"]),
@@ -223,8 +227,8 @@ def run() -> None:
     from .report import render
     con = duckdb.connect(str(DB_PATH), read_only=True)
     figs, tables = compute(con)
-    for cut, df in tables.items():
-        df.to_csv(DATA / f"rankings_{cut}.csv", index=False)
+    for name, df in tables.items():
+        df.to_csv(DATA / (f"rankings_{name}.csv" if name in CUTS else f"{name}.csv"), index=False)
     FIGURES.write_text(json.dumps(figs, indent=1, default=str))
     (ROOT / "findings.md").write_text(render(figs))
     log.info("wrote rankings, %s and findings.md", FIGURES.name)
