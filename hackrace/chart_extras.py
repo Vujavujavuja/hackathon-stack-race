@@ -361,9 +361,13 @@ def run() -> None:
 
 
 # --------------------------------------------------------------------------- plain figure
+PAPER_HIGHLIGHT = ["AI agent or assistant", "Web3 & crypto", "Games & entertainment"]
+
+
 def topics_paper(e) -> dict:
     """Plain matplotlib slope chart of topic shares, P1 -> P2: no house style or headline;
-    a one-line source note. Blue = rose, red = fell, grey = 95% CIs overlap. PNG (300 dpi), SVG and PDF."""
+    a one-line source note. Only PAPER_HIGHLIGHT is coloured and labelled (blue = rose,
+    red = fell); every other topic is a thin unlabelled grey line. PNG (300 dpi), SVG, PDF."""
     c = e["topics"]["cuts"]["all"]
     names = list(c["P1"]["topics"])
     with plt.rc_context({"font.family": "serif", "font.serif": ["DejaVu Serif"], "font.size": 9,
@@ -371,32 +375,30 @@ def topics_paper(e) -> dict:
         fig, ax = plt.subplots(figsize=(6.5, 6.0))
         vmax = max(c[p]["topics"][n]["pct"] for p in ("P1", "P2") for n in names)
         ytop = math.ceil(vmax / 5) * 5
-        gap = ytop * 0.028
-        rows = []
-        for n in names:
-            a, b = c["P1"]["topics"][n], c["P2"]["topics"][n]
-            col = "tab:blue" if b["ci95"][0] > a["ci95"][1] else "tab:red" if b["ci95"][1] < a["ci95"][0] else "0.65"
-            rows.append((n, a["pct"], b["pct"], col))
-        floor = -3 * gap
-        la = spread([r[1] for r in rows], gap, floor, ytop)
-        lb = spread([r[2] for r in rows], gap, floor, ytop)
-        for (n, a, b, col), ya, yb in zip(rows, la, lb):
-            label = n
-            ax.plot([0, 1], [a, b], color=col, lw=1.4, marker="o", ms=3.5)
-            for x0, x1, v, yl in ((0, -0.035, a, ya), (1, 1.035, b, yb)):     # leader to a shifted label
-                if abs(yl - v) > gap * 0.3:
-                    ax.plot([x0, x1], [v, yl], color="0.75", lw=0.5)
-            ax.text(-0.04, ya, f"{label}  {a:.1f}", ha="right", va="center", fontsize=8, color="black" if col != "0.65" else "0.45")
-            ax.text(1.04, yb, f"{b:.1f}  {label}", ha="left", va="center", fontsize=8, color="black" if col != "0.65" else "0.45")
-        ax.set_xlim(-0.75, 1.75)
-        ax.set_ylim(min(la + lb + [0]) - gap, ytop * 1.03)
+        gap = ytop * 0.035
+        rows = [(n, c["P1"]["topics"][n]["pct"], c["P2"]["topics"][n]["pct"]) for n in names]
+        hi = [r for r in rows if r[0] in PAPER_HIGHLIGHT]
+        for n, a, b in rows:
+            if n not in PAPER_HIGHLIGHT:
+                ax.plot([0, 1], [a, b], color="0.82", lw=0.9, marker="o", ms=2.2, zorder=1)
+        la = spread([r[1] for r in hi], gap, 0, ytop)
+        lb = spread([r[2] for r in hi], gap, 0, ytop)
+        for (n, a, b), ya, yb in zip(hi, la, lb):
+            col = "tab:blue" if b > a else "tab:red"
+            ax.plot([0, 1], [a, b], color=col, lw=2.0, marker="o", ms=4.5, zorder=3)
+            ax.text(-0.04, ya, f"{n}  {a:.1f}", ha="right", va="center", fontsize=9, color=col)
+            ax.text(1.04, yb, f"{b:.1f}  {n}", ha="left", va="center", fontsize=9, color=col)
+        ax.set_xlim(-0.8, 1.8)
+        ax.set_ylim(0, ytop * 1.03)
         ax.set_xticks([0, 1], [P1_LABEL, P2_LABEL])
         ax.spines["bottom"].set_bounds(0, 1)
         ax.spines["left"].set_visible(False)
         ax.set_yticks([])
         for xx in (0, 1):
             ax.axvline(xx, color="0.85", lw=0.8, zorder=0)
-        ax.text(-0.75, ytop * 1.03, "Share of project write-ups (%)", ha="left", va="top", fontsize=9)
+        ax.text(-0.8, ytop * 1.03, "Share of project write-ups (%)", ha="left", va="top", fontsize=9)
+        ax.text(-0.8, ytop * 0.975, f"A project can match several topics, so shares do not sum to 100%.\n"
+                f"Grey: the other {len(rows) - len(hi)} topics.", ha="left", va="top", fontsize=7.5, color="0.4")
         fig.tight_layout(rect=(0, 0.035, 1, 1))
         fig.text(0.02, 0.012, "Source: Devpost project pages; Hugging Face dataset alvanlii/devpost-hackathon-projects.",
                  ha="left", va="bottom", fontsize=7, color="0.35")
@@ -404,6 +406,6 @@ def topics_paper(e) -> dict:
         for ext, kw in ((".png", {"dpi": 300}), (".svg", {}), (".pdf", {})):
             fig.savefig(stem.with_suffix(ext), **kw)
         plt.close(fig)
-    data = {"rows": [{"topic": n, "p1_pct": a, "p2_pct": b} for n, a, b, _ in rows]}
+    data = {"highlighted": PAPER_HIGHLIGHT, "rows": [{"topic": n, "p1_pct": a, "p2_pct": b} for n, a, b in rows]}
     stem.with_suffix(".data.json").write_text(json.dumps(data, indent=1))
     return data
