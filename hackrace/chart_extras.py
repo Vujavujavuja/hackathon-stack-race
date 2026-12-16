@@ -365,7 +365,6 @@ def topics_paper(e) -> dict:
     """Plain matplotlib slope chart of topic shares, P1 -> P2: no house style, headline or
     footer. Blue = rose, red = fell, grey = 95% CIs overlap. PNG (300 dpi), SVG and PDF."""
     c = e["topics"]["cuts"]["all"]
-    types = set(e["topics"]["types"])
     names = list(c["P1"]["topics"])
     with plt.rc_context({"font.family": "serif", "font.serif": ["DejaVu Serif"], "font.size": 9,
                          "axes.spines.top": False, "axes.spines.right": False, "svg.fonttype": "none"}):
@@ -382,8 +381,8 @@ def topics_paper(e) -> dict:
         la = spread([r[1] for r in rows], gap, floor, ytop)
         lb = spread([r[2] for r in rows], gap, floor, ytop)
         for (n, a, b, col), ya, yb in zip(rows, la, lb):
-            label = n + (" (type)" if n in types else "")
-            ax.plot([0, 1], [a, b], color=col, lw=1.4, marker="o", ms=3.5, ls="--" if n in types else "-")
+            label = n
+            ax.plot([0, 1], [a, b], color=col, lw=1.4, marker="o", ms=3.5)
             for x0, x1, v, yl in ((0, -0.035, a, ya), (1, 1.035, b, yb)):     # leader to a shifted label
                 if abs(yl - v) > gap * 0.3:
                     ax.plot([x0, x1], [v, yl], color="0.75", lw=0.5)
