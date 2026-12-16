@@ -362,8 +362,8 @@ def run() -> None:
 
 # --------------------------------------------------------------------------- plain figure
 def topics_paper(e) -> dict:
-    """Plain matplotlib slope chart of topic shares, P1 -> P2: no house style, headline or
-    footer. Blue = rose, red = fell, grey = 95% CIs overlap. PNG (300 dpi), SVG and PDF."""
+    """Plain matplotlib slope chart of topic shares, P1 -> P2: no house style or headline;
+    a one-line source note. Blue = rose, red = fell, grey = 95% CIs overlap. PNG (300 dpi), SVG and PDF."""
     c = e["topics"]["cuts"]["all"]
     names = list(c["P1"]["topics"])
     with plt.rc_context({"font.family": "serif", "font.serif": ["DejaVu Serif"], "font.size": 9,
@@ -397,7 +397,9 @@ def topics_paper(e) -> dict:
         for xx in (0, 1):
             ax.axvline(xx, color="0.85", lw=0.8, zorder=0)
         ax.text(-0.75, ytop * 1.03, "Share of project write-ups (%)", ha="left", va="top", fontsize=9)
-        fig.tight_layout()
+        fig.tight_layout(rect=(0, 0.035, 1, 1))
+        fig.text(0.02, 0.012, "Source: Devpost project pages; Hugging Face dataset alvanlii/devpost-hackathon-projects.",
+                 ha="left", va="bottom", fontsize=7, color="0.35")
         stem = CHARTS / "topics_paper"
         for ext, kw in ((".png", {"dpi": 300}), (".svg", {}), (".pdf", {})):
             fig.savefig(stem.with_suffix(ext), **kw)
